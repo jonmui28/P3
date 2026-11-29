@@ -1,0 +1,17 @@
+[project]
+experiment_id = "p3-fixed-objective-bo"
+framework_version = "0.5.0"
+
+[measurement]
+command = ["{python}", "measurement.py", "{request}", "{response}"]
+timeout_seconds = 60
+# List any additional project-local code or data files imported by measurement.py.
+source_files = []
+
+[mlflow]
+tracking_uri = "http://127.0.0.1:5002"
+experiment_name = "P3"
+
+[experiment_tracking]
+repository = "jonmui28/P3"
+mlflow_url = "http://127.0.0.1:5002"

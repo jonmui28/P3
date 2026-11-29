@@ -1,0 +1,43 @@
+{
+  "schema_version": 2,
+  "charter_id": "p3-pilot-v1",
+  "experiment_id": "p3-fixed-objective-bo",
+  "framework_version": "0.5.0",
+  "goal": {
+    "question": "What is the highest measured response obtainable within 20 measurements using the initial shared-scale Gaussian process Bayesian optimization policy?",
+    "objective": {
+      "name": "y",
+      "direction": "maximize"
+    }
+  },
+  "inputs": {
+    "u": [
+      0.0,
+      1.0
+    ],
+    "v": [
+      0.0,
+      1.0
+    ]
+  },
+  "observations": [
+    "y"
+  ],
+  "initial_dataset": "data/initial.csv",
+  "budget": {
+    "max_total_measurements": 20,
+    "max_new_measurements": 10
+  },
+  "policy": {
+    "type": "gp_expected_improvement",
+    "seed": 3017,
+    "gp_length_scale": "fit_shared"
+  },
+  "authority": {
+    "execution": "local",
+    "network_access": false,
+    "remote_execution": false,
+    "source_changes": false,
+    "github_writes": true
+  }
+}

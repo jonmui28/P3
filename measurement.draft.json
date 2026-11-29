@@ -1,0 +1,32 @@
+{
+  "created_at": "2026-11-29T19:55:26.008928+00:00",
+  "sources": [
+    {
+      "path": "runs\\_oracle\\instructions.md",
+      "sha256": "cf2f9416f6ae59ee580e56285c67858743ad847c8c8a9fd664037777f5c2b62a"
+    }
+  ],
+  "script_sha256": "8123285f471c86772a5d702f84310355c1b3fc925585c6ad84589d35d0218e70",
+  "rationale": "The script uses the Python 3.11 standard library to evaluate the two supplied Gaussians at the requested point and return their maximum as observations.y. The coordinate checks reject non-finite values, and the result is serialized without explicit rounding. The factory retains responsibility for point selection and campaign execution.",
+  "assumptions": [
+    "The response contains measurement_id and observations. The reference specifies schema_version for the request and leaves response versioning unspecified.",
+    "The draft requires schema_version to be the JSON integer 1 and preserves measurement_id as a JSON value. The reference leaves the identifier type and invalid-request response format unspecified. Invalid requests exit with an error before writing a response.",
+    "Known-point checks for researcher review: (0.22, 0.28) gives y = 0.78, (0.73, 0.66) gives y = 1.0, and (0.73, 0.695) gives y approximately 0.6065306597. Use a floating-point tolerance for the last check.",
+    "The expected values were derived from the supplied formulas. The script has not been executed."
+  ],
+  "status": "draft_requires_review",
+  "role": {
+    "role_id": "measurement_integrator",
+    "status": "valid",
+    "id": "measurement_integrator",
+    "version": 1,
+    "provider": "codex",
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "medium",
+    "input_schema": "measurement-directions.v1",
+    "output_schema": "measurement-draft.v1",
+    "role_sha256": "610e23491cff50170fd2fdce01512f216e76a083680a5ddac588c23678855e0c",
+    "input_sha256": "f24264e94bc2abad46d7e0d556ce6d197a7a810359eddc9cc58ded75ed1b59e4",
+    "exit_code": 0
+  }
+}
