@@ -11,7 +11,13 @@ from pathlib import Path
 
 def main():
     root = Path(__file__).resolve().parent
-    dataset = root / "data" / "initial.csv"
+    charter_path = Path(sys.argv[1]) if len(sys.argv) == 2 else root / "campaigns" / "charter.json"
+    charter = json.loads(charter_path.read_text(encoding="utf-8"))
+    start_points = charter["budget"]["max_total_measurements"] - charter["budget"]["max_new_measurements"]
+    if start_points != 10:
+        raise ValueError("P3 initialization requires exactly ten approved starting points.")
+    charter_id = charter["charter_id"]
+    dataset = root / charter["initial_dataset"]
     if dataset.exists():
         raise FileExistsError("P3 starting measurements already exist.")
     dataset.parent.mkdir(exist_ok=True)
@@ -22,11 +28,11 @@ def main():
     points = [[(axis[i] + rng.random()) / 10 for axis in strata] for i in range(10)]
     rows = []
     for step, (u, v) in enumerate(points, 1):
-        state = root / "runs" / "_initialization" / "p3-pilot-v1" / str(step)
+        state = root / "runs" / "_initialization" / charter_id / str(step)
         state.mkdir(parents=True, exist_ok=True)
         request = state / "request.json"
         response = state / "response.json"
-        measurement_id = f"p3-pilot-v1:initial:{step}"
+        measurement_id = f"{charter_id}:initial:{step}"
         if not response.is_file():
             if request.exists():
                 raise RuntimeError(f"Review incomplete measurement request {request} before retrying.")

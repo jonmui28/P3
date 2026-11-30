@@ -3,6 +3,7 @@
 import csv
 import json
 import math
+import sys
 from pathlib import Path
 from time import time
 
@@ -13,7 +14,7 @@ from research_factory.tracking import recorded_client
 
 def main():
     root = Path(__file__).resolve().parent
-    charter_path = root / "campaigns" / "charter.json"
+    charter_path = Path(sys.argv[1]) if len(sys.argv) == 2 else root / "campaigns" / "charter.json"
     charter = campaign.load_charter(charter_path, root)
     status = campaign.campaign_status(charter_path, root)
     if status["status"] != "complete" or status["total_measurements"] != 20:
@@ -57,7 +58,8 @@ def main():
         "charter_id": charter["charter_id"], "measurements": len(rows), "best": best,
         "reference_y": reference, "reference_inputs": {"u": 0.73, "v": 0.66},
         "final_gap": reference - best["y"], "gp_summary": gp_summary,
-        "mlflow_summary_run": f"{uri}/#/experiments/{run.info.experiment_id}/runs/{run.info.run_id}",
+        **({"mlflow_summary_run": f"{uri}/#/experiments/{run.info.experiment_id}/runs/{run.info.run_id}"}
+           if uri else {"worker_mlflow_run_id": run.info.run_id}),
     }
     (result_dir / "summary.json").write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
     timestamp = int(time() * 1000)
