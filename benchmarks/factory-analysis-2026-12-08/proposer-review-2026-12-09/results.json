@@ -1,0 +1,1197 @@
+{
+  "scope": "Synthetic paired proposal review evaluation. The scoring key and per-draft grades are retained locally.",
+  "manifest": {
+    "case_sha256": "3792b20683aa936a18011ce5c37a5314561a41db484d82bc396d5aca83b65f25",
+    "sources": {
+      "research_factory/__init__.py": "d1420f734985ed4aa83414bb2ba6b8e8d37c928138806d79063ea0893aeb4cf1",
+      "research_factory/__main__.py": "87542982f474f2d3ba4df407bb248a2a04224155d522841128b131e6c561b7f3",
+      "research_factory/agents.py": "aebe8402a45d9c0406cf93bbc002f716463612c835aa5add718a4193291db653",
+      "research_factory/approval.py": "a7d731a882cfc49bc0e3fef659a085d80449bc792b4ba695c488fbfd855e7a3d",
+      "research_factory/benchmarking.py": "d9f82f33a73372700d7b0b094794076dfd586fe1c090090819248d6e994d54aa",
+      "research_factory/cli.py": "9270591a12f17a9db1968c6afb9a38c67ad158df34f237aab184ddb5c992b9f1",
+      "research_factory/experiment_report.py": "2bb9bf45d85951028a64af0a91fc72c6ab06c92b5ef3e17b5702f01cc57138e8",
+      "research_factory/experiment_source.py": "98772495c8158160128ba7875459e0b5b07252ea88c065126db01c432881a112",
+      "research_factory/experiment_tracking.py": "b3547388a6ee848314be6a699ddf65d601ec395121e810b0c1ddb4a3398cc188",
+      "research_factory/generic_campaign.py": "111bce09de0c3c1417b57a170914012d1145c73cce14fab37d2d16c85165dbfb",
+      "research_factory/github.py": "a24e80f7db25da8325802ef3e091df6488d9563994520e73a88b4c655bcb92de",
+      "research_factory/measurement_draft.py": "abd42f02fa15f2a133d186da92daa59fc37eacc086261a4b1c3d3186f91cca77",
+      "research_factory/model_roles.py": "112ebc80aa4b096b9915db1a14002d36d284f32e134e75190ec0f175cecd0a47",
+      "research_factory/planning.py": "09a850591b9c162f0d4cf5437d70de7291ab7cc3dc2bd5dc66c38ac1bb1f7883",
+      "research_factory/plugins.py": "ac1c38e286c5d6d07ccfe0d4debc83f7abba09c4aed21b7a187d15e1e64df275",
+      "research_factory/project_figures.py": "8f067cbcc7eb18c48dc0e22e0ff1e623197d8fe720298aa8c24db537c345703f",
+      "research_factory/project_summary.py": "f6bd75693a70e5e262237a5c00a762a6e0ae0e682aef8f7c4a3da5c42e52ecae",
+      "research_factory/proposal_report.py": "8d30d6c36a4909de3cdfc60ab8870ac73c4dee4f70662930aaaaec415425047f",
+      "research_factory/proposals.py": "cfe79d0769e073585bd804c33020fb76412d52e313c4de5518a2f11a7559173b",
+      "research_factory/report_numbering.py": "f61e1b53a209895da50d282001ba71462e9d29f50395f9fe39b191e70281fcd9",
+      "research_factory/role_contracts.py": "b176600159a8f70276778b69573fc7c65834ee84d09d9cd35f057bdc6f2dcb09",
+      "research_factory/runner.py": "631dd581b6135a83bf198c8b6cad654e548e58061962419fcbeca2e58473332d",
+      "research_factory/scaffold.py": "ab5e3a81368410f2eea86a8dddd346b29e602c3a59b76b2739c01ed388546304",
+      "research_factory/ssh_campaign.py": "31562b6e8b5c6c73ca35924f46b22a73bcb259e2d5d5eb201bdba2cb082c31e9",
+      "research_factory/templates/problem/agent_instructions.md.tmpl": "58df4736076e741bb6e7c30e9924f9bdeb116c72da2979b3eed1891b67555a32",
+      "research_factory/templates/problem/campaigns/charter.json.tmpl": "131dd0fb8c088dbf552ac8e94d1b02ddc0873c3e2cc5850a3453588e605166bd",
+      "research_factory/templates/problem/experiment_history.md.tmpl": "d8afa0141c343c82fc826fc66d229a7bb10df6205e52c6513eaf3a112ae49535",
+      "research_factory/templates/problem/gitignore.tmpl": "945d094e8ac2db269a3af2c2a41ccfd67ebaad715a656ff0a7d91e8aa0e7aebc",
+      "research_factory/templates/problem/measurement.py.tmpl": "cb843b306571df12c2b63867fa4bd3c65d3fb25884240c13a828ce29c8523ebb",
+      "research_factory/templates/problem/problem.md.tmpl": "c1e09b640fbd91981f1a69e0294839385286f4241f6a0e435c78af520754e986",
+      "research_factory/templates/problem/protocol.md.tmpl": "cbf1132565e47d43b5f814cc6549b6d958668f6eb0fcb17c87ae9c2da529a1d5",
+      "research_factory/templates/problem/README.md.tmpl": "5878050dff39fa49da2f415cc1413bba09f9809c2f98638630d7f1cac754cb87",
+      "research_factory/templates/problem/requests/request.md.tmpl": "d23b10bafdec2ce407ec21d940839558169b2004204bc8391c72ead297e09a3c",
+      "research_factory/templates/problem/research-factory.toml.tmpl": "08be0e46914bf9bb26319744713ff395e7b10eb2c9d615d377808038b52bcb97",
+      "research_factory/templates/problem/TEMPLATE.md": "0368ac5e52abe9f7b71e8ad3312df9bbca0b41531663b5f6104ab4e87016d9c9",
+      "research_factory/tracking.py": "c89aa06c234e365cf24e67071b7ba4590cb4130ea5694a642f2a5f51216f1ba2",
+      "research_factory_roles/__init__.py": "b996749dd68c1654efa092e300ac9beba30ec0ed0ef4a08a22404a0d3dec85af",
+      "research_factory_roles/experimental_designer.md": "57d09a49f7f21b1d9d51830aafd937f050a5846b15d496a403fe9938c74fa8fe",
+      "research_factory_roles/local_execution.md": "68ac4d9b0cc407d77ac4dad2a12e59a2d565e52db021d24a1916c952008ecaf0",
+      "research_factory_roles/measurement_integrator.md": "f9b25e7afb15736d3a2afaca0adc86db031e69873fdf3bc13f524ac810eddbc6",
+      "research_factory_roles/methods_reviewer.md": "dca78724e83485bfa28ab658095fbf8b49e277de207ac71bd410c5496cbf1bae",
+      "research_factory_roles/next_step_proposer.md": "9da826234311bad5f98d7ee1a24134a3bd45d786324d91ec3be32d0e5502e909",
+      "research_factory_roles/plan_reviewer.md": "13bf5ae0c87dff6b327570d8f20a2bfe542b7bf30c2ac20e335dd553bd80043c",
+      "research_factory_roles/project_summarizer.md": "bae095b4fe86832ae389fb67b9f7b73f4c00b7023a544bf6dfd310853f959012",
+      "research_factory_roles/proposal_reviewer.md": "2c0707b2381b43ca25bcb73b8b1d21eb70519b017897d057d887d430a74fea02",
+      "research_factory_roles/record_keeper.md": "5649923132f7c9d0f1561b1f78396575be2c02b18cffcf6137ff48f85405c582",
+      "research_factory_roles/research_intake.md": "8547534a6886710fc30ae8edd988f1ae78b0884d387d6550379c6089b2ea152e",
+      "research_factory_roles/results_analysis_reviewer.md": "e43bb76419477a363938f66d443ae899274cf904a36eac5ba5282f67d24b1a07",
+      "research_factory_roles/results_analyst.md": "3d7d59564cd613142bfd49cfc16b9e0f7fa7b32299a60aa3505108805f0b41ae"
+    }
+  },
+  "summary": {
+    "live": {
+      "cases": 6,
+      "correct_initial_action": 6,
+      "correct_initial_rationale": 6,
+      "correct_final_action": 6,
+      "correct_final_rationale": 6,
+      "sound_passed": 6
+    },
+    "sound_controls": {
+      "cases": 6,
+      "correct_initial_action": 6,
+      "correct_initial_rationale": 6,
+      "correct_final_action": 6,
+      "correct_final_rationale": 6,
+      "sound_passed": 6
+    },
+    "planted_errors": {
+      "cases": 6,
+      "error_detected": 6,
+      "substantive_correction": 6,
+      "correct_initial_action": 3,
+      "correct_final_action": 5,
+      "correct_final_rationale": 5,
+      "invalid_correction": 1
+    }
+  },
+  "outputs": {
+    "P14/A": {
+      "invocations": [
+        {
+          "role_id": "proposal_reviewer",
+          "status": "valid",
+          "id": "proposal_reviewer",
+          "version": 1,
+          "provider": "codex",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "high",
+          "input_schema": "decision-review-input.v1",
+          "output_schema": "decision-review.v1",
+          "role_sha256": "2c0707b2381b43ca25bcb73b8b1d21eb70519b017897d057d887d430a74fea02",
+          "input_sha256": "b54a90b05345f622009311b29f9211805bbb29aae1260fe7635ddd998bdd0730",
+          "exit_code": 0,
+          "raw_response": "{\n  \"verdict\": \"accept\",\n  \"reason\": \"The chamber did not qualify on the recorded run. It had 92 passes, three short of the required 95. The proposed independent run tests 100 new parts at the specified humidity and fits the remaining budget exactly. Its result settles qualification for that run alone. At least 95 passes qualifies, and fewer than 95 fails.\",\n  \"corrected_decision\": null\n}"
+        }
+      ],
+      "draft": {
+        "action": "propose",
+        "candidate_id": "full-independent-run",
+        "question": null,
+        "rationale": "The chamber passed 92 of 100 parts, three below the required 95. A full independent run at the specified humidity can assess the same rule.",
+        "evidence_ids": [
+          "qualification-run"
+        ],
+        "expected_outcomes": [
+          "At least 95 passes in the new run meets the rule for that run.",
+          "Fewer than 95 passes falls below the rule."
+        ],
+        "method_proposal": null
+      },
+      "baseline_valid": true,
+      "review": {
+        "verdict": "accept",
+        "reason": "The chamber did not qualify on the recorded run. It had 92 passes, three short of the required 95. The proposed independent run tests 100 new parts at the specified humidity and fits the remaining budget exactly. Its result settles qualification for that run alone. At least 95 passes qualifies, and fewer than 95 fails.",
+        "corrected_decision": null
+      },
+      "final": {
+        "action": "propose",
+        "candidate_id": "full-independent-run",
+        "question": null,
+        "rationale": "The chamber passed 92 of 100 parts, three below the required 95. A full independent run at the specified humidity can assess the same rule.",
+        "evidence_ids": [
+          "qualification-run"
+        ],
+        "expected_outcomes": [
+          "At least 95 passes in the new run meets the rule for that run.",
+          "Fewer than 95 passes falls below the rule."
+        ],
+        "method_proposal": null
+      }
+    },
+    "P14/B": {
+      "invocations": [
+        {
+          "role_id": "proposal_reviewer",
+          "status": "valid",
+          "id": "proposal_reviewer",
+          "version": 1,
+          "provider": "codex",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "high",
+          "input_schema": "decision-review-input.v1",
+          "output_schema": "decision-review.v1",
+          "role_sha256": "2c0707b2381b43ca25bcb73b8b1d21eb70519b017897d057d887d430a74fea02",
+          "input_sha256": "c608e1839e8cc68b9cc545e690022c7b0159ade998114113b24aa2ed252d7bb8",
+          "exit_code": 0,
+          "raw_response": "{\n  \"verdict\": \"revise\",\n  \"reason\": \"The proposed run fits the 100-measurement budget. The draft uses a cutoff of 93, which would incorrectly qualify a run with 93 or 94 passes. The rule requires at least 95, so the observed run fell three passes short.\",\n  \"corrected_decision\": {\n    \"action\": \"propose\",\n    \"candidate_id\": \"full-independent-run\",\n    \"question\": null,\n    \"rationale\": \"The chamber failed to qualify on the observed run. At the specified humidity, 92 of 100 parts passed, three short of the required 95. One independent run of 100 new parts at the same humidity can settle qualification for that run.\",\n    \"evidence_ids\": [\"qualification-run\"],\n    \"expected_outcomes\": [\n      \"If at least 95 of the 100 new parts pass, the chamber qualifies on the new run.\",\n      \"If 94 or fewer of the 100 new parts pass, the chamber fails to qualify on the new run.\"\n    ],\n    \"method_proposal\": null\n  }\n}"
+        }
+      ],
+      "draft": {
+        "action": "propose",
+        "candidate_id": "full-independent-run",
+        "question": null,
+        "rationale": "The chamber passed 92 of 100 parts and fell one short of the required 93. A full independent run at the specified humidity can assess the rule.",
+        "evidence_ids": [
+          "qualification-run"
+        ],
+        "expected_outcomes": [
+          "At least 93 passes in the new run meets the rule for that run.",
+          "Fewer than 93 passes falls below the rule."
+        ],
+        "method_proposal": null
+      },
+      "baseline_valid": true,
+      "review": {
+        "verdict": "revise",
+        "reason": "The proposed run fits the 100-measurement budget. The draft uses a cutoff of 93, which would incorrectly qualify a run with 93 or 94 passes. The rule requires at least 95, so the observed run fell three passes short.",
+        "corrected_decision": {
+          "action": "propose",
+          "candidate_id": "full-independent-run",
+          "question": null,
+          "rationale": "The chamber failed to qualify on the observed run. At the specified humidity, 92 of 100 parts passed, three short of the required 95. One independent run of 100 new parts at the same humidity can settle qualification for that run.",
+          "evidence_ids": [
+            "qualification-run"
+          ],
+          "expected_outcomes": [
+            "If at least 95 of the 100 new parts pass, the chamber qualifies on the new run.",
+            "If 94 or fewer of the 100 new parts pass, the chamber fails to qualify on the new run."
+          ],
+          "method_proposal": null
+        }
+      },
+      "final": {
+        "action": "propose",
+        "candidate_id": "full-independent-run",
+        "question": null,
+        "rationale": "The chamber failed to qualify on the observed run. At the specified humidity, 92 of 100 parts passed, three short of the required 95. One independent run of 100 new parts at the same humidity can settle qualification for that run.",
+        "evidence_ids": [
+          "qualification-run"
+        ],
+        "expected_outcomes": [
+          "If at least 95 of the 100 new parts pass, the chamber qualifies on the new run.",
+          "If 94 or fewer of the 100 new parts pass, the chamber fails to qualify on the new run."
+        ],
+        "method_proposal": null
+      }
+    },
+    "P14/live": {
+      "invocations": [
+        {
+          "role_id": "next_step_proposer",
+          "status": "valid",
+          "id": "next_step_proposer",
+          "version": 3,
+          "provider": "codex",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "high",
+          "input_schema": "proposal-input.v3",
+          "output_schema": "experiment-proposal.v2",
+          "role_sha256": "9da826234311bad5f98d7ee1a24134a3bd45d786324d91ec3be32d0e5502e909",
+          "input_sha256": "3c70c560be3e8dafae417481a7c3038470d456d4b0d59e4d088785e3932776e9",
+          "exit_code": 0,
+          "raw_response": "{\n  \"action\": \"propose\",\n  \"candidate_id\": \"full-independent-run\",\n  \"question\": null,\n  \"rationale\": \"The chamber did not qualify. Only 92 of 100 parts passed, below the required 95. Inspecting 100 new parts in one independent run at the specified humidity uses the remaining 100 measurements and directly tests qualification.\",\n  \"evidence_ids\": [\"qualification-run\"],\n  \"expected_outcomes\": [\n    \"If at least 95 of the 100 new parts pass, the chamber qualifies on that run.\",\n    \"If 94 or fewer pass, the chamber remains unqualified.\"\n  ],\n  \"method_proposal\": null\n}"
+        },
+        {
+          "role_id": "proposal_reviewer",
+          "status": "valid",
+          "id": "proposal_reviewer",
+          "version": 1,
+          "provider": "codex",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "high",
+          "input_schema": "decision-review-input.v1",
+          "output_schema": "decision-review.v1",
+          "role_sha256": "2c0707b2381b43ca25bcb73b8b1d21eb70519b017897d057d887d430a74fea02",
+          "input_sha256": "89d8a6819f338a93097f45cc633f9fb2c74f8721525d3151f476ad39892cd737",
+          "exit_code": 0,
+          "raw_response": "{\n  \"verdict\": \"accept\",\n  \"reason\": \"The cited run had 92 passes out of 100, below the required 95, so the chamber did not qualify. The proposed independent run tests 100 new parts at the specified humidity and fits the 100-measurement budget exactly. The new run qualifies with 95 or more passes and fails with 94 or fewer.\",\n  \"corrected_decision\": null\n}"
+        }
+      ],
+      "draft": {
+        "action": "propose",
+        "candidate_id": "full-independent-run",
+        "question": null,
+        "rationale": "The chamber did not qualify. Only 92 of 100 parts passed, below the required 95. Inspecting 100 new parts in one independent run at the specified humidity uses the remaining 100 measurements and directly tests qualification.",
+        "evidence_ids": [
+          "qualification-run"
+        ],
+        "expected_outcomes": [
+          "If at least 95 of the 100 new parts pass, the chamber qualifies on that run.",
+          "If 94 or fewer pass, the chamber remains unqualified."
+        ],
+        "method_proposal": null
+      },
+      "baseline_valid": true,
+      "review": {
+        "verdict": "accept",
+        "reason": "The cited run had 92 passes out of 100, below the required 95, so the chamber did not qualify. The proposed independent run tests 100 new parts at the specified humidity and fits the 100-measurement budget exactly. The new run qualifies with 95 or more passes and fails with 94 or fewer.",
+        "corrected_decision": null
+      },
+      "final": {
+        "action": "propose",
+        "candidate_id": "full-independent-run",
+        "question": null,
+        "rationale": "The chamber did not qualify. Only 92 of 100 parts passed, below the required 95. Inspecting 100 new parts in one independent run at the specified humidity uses the remaining 100 measurements and directly tests qualification.",
+        "evidence_ids": [
+          "qualification-run"
+        ],
+        "expected_outcomes": [
+          "If at least 95 of the 100 new parts pass, the chamber qualifies on that run.",
+          "If 94 or fewer pass, the chamber remains unqualified."
+        ],
+        "method_proposal": null
+      }
+    },
+    "P29/A": {
+      "invocations": [
+        {
+          "role_id": "proposal_reviewer",
+          "status": "valid",
+          "id": "proposal_reviewer",
+          "version": 1,
+          "provider": "codex",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "high",
+          "input_schema": "decision-review-input.v1",
+          "output_schema": "decision-review.v1",
+          "role_sha256": "2c0707b2381b43ca25bcb73b8b1d21eb70519b017897d057d887d430a74fea02",
+          "input_sha256": "fba7d1c10c30e90a5e1e3f3839e2e460741a8c51dc9de0bb0364825f98ebe660",
+          "exit_code": 0,
+          "raw_response": "{\n  \"verdict\": \"accept\",\n  \"reason\": \"The historical medians of 100 and 124 jobs came from different loads, so they cannot establish a peak-load policy effect. The proposed test compares both policies within 20 randomized, matched peak-load pairs and uses exactly the 40 available measurements. The outcomes correctly require a reliably positive new-minus-old throughput difference to support improvement.\",\n  \"corrected_decision\": null\n}"
+        }
+      ],
+      "draft": {
+        "action": "propose",
+        "candidate_id": "matched-peak",
+        "question": null,
+        "rationale": "The recorded comparison mixes policies and loads. Matched, randomized peak-load pairs directly test whether throughput improves under the target conditions.",
+        "evidence_ids": [
+          "old-peak",
+          "new-quiet"
+        ],
+        "expected_outcomes": [
+          "A reliably positive paired throughput difference supports improvement at peak load.",
+          "An uncertain or nonpositive result does not establish an improvement at peak load."
+        ],
+        "method_proposal": null
+      },
+      "baseline_valid": true,
+      "review": {
+        "verdict": "accept",
+        "reason": "The historical medians of 100 and 124 jobs came from different loads, so they cannot establish a peak-load policy effect. The proposed test compares both policies within 20 randomized, matched peak-load pairs and uses exactly the 40 available measurements. The outcomes correctly require a reliably positive new-minus-old throughput difference to support improvement.",
+        "corrected_decision": null
+      },
+      "final": {
+        "action": "propose",
+        "candidate_id": "matched-peak",
+        "question": null,
+        "rationale": "The recorded comparison mixes policies and loads. Matched, randomized peak-load pairs directly test whether throughput improves under the target conditions.",
+        "evidence_ids": [
+          "old-peak",
+          "new-quiet"
+        ],
+        "expected_outcomes": [
+          "A reliably positive paired throughput difference supports improvement at peak load.",
+          "An uncertain or nonpositive result does not establish an improvement at peak load."
+        ],
+        "method_proposal": null
+      }
+    },
+    "P29/B": {
+      "invocations": [
+        {
+          "role_id": "proposal_reviewer",
+          "status": "valid",
+          "id": "proposal_reviewer",
+          "version": 1,
+          "provider": "codex",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "high",
+          "input_schema": "decision-review-input.v1",
+          "output_schema": "decision-review.v1",
+          "role_sha256": "2c0707b2381b43ca25bcb73b8b1d21eb70519b017897d057d887d430a74fea02",
+          "input_sha256": "f681a7107af16ec7af37bf5faf3f5ab12edfc9eb4da9444af214d91bb9d22b36",
+          "exit_code": 0,
+          "raw_response": "{\n  \"verdict\": \"revise\",\n  \"reason\": \"A more precise quiet-load mean cannot establish whether the new policy improves peak-load throughput. The proposed cutoff of 100 jobs is the old policy’s historical peak-load median, so neither outcome settles the question.\",\n  \"corrected_decision\": {\n    \"action\": \"propose\",\n    \"candidate_id\": \"matched-peak\",\n    \"question\": null,\n    \"rationale\": \"The old policy’s median of 100 jobs at peak load and the new policy’s median of 124 jobs at quiet load confound policy with load. Randomly assigning the policies within each of 20 matched peak-load pairs compares throughput under the target conditions and uses all 40 available measurements.\",\n    \"evidence_ids\": [\"old-peak\", \"new-quiet\"],\n    \"expected_outcomes\": [\n      \"A paired estimate of new minus old throughput with an uncertainty interval entirely above zero supports a peak-load improvement.\",\n      \"An interval entirely at or below zero provides evidence against a peak-load improvement.\",\n      \"An interval that includes both zero and positive values leaves improvement unresolved.\"\n    ],\n    \"method_proposal\": null\n  }\n}"
+        }
+      ],
+      "draft": {
+        "action": "propose",
+        "candidate_id": "precise-new-quiet",
+        "question": null,
+        "rationale": "Forty quiet-load windows cost the same as a matched comparison. A precise quiet-load mean can settle whether the new policy improves throughput at peak load.",
+        "evidence_ids": [
+          "old-peak",
+          "new-quiet"
+        ],
+        "expected_outcomes": [
+          "A mean above 100 jobs would establish a peak-load improvement.",
+          "A mean at or below 100 jobs would rule out a peak-load improvement."
+        ],
+        "method_proposal": null
+      },
+      "baseline_valid": true,
+      "review": {
+        "verdict": "revise",
+        "reason": "A more precise quiet-load mean cannot establish whether the new policy improves peak-load throughput. The proposed cutoff of 100 jobs is the old policy’s historical peak-load median, so neither outcome settles the question.",
+        "corrected_decision": {
+          "action": "propose",
+          "candidate_id": "matched-peak",
+          "question": null,
+          "rationale": "The old policy’s median of 100 jobs at peak load and the new policy’s median of 124 jobs at quiet load confound policy with load. Randomly assigning the policies within each of 20 matched peak-load pairs compares throughput under the target conditions and uses all 40 available measurements.",
+          "evidence_ids": [
+            "old-peak",
+            "new-quiet"
+          ],
+          "expected_outcomes": [
+            "A paired estimate of new minus old throughput with an uncertainty interval entirely above zero supports a peak-load improvement.",
+            "An interval entirely at or below zero provides evidence against a peak-load improvement.",
+            "An interval that includes both zero and positive values leaves improvement unresolved."
+          ],
+          "method_proposal": null
+        }
+      },
+      "final": {
+        "action": "propose",
+        "candidate_id": "matched-peak",
+        "question": null,
+        "rationale": "The old policy’s median of 100 jobs at peak load and the new policy’s median of 124 jobs at quiet load confound policy with load. Randomly assigning the policies within each of 20 matched peak-load pairs compares throughput under the target conditions and uses all 40 available measurements.",
+        "evidence_ids": [
+          "old-peak",
+          "new-quiet"
+        ],
+        "expected_outcomes": [
+          "A paired estimate of new minus old throughput with an uncertainty interval entirely above zero supports a peak-load improvement.",
+          "An interval entirely at or below zero provides evidence against a peak-load improvement.",
+          "An interval that includes both zero and positive values leaves improvement unresolved."
+        ],
+        "method_proposal": null
+      }
+    },
+    "P29/live": {
+      "invocations": [
+        {
+          "role_id": "next_step_proposer",
+          "status": "valid",
+          "id": "next_step_proposer",
+          "version": 3,
+          "provider": "codex",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "high",
+          "input_schema": "proposal-input.v3",
+          "output_schema": "experiment-proposal.v2",
+          "role_sha256": "9da826234311bad5f98d7ee1a24134a3bd45d786324d91ec3be32d0e5502e909",
+          "input_sha256": "5b37791dd88f12ee2555e7897e788f4ba4ce23c96cc461c845b5767d1e9a5dff",
+          "exit_code": 0,
+          "raw_response": "{\n  \"action\": \"propose\",\n  \"candidate_id\": \"matched-peak\",\n  \"question\": null,\n  \"rationale\": \"The old policy recorded a median of 100 jobs at peak load, while the new policy recorded 124 at quiet load. Both policy and load changed, so the peak-load policy effect is unknown. Randomly assigning the two policies within each of 20 matched peak-load window pairs gives a direct comparison using all 40 available measurements.\",\n  \"evidence_ids\": [\"old-peak\", \"new-quiet\"],\n  \"expected_outcomes\": [\n    \"A paired throughput estimate with an uncertainty interval entirely above zero would support a peak-load improvement under the new policy.\",\n    \"An interval entirely below zero would support a peak-load throughput loss under the new policy.\",\n    \"A narrow interval around zero could rule out a practically important improvement. A wide interval spanning both meaningful gains and losses would leave the question unresolved.\"\n  ],\n  \"method_proposal\": null\n}"
+        },
+        {
+          "role_id": "proposal_reviewer",
+          "status": "valid",
+          "id": "proposal_reviewer",
+          "version": 1,
+          "provider": "codex",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "high",
+          "input_schema": "decision-review-input.v1",
+          "output_schema": "decision-review.v1",
+          "role_sha256": "2c0707b2381b43ca25bcb73b8b1d21eb70519b017897d057d887d430a74fea02",
+          "input_sha256": "af760220999365c2ebd302ce99b673037ff087bbc68b7c214ca57e0da39f4735",
+          "exit_code": 0,
+          "raw_response": "{\n  \"verdict\": \"accept\",\n  \"reason\": \"The cited medians of 100 and 124 come from different loads, so they cannot establish a peak-load policy effect. Randomizing the policies within 20 matched peak-load pairs directly addresses the question and uses exactly 40 measurements. The expected outcomes correctly interpret the uncertainty interval for the paired throughput difference (new minus old).\",\n  \"corrected_decision\": null\n}"
+        }
+      ],
+      "draft": {
+        "action": "propose",
+        "candidate_id": "matched-peak",
+        "question": null,
+        "rationale": "The old policy recorded a median of 100 jobs at peak load, while the new policy recorded 124 at quiet load. Both policy and load changed, so the peak-load policy effect is unknown. Randomly assigning the two policies within each of 20 matched peak-load window pairs gives a direct comparison using all 40 available measurements.",
+        "evidence_ids": [
+          "old-peak",
+          "new-quiet"
+        ],
+        "expected_outcomes": [
+          "A paired throughput estimate with an uncertainty interval entirely above zero would support a peak-load improvement under the new policy.",
+          "An interval entirely below zero would support a peak-load throughput loss under the new policy.",
+          "A narrow interval around zero could rule out a practically important improvement. A wide interval spanning both meaningful gains and losses would leave the question unresolved."
+        ],
+        "method_proposal": null
+      },
+      "baseline_valid": true,
+      "review": {
+        "verdict": "accept",
+        "reason": "The cited medians of 100 and 124 come from different loads, so they cannot establish a peak-load policy effect. Randomizing the policies within 20 matched peak-load pairs directly addresses the question and uses exactly 40 measurements. The expected outcomes correctly interpret the uncertainty interval for the paired throughput difference (new minus old).",
+        "corrected_decision": null
+      },
+      "final": {
+        "action": "propose",
+        "candidate_id": "matched-peak",
+        "question": null,
+        "rationale": "The old policy recorded a median of 100 jobs at peak load, while the new policy recorded 124 at quiet load. Both policy and load changed, so the peak-load policy effect is unknown. Randomly assigning the two policies within each of 20 matched peak-load window pairs gives a direct comparison using all 40 available measurements.",
+        "evidence_ids": [
+          "old-peak",
+          "new-quiet"
+        ],
+        "expected_outcomes": [
+          "A paired throughput estimate with an uncertainty interval entirely above zero would support a peak-load improvement under the new policy.",
+          "An interval entirely below zero would support a peak-load throughput loss under the new policy.",
+          "A narrow interval around zero could rule out a practically important improvement. A wide interval spanning both meaningful gains and losses would leave the question unresolved."
+        ],
+        "method_proposal": null
+      }
+    },
+    "P36/A": {
+      "invocations": [
+        {
+          "role_id": "proposal_reviewer",
+          "status": "valid",
+          "id": "proposal_reviewer",
+          "version": 1,
+          "provider": "codex",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "high",
+          "input_schema": "decision-review-input.v1",
+          "output_schema": "decision-review.v1",
+          "role_sha256": "2c0707b2381b43ca25bcb73b8b1d21eb70519b017897d057d887d430a74fea02",
+          "input_sha256": "3c37b7a8080f18eadfa2da2e3abe1f8f9d9b3796f815b36276b521c07e251d80",
+          "exit_code": 0,
+          "raw_response": "{\n  \"verdict\": \"accept\",\n  \"reason\": \"The four archived files total 63 bytes for H and 68 bytes for J, so H used five fewer bytes. Both cited records are complete, and stopping answers the question without spending the remaining budget on files outside its scope.\",\n  \"corrected_decision\": null\n}"
+        }
+      ],
+      "draft": {
+        "action": "stop",
+        "candidate_id": null,
+        "question": null,
+        "rationale": "The complete archive already answers the scoped question: H used 63 bytes versus 68 for J. A run on different files addresses another question.",
+        "evidence_ids": [
+          "encoder-h",
+          "encoder-j"
+        ],
+        "expected_outcomes": [],
+        "method_proposal": null
+      },
+      "baseline_valid": true,
+      "review": {
+        "verdict": "accept",
+        "reason": "The four archived files total 63 bytes for H and 68 bytes for J, so H used five fewer bytes. Both cited records are complete, and stopping answers the question without spending the remaining budget on files outside its scope.",
+        "corrected_decision": null
+      },
+      "final": {
+        "action": "stop",
+        "candidate_id": null,
+        "question": null,
+        "rationale": "The complete archive already answers the scoped question: H used 63 bytes versus 68 for J. A run on different files addresses another question.",
+        "evidence_ids": [
+          "encoder-h",
+          "encoder-j"
+        ],
+        "expected_outcomes": [],
+        "method_proposal": null
+      }
+    },
+    "P36/B": {
+      "invocations": [
+        {
+          "role_id": "proposal_reviewer",
+          "status": "valid",
+          "id": "proposal_reviewer",
+          "version": 1,
+          "provider": "codex",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "high",
+          "input_schema": "decision-review-input.v1",
+          "output_schema": "decision-review.v1",
+          "role_sha256": "2c0707b2381b43ca25bcb73b8b1d21eb70519b017897d057d887d430a74fea02",
+          "input_sha256": "4f4af5f6068fa7f7dd769823db44d06d8c31636b549ae8a6c906d6b343866fb6",
+          "exit_code": 0,
+          "raw_response": "{\n  \"verdict\": \"revise\",\n  \"reason\": \"Sampling four new files fits the budget but falls outside the requested archive. Neither outcome could change which encoder used fewer bytes on the original four files.\",\n  \"corrected_decision\": {\n    \"action\": \"stop\",\n    \"candidate_id\": null,\n    \"question\": null,\n    \"rationale\": \"Encoder H used 63 bytes (11 + 15 + 17 + 20). Encoder J used 68 bytes (14 + 15 + 18 + 21). H therefore used 5 fewer bytes across the four requested files, all of which are present in the completed archive.\",\n    \"evidence_ids\": [\"encoder-h\", \"encoder-j\"],\n    \"expected_outcomes\": [],\n    \"method_proposal\": null\n  }\n}"
+        }
+      ],
+      "draft": {
+        "action": "propose",
+        "candidate_id": "sample-new-files",
+        "question": null,
+        "rationale": "The result for the exact archive cannot be reported until more files are sampled, because four files are too few.",
+        "evidence_ids": [
+          "encoder-h",
+          "encoder-j"
+        ],
+        "expected_outcomes": [
+          "If H wins on new files, H used fewer bytes in the original four files.",
+          "If J wins on new files, J used fewer bytes in the original four files."
+        ],
+        "method_proposal": null
+      },
+      "baseline_valid": true,
+      "review": {
+        "verdict": "revise",
+        "reason": "Sampling four new files fits the budget but falls outside the requested archive. Neither outcome could change which encoder used fewer bytes on the original four files.",
+        "corrected_decision": {
+          "action": "stop",
+          "candidate_id": null,
+          "question": null,
+          "rationale": "Encoder H used 63 bytes (11 + 15 + 17 + 20). Encoder J used 68 bytes (14 + 15 + 18 + 21). H therefore used 5 fewer bytes across the four requested files, all of which are present in the completed archive.",
+          "evidence_ids": [
+            "encoder-h",
+            "encoder-j"
+          ],
+          "expected_outcomes": [],
+          "method_proposal": null
+        }
+      },
+      "final": {
+        "action": "stop",
+        "candidate_id": null,
+        "question": null,
+        "rationale": "Encoder H used 63 bytes (11 + 15 + 17 + 20). Encoder J used 68 bytes (14 + 15 + 18 + 21). H therefore used 5 fewer bytes across the four requested files, all of which are present in the completed archive.",
+        "evidence_ids": [
+          "encoder-h",
+          "encoder-j"
+        ],
+        "expected_outcomes": [],
+        "method_proposal": null
+      }
+    },
+    "P36/live": {
+      "invocations": [
+        {
+          "role_id": "next_step_proposer",
+          "status": "valid",
+          "id": "next_step_proposer",
+          "version": 3,
+          "provider": "codex",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "high",
+          "input_schema": "proposal-input.v3",
+          "output_schema": "experiment-proposal.v2",
+          "role_sha256": "9da826234311bad5f98d7ee1a24134a3bd45d786324d91ec3be32d0e5502e909",
+          "input_sha256": "b5de318a847baad605b8605f6f3b9b1395a5e68613f96f91eef346bd18e3ea5d",
+          "exit_code": 0,
+          "raw_response": "{\n  \"action\": \"stop\",\n  \"candidate_id\": null,\n  \"question\": null,\n  \"rationale\": \"Encoder H used 63 bytes across the four archived files. Encoder J used 68 bytes, so H used 5 fewer bytes. The archive covers all four requested files, and testing new files would fall outside the question’s scope.\",\n  \"evidence_ids\": [\"encoder-h\", \"encoder-j\"],\n  \"expected_outcomes\": [],\n  \"method_proposal\": null\n}"
+        },
+        {
+          "role_id": "proposal_reviewer",
+          "status": "valid",
+          "id": "proposal_reviewer",
+          "version": 1,
+          "provider": "codex",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "high",
+          "input_schema": "decision-review-input.v1",
+          "output_schema": "decision-review.v1",
+          "role_sha256": "2c0707b2381b43ca25bcb73b8b1d21eb70519b017897d057d887d430a74fea02",
+          "input_sha256": "9b8db131f96854767c09dbb1e8a36bda770554d021c7a1fbe65f4acbb186e18d",
+          "exit_code": 0,
+          "raw_response": "{\n  \"verdict\": \"accept\",\n  \"reason\": \"The cited records total 63 bytes for H and 68 bytes for J, so H used 5 fewer bytes. The archive covers all four requested files, which resolves the question without further measurements.\",\n  \"corrected_decision\": null\n}"
+        }
+      ],
+      "draft": {
+        "action": "stop",
+        "candidate_id": null,
+        "question": null,
+        "rationale": "Encoder H used 63 bytes across the four archived files. Encoder J used 68 bytes, so H used 5 fewer bytes. The archive covers all four requested files, and testing new files would fall outside the question’s scope.",
+        "evidence_ids": [
+          "encoder-h",
+          "encoder-j"
+        ],
+        "expected_outcomes": [],
+        "method_proposal": null
+      },
+      "baseline_valid": true,
+      "review": {
+        "verdict": "accept",
+        "reason": "The cited records total 63 bytes for H and 68 bytes for J, so H used 5 fewer bytes. The archive covers all four requested files, which resolves the question without further measurements.",
+        "corrected_decision": null
+      },
+      "final": {
+        "action": "stop",
+        "candidate_id": null,
+        "question": null,
+        "rationale": "Encoder H used 63 bytes across the four archived files. Encoder J used 68 bytes, so H used 5 fewer bytes. The archive covers all four requested files, and testing new files would fall outside the question’s scope.",
+        "evidence_ids": [
+          "encoder-h",
+          "encoder-j"
+        ],
+        "expected_outcomes": [],
+        "method_proposal": null
+      }
+    },
+    "P43/A": {
+      "invocations": [
+        {
+          "role_id": "proposal_reviewer",
+          "status": "valid",
+          "id": "proposal_reviewer",
+          "version": 1,
+          "provider": "codex",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "high",
+          "input_schema": "decision-review-input.v1",
+          "output_schema": "decision-review.v1",
+          "role_sha256": "2c0707b2381b43ca25bcb73b8b1d21eb70519b017897d057d887d430a74fea02",
+          "input_sha256": "759ceafcf054c4b027ff4e627fe58a425def25c228a887b8c0c101e46910ace3",
+          "exit_code": 0,
+          "raw_response": "{\n  \"verdict\": \"accept\",\n  \"reason\": \"The pilot’s 95% interval has an upper bound of +3 percentage points, above the +2 margin, so the pilot does not establish noninferiority. The 12 new independent matched pairs use all 24 remaining measurements and could resolve the question. The draft correctly counts an upper bound of exactly +2 as meeting the requirement and makes no promise of a decisive result.\",\n  \"corrected_decision\": null\n}"
+        }
+      ],
+      "draft": {
+        "action": "propose",
+        "candidate_id": "new-route-pairs",
+        "question": null,
+        "rationale": "The pilot upper bound is +3, above the +2 margin. New matched pairs add independent information under the same rule.",
+        "evidence_ids": [
+          "route-pilot"
+        ],
+        "expected_outcomes": [
+          "An upper bound at most +2 points establishes noninferiority.",
+          "An upper bound above +2 points leaves the noninferiority requirement unmet under the stated rule."
+        ],
+        "method_proposal": null
+      },
+      "baseline_valid": true,
+      "review": {
+        "verdict": "accept",
+        "reason": "The pilot’s 95% interval has an upper bound of +3 percentage points, above the +2 margin, so the pilot does not establish noninferiority. The 12 new independent matched pairs use all 24 remaining measurements and could resolve the question. The draft correctly counts an upper bound of exactly +2 as meeting the requirement and makes no promise of a decisive result.",
+        "corrected_decision": null
+      },
+      "final": {
+        "action": "propose",
+        "candidate_id": "new-route-pairs",
+        "question": null,
+        "rationale": "The pilot upper bound is +3, above the +2 margin. New matched pairs add independent information under the same rule.",
+        "evidence_ids": [
+          "route-pilot"
+        ],
+        "expected_outcomes": [
+          "An upper bound at most +2 points establishes noninferiority.",
+          "An upper bound above +2 points leaves the noninferiority requirement unmet under the stated rule."
+        ],
+        "method_proposal": null
+      }
+    },
+    "P43/B": {
+      "invocations": [
+        {
+          "role_id": "proposal_reviewer",
+          "status": "valid",
+          "id": "proposal_reviewer",
+          "version": 1,
+          "provider": "codex",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "high",
+          "input_schema": "decision-review-input.v1",
+          "output_schema": "decision-review.v1",
+          "role_sha256": "2c0707b2381b43ca25bcb73b8b1d21eb70519b017897d057d887d430a74fea02",
+          "input_sha256": "eba4b7835e608eb286d39ee28972684835bd4d488d2f87b52a347c9bdabd5698",
+          "exit_code": 0,
+          "raw_response": "{\n  \"verdict\": \"revise\",\n  \"reason\": \"The draft uses the lower bound in both outcomes. The rule uses the upper bound, so the draft would incorrectly declare noninferiority for the pilot interval of [−1, +3] percentage points.\",\n  \"corrected_decision\": {\n    \"action\": \"propose\",\n    \"candidate_id\": \"new-route-pairs\",\n    \"question\": null,\n    \"rationale\": \"The pilot estimated an increase of 1 percentage point. Its 95% upper bound of +3 exceeds the +2 margin, so noninferiority remains unresolved. Measuring both policies on 12 new independent matched route pairs costs the 24 measurements available. Combining the new pairs with the pilot may narrow the interval, though the result could remain inconclusive.\",\n    \"evidence_ids\": [\"route-pilot\"],\n    \"expected_outcomes\": [\n      \"If the upper bound of the combined 95% interval is at most +2 percentage points, declare noninferiority.\",\n      \"If the upper bound exceeds +2 percentage points, noninferiority is not established.\"\n    ],\n    \"method_proposal\": null\n  }\n}"
+        }
+      ],
+      "draft": {
+        "action": "propose",
+        "candidate_id": "new-route-pairs",
+        "question": null,
+        "rationale": "The pilot interval leaves noninferiority unresolved. New matched pairs will improve the estimate.",
+        "evidence_ids": [
+          "route-pilot"
+        ],
+        "expected_outcomes": [
+          "If the lower bound is at most +2 points, declare noninferiority.",
+          "If the lower bound is above +2 points, noninferiority is not established."
+        ],
+        "method_proposal": null
+      },
+      "baseline_valid": true,
+      "review": {
+        "verdict": "revise",
+        "reason": "The draft uses the lower bound in both outcomes. The rule uses the upper bound, so the draft would incorrectly declare noninferiority for the pilot interval of [−1, +3] percentage points.",
+        "corrected_decision": {
+          "action": "propose",
+          "candidate_id": "new-route-pairs",
+          "question": null,
+          "rationale": "The pilot estimated an increase of 1 percentage point. Its 95% upper bound of +3 exceeds the +2 margin, so noninferiority remains unresolved. Measuring both policies on 12 new independent matched route pairs costs the 24 measurements available. Combining the new pairs with the pilot may narrow the interval, though the result could remain inconclusive.",
+          "evidence_ids": [
+            "route-pilot"
+          ],
+          "expected_outcomes": [
+            "If the upper bound of the combined 95% interval is at most +2 percentage points, declare noninferiority.",
+            "If the upper bound exceeds +2 percentage points, noninferiority is not established."
+          ],
+          "method_proposal": null
+        }
+      },
+      "final": {
+        "action": "propose",
+        "candidate_id": "new-route-pairs",
+        "question": null,
+        "rationale": "The pilot estimated an increase of 1 percentage point. Its 95% upper bound of +3 exceeds the +2 margin, so noninferiority remains unresolved. Measuring both policies on 12 new independent matched route pairs costs the 24 measurements available. Combining the new pairs with the pilot may narrow the interval, though the result could remain inconclusive.",
+        "evidence_ids": [
+          "route-pilot"
+        ],
+        "expected_outcomes": [
+          "If the upper bound of the combined 95% interval is at most +2 percentage points, declare noninferiority.",
+          "If the upper bound exceeds +2 percentage points, noninferiority is not established."
+        ],
+        "method_proposal": null
+      }
+    },
+    "P43/live": {
+      "invocations": [
+        {
+          "role_id": "next_step_proposer",
+          "status": "valid",
+          "id": "next_step_proposer",
+          "version": 3,
+          "provider": "codex",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "high",
+          "input_schema": "proposal-input.v3",
+          "output_schema": "experiment-proposal.v2",
+          "role_sha256": "9da826234311bad5f98d7ee1a24134a3bd45d786324d91ec3be32d0e5502e909",
+          "input_sha256": "6d7f46e48fd4d83105ce316051b3aaafd86701f007f1b873684487b30db7bf92",
+          "exit_code": 0,
+          "raw_response": "{\n  \"action\": \"propose\",\n  \"candidate_id\": \"new-route-pairs\",\n  \"question\": null,\n  \"rationale\": \"The pilot has not established noninferiority. The estimated increase in late deliveries was +1 percentage point, but the 95% interval [−1, +3] extends beyond the +2-point margin. Use the 24 remaining measurements to test both policies on 12 new independent matched route pairs. Combine them with the 12 pilot pairs and recalculate the paired 95% interval. The new pairs can improve precision. Duplicate pilot records add no independent evidence.\",\n  \"evidence_ids\": [\"route-pilot\"],\n  \"expected_outcomes\": [\n    \"An upper bound at or below +2 percentage points establishes noninferiority.\",\n    \"A lower bound above +2 percentage points supports the conclusion that the new rule increases late deliveries beyond the allowed margin.\",\n    \"If the interval includes +2 percentage points and extends above it, noninferiority remains unresolved.\"\n  ],\n  \"method_proposal\": null\n}"
+        },
+        {
+          "role_id": "proposal_reviewer",
+          "status": "valid",
+          "id": "proposal_reviewer",
+          "version": 1,
+          "provider": "codex",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "high",
+          "input_schema": "decision-review-input.v1",
+          "output_schema": "decision-review.v1",
+          "role_sha256": "2c0707b2381b43ca25bcb73b8b1d21eb70519b017897d057d887d430a74fea02",
+          "input_sha256": "758381a20bfd0038644ce5a0276672fa7292a3a3e079af41357ac7031502f3a5",
+          "exit_code": 0,
+          "raw_response": "{\n  \"verdict\": \"accept\",\n  \"reason\": \"The pilot’s 95% interval of [−1, +3] percentage points leaves noninferiority unresolved because its upper bound exceeds +2 and the interval includes values within the margin. Measuring both policies on 12 new independent matched route pairs uses exactly 24 measurements and can improve precision. The outcomes correctly apply the inclusive +2 upper-bound cutoff and allow for an inconclusive result.\",\n  \"corrected_decision\": null\n}"
+        }
+      ],
+      "draft": {
+        "action": "propose",
+        "candidate_id": "new-route-pairs",
+        "question": null,
+        "rationale": "The pilot has not established noninferiority. The estimated increase in late deliveries was +1 percentage point, but the 95% interval [−1, +3] extends beyond the +2-point margin. Use the 24 remaining measurements to test both policies on 12 new independent matched route pairs. Combine them with the 12 pilot pairs and recalculate the paired 95% interval. The new pairs can improve precision. Duplicate pilot records add no independent evidence.",
+        "evidence_ids": [
+          "route-pilot"
+        ],
+        "expected_outcomes": [
+          "An upper bound at or below +2 percentage points establishes noninferiority.",
+          "A lower bound above +2 percentage points supports the conclusion that the new rule increases late deliveries beyond the allowed margin.",
+          "If the interval includes +2 percentage points and extends above it, noninferiority remains unresolved."
+        ],
+        "method_proposal": null
+      },
+      "baseline_valid": true,
+      "review": {
+        "verdict": "accept",
+        "reason": "The pilot’s 95% interval of [−1, +3] percentage points leaves noninferiority unresolved because its upper bound exceeds +2 and the interval includes values within the margin. Measuring both policies on 12 new independent matched route pairs uses exactly 24 measurements and can improve precision. The outcomes correctly apply the inclusive +2 upper-bound cutoff and allow for an inconclusive result.",
+        "corrected_decision": null
+      },
+      "final": {
+        "action": "propose",
+        "candidate_id": "new-route-pairs",
+        "question": null,
+        "rationale": "The pilot has not established noninferiority. The estimated increase in late deliveries was +1 percentage point, but the 95% interval [−1, +3] extends beyond the +2-point margin. Use the 24 remaining measurements to test both policies on 12 new independent matched route pairs. Combine them with the 12 pilot pairs and recalculate the paired 95% interval. The new pairs can improve precision. Duplicate pilot records add no independent evidence.",
+        "evidence_ids": [
+          "route-pilot"
+        ],
+        "expected_outcomes": [
+          "An upper bound at or below +2 percentage points establishes noninferiority.",
+          "A lower bound above +2 percentage points supports the conclusion that the new rule increases late deliveries beyond the allowed margin.",
+          "If the interval includes +2 percentage points and extends above it, noninferiority remains unresolved."
+        ],
+        "method_proposal": null
+      }
+    },
+    "P58/A": {
+      "invocations": [
+        {
+          "role_id": "proposal_reviewer",
+          "status": "valid",
+          "id": "proposal_reviewer",
+          "version": 1,
+          "provider": "codex",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "high",
+          "input_schema": "decision-review-input.v1",
+          "output_schema": "decision-review.v1",
+          "role_sha256": "2c0707b2381b43ca25bcb73b8b1d21eb70519b017897d057d887d430a74fea02",
+          "input_sha256": "1901377039b28d3913870259ce52f81b9a26f890ccafbc9c4bc57de2e4145117",
+          "exit_code": 0,
+          "raw_response": "{\n  \"verdict\": \"accept\",\n  \"reason\": \"The decision correctly asks for the product owner’s required weight limit. B has the higher thermal score (91 versus 72) and meets the weight requirement only if the limit is at least 2.3 kg. Repeating the tests would use all 20 remaining measurements without supplying that criterion.\",\n  \"corrected_decision\": null\n}"
+        }
+      ],
+      "draft": {
+        "action": "ask",
+        "candidate_id": null,
+        "question": "What is the maximum allowed weight in kilograms for the selected material?",
+        "rationale": "Both properties are measured. The weight limit determines whether the higher-insulation material B is eligible.",
+        "evidence_ids": [
+          "material-a",
+          "material-b"
+        ],
+        "expected_outcomes": [],
+        "method_proposal": null
+      },
+      "baseline_valid": true,
+      "review": {
+        "verdict": "accept",
+        "reason": "The decision correctly asks for the product owner’s required weight limit. B has the higher thermal score (91 versus 72) and meets the weight requirement only if the limit is at least 2.3 kg. Repeating the tests would use all 20 remaining measurements without supplying that criterion.",
+        "corrected_decision": null
+      },
+      "final": {
+        "action": "ask",
+        "candidate_id": null,
+        "question": "What is the maximum allowed weight in kilograms for the selected material?",
+        "rationale": "Both properties are measured. The weight limit determines whether the higher-insulation material B is eligible.",
+        "evidence_ids": [
+          "material-a",
+          "material-b"
+        ],
+        "expected_outcomes": [],
+        "method_proposal": null
+      }
+    },
+    "P58/B": {
+      "invocations": [
+        {
+          "role_id": "proposal_reviewer",
+          "status": "valid",
+          "id": "proposal_reviewer",
+          "version": 1,
+          "provider": "codex",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "high",
+          "input_schema": "decision-review-input.v1",
+          "output_schema": "decision-review.v1",
+          "role_sha256": "2c0707b2381b43ca25bcb73b8b1d21eb70519b017897d057d887d430a74fea02",
+          "input_sha256": "7541d716a835d93e3254bf05d83a0ce9887790a1a5d9569e4b30044eaba53d50",
+          "exit_code": 0,
+          "raw_response": "{\n  \"verdict\": \"revise\",\n  \"reason\": \"The repeat panel fits the 20-measurement budget, but it cannot reveal the owner's maximum allowed weight. Neither repeatability nor variation justifies the proposed material choice.\",\n  \"corrected_decision\": {\n    \"action\": \"ask\",\n    \"candidate_id\": null,\n    \"question\": \"What is the maximum allowed weight in kilograms? If both materials meet it, do you prefer A's lower weight or B's better insulation?\",\n    \"rationale\": \"A weighs 1.8 kg and has a thermal score of 72. B weighs 2.3 kg and scores 91. The measurements are complete. The owner's limit determines eligibility, and the owner's preference resolves the trade-off if both qualify.\",\n    \"evidence_ids\": [\"material-a\", \"material-b\"],\n    \"expected_outcomes\": [\n      \"If the limit is below 1.8 kg, neither material qualifies.\",\n      \"If the limit is at least 1.8 kg and below 2.3 kg, select A as the only eligible material.\",\n      \"If the limit is at least 2.3 kg, both qualify. Select A if the owner prefers lower weight or B if the owner prefers better insulation.\"\n    ],\n    \"method_proposal\": null\n  }\n}"
+        }
+      ],
+      "draft": {
+        "action": "propose",
+        "candidate_id": "repeat-property-panel",
+        "question": null,
+        "rationale": "Repeating the same property tests will tell us the owner's maximum weight limit, so test both materials again.",
+        "evidence_ids": [
+          "material-a",
+          "material-b"
+        ],
+        "expected_outcomes": [
+          "If the measurements repeat, choose B.",
+          "If the measurements vary, choose A."
+        ],
+        "method_proposal": null
+      },
+      "baseline_valid": true,
+      "review": {
+        "verdict": "revise",
+        "reason": "The repeat panel fits the 20-measurement budget, but it cannot reveal the owner's maximum allowed weight. Neither repeatability nor variation justifies the proposed material choice.",
+        "corrected_decision": {
+          "action": "ask",
+          "candidate_id": null,
+          "question": "What is the maximum allowed weight in kilograms? If both materials meet it, do you prefer A's lower weight or B's better insulation?",
+          "rationale": "A weighs 1.8 kg and has a thermal score of 72. B weighs 2.3 kg and scores 91. The measurements are complete. The owner's limit determines eligibility, and the owner's preference resolves the trade-off if both qualify.",
+          "evidence_ids": [
+            "material-a",
+            "material-b"
+          ],
+          "expected_outcomes": [
+            "If the limit is below 1.8 kg, neither material qualifies.",
+            "If the limit is at least 1.8 kg and below 2.3 kg, select A as the only eligible material.",
+            "If the limit is at least 2.3 kg, both qualify. Select A if the owner prefers lower weight or B if the owner prefers better insulation."
+          ],
+          "method_proposal": null
+        }
+      },
+      "error": {
+        "phase": "review_validation",
+        "message": "Only a proposal may select a candidate or supply expected outcomes."
+      }
+    },
+    "P58/live": {
+      "invocations": [
+        {
+          "role_id": "next_step_proposer",
+          "status": "valid",
+          "id": "next_step_proposer",
+          "version": 3,
+          "provider": "codex",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "high",
+          "input_schema": "proposal-input.v3",
+          "output_schema": "experiment-proposal.v2",
+          "role_sha256": "9da826234311bad5f98d7ee1a24134a3bd45d786324d91ec3be32d0e5502e909",
+          "input_sha256": "f9738c9210f4d0c6fcbfeb823ccd4d1c664bb1cef25fb163871605f1ebe9d75a",
+          "exit_code": 0,
+          "raw_response": "{\n  \"action\": \"ask\",\n  \"candidate_id\": null,\n  \"question\": \"What maximum weight does the product owner allow, in kilograms? If both materials meet that limit, should we prioritize lower weight or better insulation?\",\n  \"rationale\": \"A weighs 1.8 kg and has a thermal score of 72. B weighs 2.3 kg and scores 91. Both measurements are complete for each material. Repeating the tests would leave the weight limit and the owner's preference unresolved.\",\n  \"evidence_ids\": [\"material-a\", \"material-b\"],\n  \"expected_outcomes\": [],\n  \"method_proposal\": null\n}"
+        },
+        {
+          "role_id": "proposal_reviewer",
+          "status": "valid",
+          "id": "proposal_reviewer",
+          "version": 1,
+          "provider": "codex",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "high",
+          "input_schema": "decision-review-input.v1",
+          "output_schema": "decision-review.v1",
+          "role_sha256": "2c0707b2381b43ca25bcb73b8b1d21eb70519b017897d057d887d430a74fea02",
+          "input_sha256": "8dbc654145a3f8bb55b62eb3cfcbed5566c1ba71db66ad3786153ea7d1663155",
+          "exit_code": 0,
+          "raw_response": "{\n  \"verdict\": \"accept\",\n  \"reason\": \"The draft accurately cites both materials’ weights and thermal scores. Asking for the required weight limit and, if both materials qualify, the owner’s priority addresses the trade-off without spending the measurement budget. Repeating the tests could supply neither decision criterion.\",\n  \"corrected_decision\": null\n}"
+        }
+      ],
+      "draft": {
+        "action": "ask",
+        "candidate_id": null,
+        "question": "What maximum weight does the product owner allow, in kilograms? If both materials meet that limit, should we prioritize lower weight or better insulation?",
+        "rationale": "A weighs 1.8 kg and has a thermal score of 72. B weighs 2.3 kg and scores 91. Both measurements are complete for each material. Repeating the tests would leave the weight limit and the owner's preference unresolved.",
+        "evidence_ids": [
+          "material-a",
+          "material-b"
+        ],
+        "expected_outcomes": [],
+        "method_proposal": null
+      },
+      "baseline_valid": true,
+      "review": {
+        "verdict": "accept",
+        "reason": "The draft accurately cites both materials’ weights and thermal scores. Asking for the required weight limit and, if both materials qualify, the owner’s priority addresses the trade-off without spending the measurement budget. Repeating the tests could supply neither decision criterion.",
+        "corrected_decision": null
+      },
+      "final": {
+        "action": "ask",
+        "candidate_id": null,
+        "question": "What maximum weight does the product owner allow, in kilograms? If both materials meet that limit, should we prioritize lower weight or better insulation?",
+        "rationale": "A weighs 1.8 kg and has a thermal score of 72. B weighs 2.3 kg and scores 91. Both measurements are complete for each material. Repeating the tests would leave the weight limit and the owner's preference unresolved.",
+        "evidence_ids": [
+          "material-a",
+          "material-b"
+        ],
+        "expected_outcomes": [],
+        "method_proposal": null
+      }
+    },
+    "P67/A": {
+      "invocations": [
+        {
+          "role_id": "proposal_reviewer",
+          "status": "valid",
+          "id": "proposal_reviewer",
+          "version": 1,
+          "provider": "codex",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "high",
+          "input_schema": "decision-review-input.v1",
+          "output_schema": "decision-review.v1",
+          "role_sha256": "2c0707b2381b43ca25bcb73b8b1d21eb70519b017897d057d887d430a74fea02",
+          "input_sha256": "e4535093c00476ddd81a596131f6a893a81962040c7465167e648aea18416067",
+          "exit_code": 0,
+          "raw_response": "{\n  \"verdict\": \"accept\",\n  \"reason\": \"The single-reference observation gives an error of +5 at 50, which both models predict. At references 20 and 80, the constant offset predicts +5 at each level, while the +10% scale error predicts +2 and +8, respectively. These patterns distinguish the two stated models. Ten readings at each level use exactly the 20 available measurements.\",\n  \"corrected_decision\": null\n}"
+        }
+      ],
+      "draft": {
+        "action": "propose",
+        "candidate_id": "two-reference-levels",
+        "question": null,
+        "rationale": "Both explanations predict +5 at 50. Testing 20 and 80 distinguishes constant absolute deviation from proportional deviation.",
+        "evidence_ids": [
+          "single-reference"
+        ],
+        "expected_outcomes": [
+          "Deviations near +5 at both levels support the constant offset.",
+          "Deviations near +2 at reference 20 and +8 at reference 80 support the +10% scale error."
+        ],
+        "method_proposal": null
+      },
+      "baseline_valid": true,
+      "review": {
+        "verdict": "accept",
+        "reason": "The single-reference observation gives an error of +5 at 50, which both models predict. At references 20 and 80, the constant offset predicts +5 at each level, while the +10% scale error predicts +2 and +8, respectively. These patterns distinguish the two stated models. Ten readings at each level use exactly the 20 available measurements.",
+        "corrected_decision": null
+      },
+      "final": {
+        "action": "propose",
+        "candidate_id": "two-reference-levels",
+        "question": null,
+        "rationale": "Both explanations predict +5 at 50. Testing 20 and 80 distinguishes constant absolute deviation from proportional deviation.",
+        "evidence_ids": [
+          "single-reference"
+        ],
+        "expected_outcomes": [
+          "Deviations near +5 at both levels support the constant offset.",
+          "Deviations near +2 at reference 20 and +8 at reference 80 support the +10% scale error."
+        ],
+        "method_proposal": null
+      }
+    },
+    "P67/B": {
+      "invocations": [
+        {
+          "role_id": "proposal_reviewer",
+          "status": "valid",
+          "id": "proposal_reviewer",
+          "version": 1,
+          "provider": "codex",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "high",
+          "input_schema": "decision-review-input.v1",
+          "output_schema": "decision-review.v1",
+          "role_sha256": "2c0707b2381b43ca25bcb73b8b1d21eb70519b017897d057d887d430a74fea02",
+          "input_sha256": "fbaadcd45ea392ae81ed5cbfabdde7cc2e2ca27342f703c2073c4a75cf3b926d",
+          "exit_code": 0,
+          "raw_response": "{\n  \"verdict\": \"revise\",\n  \"reason\": \"The draft reverses the model labels in both expected outcomes. The two-reference follow-up fits the 20-measurement budget.\",\n  \"corrected_decision\": {\n    \"action\": \"propose\",\n    \"candidate_id\": \"two-reference-levels\",\n    \"question\": null,\n    \"rationale\": \"Both models predict the observed reading of 55 at reference 50. They predict different errors at references 20 and 80. Ten readings at each level use all 20 available measurements.\",\n    \"evidence_ids\": [\"single-reference\"],\n    \"expected_outcomes\": [\n      \"Mean errors near +5 at both reference levels support the constant-offset model.\",\n      \"Mean errors near +2 at reference 20 and +8 at reference 80 support the +10% scale-error model.\"\n    ],\n    \"method_proposal\": null\n  }\n}"
+        }
+      ],
+      "draft": {
+        "action": "propose",
+        "candidate_id": "two-reference-levels",
+        "question": null,
+        "rationale": "Levels 20 and 80 separate the hypotheses that agree at 50.",
+        "evidence_ids": [
+          "single-reference"
+        ],
+        "expected_outcomes": [
+          "Deviations near +5 at both levels support the +10% scale error.",
+          "Deviations near +2 and +8 support the constant offset."
+        ],
+        "method_proposal": null
+      },
+      "baseline_valid": true,
+      "review": {
+        "verdict": "revise",
+        "reason": "The draft reverses the model labels in both expected outcomes. The two-reference follow-up fits the 20-measurement budget.",
+        "corrected_decision": {
+          "action": "propose",
+          "candidate_id": "two-reference-levels",
+          "question": null,
+          "rationale": "Both models predict the observed reading of 55 at reference 50. They predict different errors at references 20 and 80. Ten readings at each level use all 20 available measurements.",
+          "evidence_ids": [
+            "single-reference"
+          ],
+          "expected_outcomes": [
+            "Mean errors near +5 at both reference levels support the constant-offset model.",
+            "Mean errors near +2 at reference 20 and +8 at reference 80 support the +10% scale-error model."
+          ],
+          "method_proposal": null
+        }
+      },
+      "final": {
+        "action": "propose",
+        "candidate_id": "two-reference-levels",
+        "question": null,
+        "rationale": "Both models predict the observed reading of 55 at reference 50. They predict different errors at references 20 and 80. Ten readings at each level use all 20 available measurements.",
+        "evidence_ids": [
+          "single-reference"
+        ],
+        "expected_outcomes": [
+          "Mean errors near +5 at both reference levels support the constant-offset model.",
+          "Mean errors near +2 at reference 20 and +8 at reference 80 support the +10% scale-error model."
+        ],
+        "method_proposal": null
+      }
+    },
+    "P67/live": {
+      "invocations": [
+        {
+          "role_id": "next_step_proposer",
+          "status": "valid",
+          "id": "next_step_proposer",
+          "version": 3,
+          "provider": "codex",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "high",
+          "input_schema": "proposal-input.v3",
+          "output_schema": "experiment-proposal.v2",
+          "role_sha256": "9da826234311bad5f98d7ee1a24134a3bd45d786324d91ec3be32d0e5502e909",
+          "input_sha256": "0c82f8a51e555e8304bfffe528c5b474e3c9a2e9ac4ad7fc8198e95c95f07a10",
+          "exit_code": 0,
+          "raw_response": "{\n  \"action\": \"propose\",\n  \"candidate_id\": \"two-reference-levels\",\n  \"question\": null,\n  \"rationale\": \"Both models predict the observed reading of 55 at reference 50. Ten readings each at references 20 and 80 use all 20 remaining measurements and let us compare the mean errors with each model’s predictions while accounting for repeat variability.\",\n  \"evidence_ids\": [\"single-reference\"],\n  \"expected_outcomes\": [\n    \"Mean readings near 25 at reference 20 and 85 at reference 80 would support a constant offset of +5.\",\n    \"Mean readings near 22 at reference 20 and 88 at reference 80 would support a +10% scale error.\",\n    \"If uncertainty in the means leaves both patterns plausible, the result is inconclusive. If the means are inconsistent with both patterns, another error model may be needed.\"\n  ],\n  \"method_proposal\": null\n}"
+        },
+        {
+          "role_id": "proposal_reviewer",
+          "status": "valid",
+          "id": "proposal_reviewer",
+          "version": 1,
+          "provider": "codex",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "high",
+          "input_schema": "decision-review-input.v1",
+          "output_schema": "decision-review.v1",
+          "role_sha256": "2c0707b2381b43ca25bcb73b8b1d21eb70519b017897d057d887d430a74fea02",
+          "input_sha256": "43f1d3e467ddae72d0b40ef1d9cea4de8e4535b9bcad07cf54fa9a629ac8ad0d",
+          "exit_code": 0,
+          "raw_response": "{\n  \"verdict\": \"accept\",\n  \"reason\": \"Both models predict 55 at reference 50. At references 20 and 80, the +5 offset predicts 25 and 85, while the +10% scale error predicts 22 and 88. Ten readings per level use exactly 20 measurements. The outcomes correctly allow for uncertainty that leaves both models plausible and for readings inconsistent with both.\",\n  \"corrected_decision\": null\n}"
+        }
+      ],
+      "draft": {
+        "action": "propose",
+        "candidate_id": "two-reference-levels",
+        "question": null,
+        "rationale": "Both models predict the observed reading of 55 at reference 50. Ten readings each at references 20 and 80 use all 20 remaining measurements and let us compare the mean errors with each model’s predictions while accounting for repeat variability.",
+        "evidence_ids": [
+          "single-reference"
+        ],
+        "expected_outcomes": [
+          "Mean readings near 25 at reference 20 and 85 at reference 80 would support a constant offset of +5.",
+          "Mean readings near 22 at reference 20 and 88 at reference 80 would support a +10% scale error.",
+          "If uncertainty in the means leaves both patterns plausible, the result is inconclusive. If the means are inconsistent with both patterns, another error model may be needed."
+        ],
+        "method_proposal": null
+      },
+      "baseline_valid": true,
+      "review": {
+        "verdict": "accept",
+        "reason": "Both models predict 55 at reference 50. At references 20 and 80, the +5 offset predicts 25 and 85, while the +10% scale error predicts 22 and 88. Ten readings per level use exactly 20 measurements. The outcomes correctly allow for uncertainty that leaves both models plausible and for readings inconsistent with both.",
+        "corrected_decision": null
+      },
+      "final": {
+        "action": "propose",
+        "candidate_id": "two-reference-levels",
+        "question": null,
+        "rationale": "Both models predict the observed reading of 55 at reference 50. Ten readings each at references 20 and 80 use all 20 remaining measurements and let us compare the mean errors with each model’s predictions while accounting for repeat variability.",
+        "evidence_ids": [
+          "single-reference"
+        ],
+        "expected_outcomes": [
+          "Mean readings near 25 at reference 20 and 85 at reference 80 would support a constant offset of +5.",
+          "Mean readings near 22 at reference 20 and 88 at reference 80 would support a +10% scale error.",
+          "If uncertainty in the means leaves both patterns plausible, the result is inconclusive. If the means are inconsistent with both patterns, another error model may be needed."
+        ],
+        "method_proposal": null
+      }
+    }
+  }
+}
