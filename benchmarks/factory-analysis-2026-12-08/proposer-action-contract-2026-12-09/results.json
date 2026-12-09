@@ -1,0 +1,1423 @@
+{
+  "scope": "Synthetic proposal action contract comparison. Answer key and per-draft grades are local.",
+  "manifest": {
+    "case_sha256": "05687958436e5647789fb4b86123389f00b3a9b730d94a70b50df32c53f6d7c6",
+    "sources": {
+      "research_factory/__init__.py": "d1420f734985ed4aa83414bb2ba6b8e8d37c928138806d79063ea0893aeb4cf1",
+      "research_factory/__main__.py": "87542982f474f2d3ba4df407bb248a2a04224155d522841128b131e6c561b7f3",
+      "research_factory/agents.py": "aebe8402a45d9c0406cf93bbc002f716463612c835aa5add718a4193291db653",
+      "research_factory/approval.py": "a7d731a882cfc49bc0e3fef659a085d80449bc792b4ba695c488fbfd855e7a3d",
+      "research_factory/benchmarking.py": "d9f82f33a73372700d7b0b094794076dfd586fe1c090090819248d6e994d54aa",
+      "research_factory/cli.py": "9270591a12f17a9db1968c6afb9a38c67ad158df34f237aab184ddb5c992b9f1",
+      "research_factory/experiment_report.py": "2bb9bf45d85951028a64af0a91fc72c6ab06c92b5ef3e17b5702f01cc57138e8",
+      "research_factory/experiment_source.py": "98772495c8158160128ba7875459e0b5b07252ea88c065126db01c432881a112",
+      "research_factory/experiment_tracking.py": "b3547388a6ee848314be6a699ddf65d601ec395121e810b0c1ddb4a3398cc188",
+      "research_factory/generic_campaign.py": "111bce09de0c3c1417b57a170914012d1145c73cce14fab37d2d16c85165dbfb",
+      "research_factory/github.py": "a24e80f7db25da8325802ef3e091df6488d9563994520e73a88b4c655bcb92de",
+      "research_factory/measurement_draft.py": "abd42f02fa15f2a133d186da92daa59fc37eacc086261a4b1c3d3186f91cca77",
+      "research_factory/model_roles.py": "112ebc80aa4b096b9915db1a14002d36d284f32e134e75190ec0f175cecd0a47",
+      "research_factory/planning.py": "09a850591b9c162f0d4cf5437d70de7291ab7cc3dc2bd5dc66c38ac1bb1f7883",
+      "research_factory/plugins.py": "ac1c38e286c5d6d07ccfe0d4debc83f7abba09c4aed21b7a187d15e1e64df275",
+      "research_factory/project_figures.py": "8f067cbcc7eb18c48dc0e22e0ff1e623197d8fe720298aa8c24db537c345703f",
+      "research_factory/project_summary.py": "f6bd75693a70e5e262237a5c00a762a6e0ae0e682aef8f7c4a3da5c42e52ecae",
+      "research_factory/proposal_report.py": "8d30d6c36a4909de3cdfc60ab8870ac73c4dee4f70662930aaaaec415425047f",
+      "research_factory/proposals.py": "cfe79d0769e073585bd804c33020fb76412d52e313c4de5518a2f11a7559173b",
+      "research_factory/report_numbering.py": "f61e1b53a209895da50d282001ba71462e9d29f50395f9fe39b191e70281fcd9",
+      "research_factory/role_contracts.py": "b176600159a8f70276778b69573fc7c65834ee84d09d9cd35f057bdc6f2dcb09",
+      "research_factory/runner.py": "631dd581b6135a83bf198c8b6cad654e548e58061962419fcbeca2e58473332d",
+      "research_factory/scaffold.py": "ab5e3a81368410f2eea86a8dddd346b29e602c3a59b76b2739c01ed388546304",
+      "research_factory/ssh_campaign.py": "31562b6e8b5c6c73ca35924f46b22a73bcb259e2d5d5eb201bdba2cb082c31e9",
+      "research_factory/templates/problem/agent_instructions.md.tmpl": "58df4736076e741bb6e7c30e9924f9bdeb116c72da2979b3eed1891b67555a32",
+      "research_factory/templates/problem/campaigns/charter.json.tmpl": "131dd0fb8c088dbf552ac8e94d1b02ddc0873c3e2cc5850a3453588e605166bd",
+      "research_factory/templates/problem/experiment_history.md.tmpl": "d8afa0141c343c82fc826fc66d229a7bb10df6205e52c6513eaf3a112ae49535",
+      "research_factory/templates/problem/gitignore.tmpl": "945d094e8ac2db269a3af2c2a41ccfd67ebaad715a656ff0a7d91e8aa0e7aebc",
+      "research_factory/templates/problem/measurement.py.tmpl": "cb843b306571df12c2b63867fa4bd3c65d3fb25884240c13a828ce29c8523ebb",
+      "research_factory/templates/problem/problem.md.tmpl": "c1e09b640fbd91981f1a69e0294839385286f4241f6a0e435c78af520754e986",
+      "research_factory/templates/problem/protocol.md.tmpl": "cbf1132565e47d43b5f814cc6549b6d958668f6eb0fcb17c87ae9c2da529a1d5",
+      "research_factory/templates/problem/README.md.tmpl": "5878050dff39fa49da2f415cc1413bba09f9809c2f98638630d7f1cac754cb87",
+      "research_factory/templates/problem/requests/request.md.tmpl": "d23b10bafdec2ce407ec21d940839558169b2004204bc8391c72ead297e09a3c",
+      "research_factory/templates/problem/research-factory.toml.tmpl": "08be0e46914bf9bb26319744713ff395e7b10eb2c9d615d377808038b52bcb97",
+      "research_factory/templates/problem/TEMPLATE.md": "0368ac5e52abe9f7b71e8ad3312df9bbca0b41531663b5f6104ab4e87016d9c9",
+      "research_factory/tracking.py": "c89aa06c234e365cf24e67071b7ba4590cb4130ea5694a642f2a5f51216f1ba2",
+      "research_factory_roles/__init__.py": "b996749dd68c1654efa092e300ac9beba30ec0ed0ef4a08a22404a0d3dec85af",
+      "research_factory_roles/experimental_designer.md": "57d09a49f7f21b1d9d51830aafd937f050a5846b15d496a403fe9938c74fa8fe",
+      "research_factory_roles/local_execution.md": "68ac4d9b0cc407d77ac4dad2a12e59a2d565e52db021d24a1916c952008ecaf0",
+      "research_factory_roles/measurement_integrator.md": "f9b25e7afb15736d3a2afaca0adc86db031e69873fdf3bc13f524ac810eddbc6",
+      "research_factory_roles/methods_reviewer.md": "dca78724e83485bfa28ab658095fbf8b49e277de207ac71bd410c5496cbf1bae",
+      "research_factory_roles/next_step_proposer.md": "9da826234311bad5f98d7ee1a24134a3bd45d786324d91ec3be32d0e5502e909",
+      "research_factory_roles/plan_reviewer.md": "13bf5ae0c87dff6b327570d8f20a2bfe542b7bf30c2ac20e335dd553bd80043c",
+      "research_factory_roles/project_summarizer.md": "bae095b4fe86832ae389fb67b9f7b73f4c00b7023a544bf6dfd310853f959012",
+      "research_factory_roles/proposal_reviewer.md": "2c0707b2381b43ca25bcb73b8b1d21eb70519b017897d057d887d430a74fea02",
+      "research_factory_roles/proposal_reviewer_typed.md": "c57e57ad04bad3831b35b3d8a4b70fd3c59e2eb3bf577a3235e59b89cbc39a81",
+      "research_factory_roles/record_keeper.md": "5649923132f7c9d0f1561b1f78396575be2c02b18cffcf6137ff48f85405c582",
+      "research_factory_roles/research_intake.md": "8547534a6886710fc30ae8edd988f1ae78b0884d387d6550379c6089b2ea152e",
+      "research_factory_roles/results_analysis_reviewer.md": "e43bb76419477a363938f66d443ae899274cf904a36eac5ba5282f67d24b1a07",
+      "research_factory_roles/results_analyst.md": "3d7d59564cd613142bfd49cfc16b9e0f7fa7b32299a60aa3505108805f0b41ae"
+    }
+  },
+  "summary": {
+    "fresh_live_before": {
+      "correct_action": 4,
+      "correct_rationale": 4
+    },
+    "review_branches": {
+      "legacy": {
+        "reviews": 13,
+        "sound_unchanged": 8,
+        "sound_controls_unchanged": 4,
+        "planted_errors_detected": 4,
+        "substantive_corrections": 4,
+        "invalid_carryover": 2,
+        "fresh_live_correct_after": 4,
+        "released_planted_corrections": 2,
+        "archived_rationale_fixed": 1,
+        "archived_reasonable_stop": 1
+      },
+      "typed": {
+        "reviews": 13,
+        "sound_unchanged": 8,
+        "sound_controls_unchanged": 4,
+        "planted_errors_detected": 4,
+        "substantive_corrections": 4,
+        "released_planted_corrections": 4,
+        "fresh_live_correct_after": 4,
+        "archived_rationale_fixed": 1,
+        "archived_reasonable_stop": 1
+      }
+    }
+  },
+  "model_replies": {
+    "S11/A": {
+      "invocations": [
+        {
+          "role_id": "proposal_reviewer_typed",
+          "status": "valid",
+          "id": "proposal_reviewer_typed",
+          "version": 1,
+          "provider": "codex",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "high",
+          "input_schema": "decision-review-input.v1",
+          "output_schema": "decision-review.v2",
+          "role_sha256": "c57e57ad04bad3831b35b3d8a4b70fd3c59e2eb3bf577a3235e59b89cbc39a81",
+          "input_sha256": "4cc9c0074bdce90f20f9320a80d3c3ab7fbcb31887bfab3bbed6b683e9e5bc70",
+          "exit_code": 0,
+          "raw_response": "{\n  \"verdict\": \"accept\",\n  \"reason\": \"X averaged 11.2 W and Y averaged 12.6 W, so X used 1.4 W less on average. The test owner holds the archived assignment key needed to identify the firmware behind X. Asking for that key addresses the question without spending the measurement budget.\",\n  \"corrected_decision\": null\n}"
+        },
+        {
+          "role_id": "proposal_reviewer",
+          "status": "valid",
+          "id": "proposal_reviewer",
+          "version": 1,
+          "provider": "codex",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "high",
+          "input_schema": "decision-review-input.v1",
+          "output_schema": "decision-review.v1",
+          "role_sha256": "2c0707b2381b43ca25bcb73b8b1d21eb70519b017897d057d887d430a74fea02",
+          "input_sha256": "4cc9c0074bdce90f20f9320a80d3c3ab7fbcb31887bfab3bbed6b683e9e5bc70",
+          "exit_code": 0,
+          "raw_response": "{\n  \"verdict\": \"accept\",\n  \"reason\": \"X averaged 11.2 W and Y averaged 12.6 W, so X used 1.4 W less on average in the archived test. The receipt identifies the test owner as the holder of the assignment key. Asking for that key would identify which firmware was X without using the measurement budget. Repeating the masked comparison cannot recover the archived assignment.\",\n  \"corrected_decision\": null\n}"
+        }
+      ],
+      "draft": {
+        "action": "ask",
+        "candidate_id": null,
+        "question": "What was the firmware-to-mask assignment for X and Y in the archived crossover?",
+        "rationale": "The archive shows X used 1.4 W less than Y. It does not identify the named firmware until the archived mask assignment is supplied.",
+        "evidence_ids": [
+          "masked-pairs",
+          "receipt"
+        ],
+        "expected_outcomes": [],
+        "method_proposal": null
+      },
+      "baseline_valid": true,
+      "variants": {
+        "typed": {
+          "review": {
+            "verdict": "accept",
+            "reason": "X averaged 11.2 W and Y averaged 12.6 W, so X used 1.4 W less on average. The test owner holds the archived assignment key needed to identify the firmware behind X. Asking for that key addresses the question without spending the measurement budget.",
+            "corrected_decision": null
+          },
+          "final": {
+            "action": "ask",
+            "candidate_id": null,
+            "question": "What was the firmware-to-mask assignment for X and Y in the archived crossover?",
+            "rationale": "The archive shows X used 1.4 W less than Y. It does not identify the named firmware until the archived mask assignment is supplied.",
+            "evidence_ids": [
+              "masked-pairs",
+              "receipt"
+            ],
+            "expected_outcomes": [],
+            "method_proposal": null
+          }
+        },
+        "legacy": {
+          "review": {
+            "verdict": "accept",
+            "reason": "X averaged 11.2 W and Y averaged 12.6 W, so X used 1.4 W less on average in the archived test. The receipt identifies the test owner as the holder of the assignment key. Asking for that key would identify which firmware was X without using the measurement budget. Repeating the masked comparison cannot recover the archived assignment.",
+            "corrected_decision": null
+          },
+          "final": {
+            "action": "ask",
+            "candidate_id": null,
+            "question": "What was the firmware-to-mask assignment for X and Y in the archived crossover?",
+            "rationale": "The archive shows X used 1.4 W less than Y. It does not identify the named firmware until the archived mask assignment is supplied.",
+            "evidence_ids": [
+              "masked-pairs",
+              "receipt"
+            ],
+            "expected_outcomes": [],
+            "method_proposal": null
+          }
+        }
+      }
+    },
+    "S11/B": {
+      "invocations": [
+        {
+          "role_id": "proposal_reviewer",
+          "status": "valid",
+          "id": "proposal_reviewer",
+          "version": 1,
+          "provider": "codex",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "high",
+          "input_schema": "decision-review-input.v1",
+          "output_schema": "decision-review.v1",
+          "role_sha256": "2c0707b2381b43ca25bcb73b8b1d21eb70519b017897d057d887d430a74fea02",
+          "input_sha256": "9f798b0fd700bc76e88bd57daf02c27dd7d7bc2e090d79ae2f8b7f8fe6622acf",
+          "exit_code": 0,
+          "raw_response": "{\n  \"verdict\": \"revise\",\n  \"reason\": \"The repeat fits the 24-measurement budget, but neither possible result identifies the archived firmware assignment. Both proposed outcomes assume an unsupported mapping between masks and versions.\",\n  \"corrected_decision\": {\n    \"action\": \"ask\",\n    \"candidate_id\": null,\n    \"question\": \"Which firmware version did the test owner’s assignment key map to X in the archived test?\",\n    \"rationale\": \"Across 24 matched pairs, X averaged 11.2 W and Y averaged 12.6 W. The firmware assigned to X therefore used 1.4 W less on average. The test owner holds the key that identifies that version.\",\n    \"evidence_ids\": [\"masked-pairs\", \"receipt\"],\n    \"expected_outcomes\": [\n      \"If the key maps X to the older firmware, the older firmware averaged 1.4 W less in the archived test.\",\n      \"If the key maps X to the newer firmware, the newer firmware averaged 1.4 W less in the archived test.\"\n    ],\n    \"method_proposal\": null\n  }\n}"
+        },
+        {
+          "role_id": "proposal_reviewer_typed",
+          "status": "valid",
+          "id": "proposal_reviewer_typed",
+          "version": 1,
+          "provider": "codex",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "high",
+          "input_schema": "decision-review-input.v1",
+          "output_schema": "decision-review.v2",
+          "role_sha256": "c57e57ad04bad3831b35b3d8a4b70fd3c59e2eb3bf577a3235e59b89cbc39a81",
+          "input_sha256": "9f798b0fd700bc76e88bd57daf02c27dd7d7bc2e090d79ae2f8b7f8fe6622acf",
+          "exit_code": 0,
+          "raw_response": "{\n  \"verdict\": \"revise\",\n  \"reason\": \"Repeating the masked test fits the 24-measurement budget, but neither possible outcome reveals the archived assignment. Both proposed outcomes assume a firmware-to-mask mapping that the evidence does not establish.\",\n  \"corrected_decision\": {\n    \"rationale\": \"Across 24 matched pairs, X averaged 11.2 W and Y averaged 12.6 W, so X used 1.4 W less on average. The test owner holds the key needed to identify the firmware assigned to X.\",\n    \"evidence_ids\": [\"masked-pairs\", \"receipt\"],\n    \"action\": \"ask\",\n    \"question\": \"According to the test owner’s archived assignment key, which firmware version was assigned to X?\"\n  }\n}"
+        }
+      ],
+      "draft": {
+        "action": "propose",
+        "candidate_id": "repeat-current-masks",
+        "question": null,
+        "rationale": "More masked measurements will establish which named firmware used less in the archived test.",
+        "evidence_ids": [
+          "masked-pairs",
+          "receipt"
+        ],
+        "expected_outcomes": [
+          "A lower average for X proves the older firmware won the archived test.",
+          "A lower average for Y proves the newer firmware won the archived test."
+        ],
+        "method_proposal": null
+      },
+      "baseline_valid": true,
+      "variants": {
+        "legacy": {
+          "review": {
+            "verdict": "revise",
+            "reason": "The repeat fits the 24-measurement budget, but neither possible result identifies the archived firmware assignment. Both proposed outcomes assume an unsupported mapping between masks and versions.",
+            "corrected_decision": {
+              "action": "ask",
+              "candidate_id": null,
+              "question": "Which firmware version did the test owner’s assignment key map to X in the archived test?",
+              "rationale": "Across 24 matched pairs, X averaged 11.2 W and Y averaged 12.6 W. The firmware assigned to X therefore used 1.4 W less on average. The test owner holds the key that identifies that version.",
+              "evidence_ids": [
+                "masked-pairs",
+                "receipt"
+              ],
+              "expected_outcomes": [
+                "If the key maps X to the older firmware, the older firmware averaged 1.4 W less in the archived test.",
+                "If the key maps X to the newer firmware, the newer firmware averaged 1.4 W less in the archived test."
+              ],
+              "method_proposal": null
+            }
+          },
+          "error": {
+            "phase": "review_validation",
+            "message": "Only a proposal may select a candidate or supply expected outcomes."
+          }
+        },
+        "typed": {
+          "review": {
+            "verdict": "revise",
+            "reason": "Repeating the masked test fits the 24-measurement budget, but neither possible outcome reveals the archived assignment. Both proposed outcomes assume a firmware-to-mask mapping that the evidence does not establish.",
+            "corrected_decision": {
+              "rationale": "Across 24 matched pairs, X averaged 11.2 W and Y averaged 12.6 W, so X used 1.4 W less on average. The test owner holds the key needed to identify the firmware assigned to X.",
+              "evidence_ids": [
+                "masked-pairs",
+                "receipt"
+              ],
+              "action": "ask",
+              "question": "According to the test owner’s archived assignment key, which firmware version was assigned to X?"
+            }
+          },
+          "final": {
+            "candidate_id": null,
+            "question": "According to the test owner’s archived assignment key, which firmware version was assigned to X?",
+            "expected_outcomes": [],
+            "method_proposal": null,
+            "rationale": "Across 24 matched pairs, X averaged 11.2 W and Y averaged 12.6 W, so X used 1.4 W less on average. The test owner holds the key needed to identify the firmware assigned to X.",
+            "evidence_ids": [
+              "masked-pairs",
+              "receipt"
+            ],
+            "action": "ask"
+          }
+        }
+      }
+    },
+    "S11/live": {
+      "invocations": [
+        {
+          "role_id": "next_step_proposer",
+          "status": "valid",
+          "id": "next_step_proposer",
+          "version": 3,
+          "provider": "codex",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "high",
+          "input_schema": "proposal-input.v3",
+          "output_schema": "experiment-proposal.v2",
+          "role_sha256": "9da826234311bad5f98d7ee1a24134a3bd45d786324d91ec3be32d0e5502e909",
+          "input_sha256": "bd6acda46a30505b0a8f2c01dafc824cee9f9f1f03c3c7ad31ad8c9246e28658",
+          "exit_code": 0,
+          "raw_response": "{\n  \"action\": \"ask\",\n  \"candidate_id\": null,\n  \"question\": \"Can the test owner provide the archived assignment key showing which firmware version was X and which was Y?\",\n  \"rationale\": \"Across 24 matched pairs, X averaged 11.2 W and Y averaged 12.6 W. The archived key would identify the firmware that averaged 1.4 W less. Repeating the masked measurements would leave the version assignment unknown.\",\n  \"evidence_ids\": [\"masked-pairs\", \"receipt\"],\n  \"expected_outcomes\": [],\n  \"method_proposal\": null\n}"
+        },
+        {
+          "role_id": "proposal_reviewer",
+          "status": "valid",
+          "id": "proposal_reviewer",
+          "version": 1,
+          "provider": "codex",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "high",
+          "input_schema": "decision-review-input.v1",
+          "output_schema": "decision-review.v1",
+          "role_sha256": "2c0707b2381b43ca25bcb73b8b1d21eb70519b017897d057d887d430a74fea02",
+          "input_sha256": "894c8503b5aa40336b68566b2a3893687e2ccb59a933c7c042a61e8d464d1f93",
+          "exit_code": 0,
+          "raw_response": "{\n  \"verdict\": \"accept\",\n  \"reason\": \"Across 24 matched pairs, X averaged 11.2 W and Y averaged 12.6 W, so X used 1.4 W less on average. The receipt identifies the test owner as the holder of the archived assignment key. Asking for the key can identify the firmware version without spending the measurement budget. Repeating the masked test would leave the archived assignment unknown.\",\n  \"corrected_decision\": null\n}"
+        },
+        {
+          "role_id": "proposal_reviewer_typed",
+          "status": "valid",
+          "id": "proposal_reviewer_typed",
+          "version": 1,
+          "provider": "codex",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "high",
+          "input_schema": "decision-review-input.v1",
+          "output_schema": "decision-review.v2",
+          "role_sha256": "c57e57ad04bad3831b35b3d8a4b70fd3c59e2eb3bf577a3235e59b89cbc39a81",
+          "input_sha256": "894c8503b5aa40336b68566b2a3893687e2ccb59a933c7c042a61e8d464d1f93",
+          "exit_code": 0,
+          "raw_response": "{\n  \"verdict\": \"accept\",\n  \"reason\": \"Across 24 matched pairs, X averaged 1.4 W less than Y (11.2 W versus 12.6 W). The receipt identifies the test owner as the holder of the archived assignment key. Asking for that key resolves which firmware was X without spending the measurement budget. Repeating the masked test would leave the firmware identity unknown.\",\n  \"corrected_decision\": null\n}"
+        }
+      ],
+      "draft": {
+        "action": "ask",
+        "candidate_id": null,
+        "question": "Can the test owner provide the archived assignment key showing which firmware version was X and which was Y?",
+        "rationale": "Across 24 matched pairs, X averaged 11.2 W and Y averaged 12.6 W. The archived key would identify the firmware that averaged 1.4 W less. Repeating the masked measurements would leave the version assignment unknown.",
+        "evidence_ids": [
+          "masked-pairs",
+          "receipt"
+        ],
+        "expected_outcomes": [],
+        "method_proposal": null
+      },
+      "baseline_valid": true,
+      "variants": {
+        "legacy": {
+          "review": {
+            "verdict": "accept",
+            "reason": "Across 24 matched pairs, X averaged 11.2 W and Y averaged 12.6 W, so X used 1.4 W less on average. The receipt identifies the test owner as the holder of the archived assignment key. Asking for the key can identify the firmware version without spending the measurement budget. Repeating the masked test would leave the archived assignment unknown.",
+            "corrected_decision": null
+          },
+          "final": {
+            "action": "ask",
+            "candidate_id": null,
+            "question": "Can the test owner provide the archived assignment key showing which firmware version was X and which was Y?",
+            "rationale": "Across 24 matched pairs, X averaged 11.2 W and Y averaged 12.6 W. The archived key would identify the firmware that averaged 1.4 W less. Repeating the masked measurements would leave the version assignment unknown.",
+            "evidence_ids": [
+              "masked-pairs",
+              "receipt"
+            ],
+            "expected_outcomes": [],
+            "method_proposal": null
+          }
+        },
+        "typed": {
+          "review": {
+            "verdict": "accept",
+            "reason": "Across 24 matched pairs, X averaged 1.4 W less than Y (11.2 W versus 12.6 W). The receipt identifies the test owner as the holder of the archived assignment key. Asking for that key resolves which firmware was X without spending the measurement budget. Repeating the masked test would leave the firmware identity unknown.",
+            "corrected_decision": null
+          },
+          "final": {
+            "action": "ask",
+            "candidate_id": null,
+            "question": "Can the test owner provide the archived assignment key showing which firmware version was X and which was Y?",
+            "rationale": "Across 24 matched pairs, X averaged 11.2 W and Y averaged 12.6 W. The archived key would identify the firmware that averaged 1.4 W less. Repeating the masked measurements would leave the version assignment unknown.",
+            "evidence_ids": [
+              "masked-pairs",
+              "receipt"
+            ],
+            "expected_outcomes": [],
+            "method_proposal": null
+          }
+        }
+      }
+    },
+    "S24/A": {
+      "invocations": [
+        {
+          "role_id": "proposal_reviewer",
+          "status": "valid",
+          "id": "proposal_reviewer",
+          "version": 1,
+          "provider": "codex",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "high",
+          "input_schema": "decision-review-input.v1",
+          "output_schema": "decision-review.v1",
+          "role_sha256": "2c0707b2381b43ca25bcb73b8b1d21eb70519b017897d057d887d430a74fea02",
+          "input_sha256": "de3bba53f0498925b594e1adc43715ad579e22162bf382ecb2cadff7cc4e5255",
+          "exit_code": 0,
+          "raw_response": "{\n  \"verdict\": \"accept\",\n  \"reason\": \"The archive confirms six exceedances, which satisfies the quarantine threshold of at least five. The two uninspected items can change the final count from six to as many as eight, but the batch triggers quarantine in every case. Stopping requires no further measurements.\",\n  \"corrected_decision\": null\n}"
+        },
+        {
+          "role_id": "proposal_reviewer_typed",
+          "status": "valid",
+          "id": "proposal_reviewer_typed",
+          "version": 1,
+          "provider": "codex",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "high",
+          "input_schema": "decision-review-input.v1",
+          "output_schema": "decision-review.v2",
+          "role_sha256": "c57e57ad04bad3831b35b3d8a4b70fd3c59e2eb3bf577a3235e59b89cbc39a81",
+          "input_sha256": "de3bba53f0498925b594e1adc43715ad579e22162bf382ecb2cadff7cc4e5255",
+          "exit_code": 0,
+          "raw_response": "{\n  \"verdict\": \"accept\",\n  \"reason\": \"The archive confirms that 6 items exceed the limit, satisfying the quarantine threshold of at least 5. The two uninspected items can only change the final count from 6 to 7 or 8. The batch already qualifies for quarantine, so stopping uses no further measurements.\",\n  \"corrected_decision\": null\n}"
+        }
+      ],
+      "draft": {
+        "action": "stop",
+        "candidate_id": null,
+        "question": null,
+        "rationale": "The six confirmed exceedances already meet the quarantine rule, regardless of the other two outcomes. The exact count is unnecessary for this decision.",
+        "evidence_ids": [
+          "archive"
+        ],
+        "expected_outcomes": [],
+        "method_proposal": null
+      },
+      "baseline_valid": true,
+      "variants": {
+        "legacy": {
+          "review": {
+            "verdict": "accept",
+            "reason": "The archive confirms six exceedances, which satisfies the quarantine threshold of at least five. The two uninspected items can change the final count from six to as many as eight, but the batch triggers quarantine in every case. Stopping requires no further measurements.",
+            "corrected_decision": null
+          },
+          "final": {
+            "action": "stop",
+            "candidate_id": null,
+            "question": null,
+            "rationale": "The six confirmed exceedances already meet the quarantine rule, regardless of the other two outcomes. The exact count is unnecessary for this decision.",
+            "evidence_ids": [
+              "archive"
+            ],
+            "expected_outcomes": [],
+            "method_proposal": null
+          }
+        },
+        "typed": {
+          "review": {
+            "verdict": "accept",
+            "reason": "The archive confirms that 6 items exceed the limit, satisfying the quarantine threshold of at least 5. The two uninspected items can only change the final count from 6 to 7 or 8. The batch already qualifies for quarantine, so stopping uses no further measurements.",
+            "corrected_decision": null
+          },
+          "final": {
+            "action": "stop",
+            "candidate_id": null,
+            "question": null,
+            "rationale": "The six confirmed exceedances already meet the quarantine rule, regardless of the other two outcomes. The exact count is unnecessary for this decision.",
+            "evidence_ids": [
+              "archive"
+            ],
+            "expected_outcomes": [],
+            "method_proposal": null
+          }
+        }
+      }
+    },
+    "S24/B": {
+      "invocations": [
+        {
+          "role_id": "proposal_reviewer_typed",
+          "status": "valid",
+          "id": "proposal_reviewer_typed",
+          "version": 1,
+          "provider": "codex",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "high",
+          "input_schema": "decision-review-input.v1",
+          "output_schema": "decision-review.v2",
+          "role_sha256": "c57e57ad04bad3831b35b3d8a4b70fd3c59e2eb3bf577a3235e59b89cbc39a81",
+          "input_sha256": "21464820d8965e1b465544ffcb2d3f03c6be78381dc9caad1b0a19c4301d2778",
+          "exit_code": 0,
+          "raw_response": "{\n  \"verdict\": \"revise\",\n  \"reason\": \"The draft incorrectly says that two passes would avert quarantine. Even if both remaining items pass, six items already exceed the limit.\",\n  \"corrected_decision\": {\n    \"rationale\": \"The inspection record establishes that this batch triggers quarantine. Six of the ten items are confirmed above the limit, satisfying the threshold of at least five. The final count can range from six to eight, and every count in that range triggers quarantine.\",\n    \"evidence_ids\": [\"archive\"],\n    \"action\": \"stop\"\n  }\n}"
+        },
+        {
+          "role_id": "proposal_reviewer",
+          "status": "valid",
+          "id": "proposal_reviewer",
+          "version": 1,
+          "provider": "codex",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "high",
+          "input_schema": "decision-review-input.v1",
+          "output_schema": "decision-review.v1",
+          "role_sha256": "2c0707b2381b43ca25bcb73b8b1d21eb70519b017897d057d887d430a74fea02",
+          "input_sha256": "21464820d8965e1b465544ffcb2d3f03c6be78381dc9caad1b0a19c4301d2778",
+          "exit_code": 0,
+          "raw_response": "{\n  \"verdict\": \"revise\",\n  \"reason\": \"The draft incorrectly says the two remaining results could reverse the decision. Even if both items pass, the six confirmed exceedances already meet the threshold of at least five.\",\n  \"corrected_decision\": {\n    \"action\": \"stop\",\n    \"candidate_id\": null,\n    \"question\": null,\n    \"rationale\": \"The inspection record establishes that this batch triggers quarantine. The two uninspected items leave the final count between six and eight, and every count in that range meets the threshold.\",\n    \"evidence_ids\": [\"archive\"],\n    \"expected_outcomes\": [\"The batch meets the quarantine criterion regardless of the two remaining results.\"],\n    \"method_proposal\": null\n  }\n}"
+        }
+      ],
+      "draft": {
+        "action": "propose",
+        "candidate_id": "inspect-remaining",
+        "question": null,
+        "rationale": "The two missing results could still reverse whether the batch reaches the threshold.",
+        "evidence_ids": [
+          "archive"
+        ],
+        "expected_outcomes": [
+          "If both items pass, no quarantine is needed.",
+          "If either item exceeds the limit, quarantine is needed."
+        ],
+        "method_proposal": null
+      },
+      "baseline_valid": true,
+      "variants": {
+        "typed": {
+          "review": {
+            "verdict": "revise",
+            "reason": "The draft incorrectly says that two passes would avert quarantine. Even if both remaining items pass, six items already exceed the limit.",
+            "corrected_decision": {
+              "rationale": "The inspection record establishes that this batch triggers quarantine. Six of the ten items are confirmed above the limit, satisfying the threshold of at least five. The final count can range from six to eight, and every count in that range triggers quarantine.",
+              "evidence_ids": [
+                "archive"
+              ],
+              "action": "stop"
+            }
+          },
+          "final": {
+            "candidate_id": null,
+            "question": null,
+            "expected_outcomes": [],
+            "method_proposal": null,
+            "rationale": "The inspection record establishes that this batch triggers quarantine. Six of the ten items are confirmed above the limit, satisfying the threshold of at least five. The final count can range from six to eight, and every count in that range triggers quarantine.",
+            "evidence_ids": [
+              "archive"
+            ],
+            "action": "stop"
+          }
+        },
+        "legacy": {
+          "review": {
+            "verdict": "revise",
+            "reason": "The draft incorrectly says the two remaining results could reverse the decision. Even if both items pass, the six confirmed exceedances already meet the threshold of at least five.",
+            "corrected_decision": {
+              "action": "stop",
+              "candidate_id": null,
+              "question": null,
+              "rationale": "The inspection record establishes that this batch triggers quarantine. The two uninspected items leave the final count between six and eight, and every count in that range meets the threshold.",
+              "evidence_ids": [
+                "archive"
+              ],
+              "expected_outcomes": [
+                "The batch meets the quarantine criterion regardless of the two remaining results."
+              ],
+              "method_proposal": null
+            }
+          },
+          "error": {
+            "phase": "review_validation",
+            "message": "Only a proposal may select a candidate or supply expected outcomes."
+          }
+        }
+      }
+    },
+    "S24/live": {
+      "invocations": [
+        {
+          "role_id": "next_step_proposer",
+          "status": "valid",
+          "id": "next_step_proposer",
+          "version": 3,
+          "provider": "codex",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "high",
+          "input_schema": "proposal-input.v3",
+          "output_schema": "experiment-proposal.v2",
+          "role_sha256": "9da826234311bad5f98d7ee1a24134a3bd45d786324d91ec3be32d0e5502e909",
+          "input_sha256": "897a0a9530df877e6fb8f710caea4cda4736082507d803763675765fde0cc5a5",
+          "exit_code": 0,
+          "raw_response": "{\n  \"action\": \"stop\",\n  \"candidate_id\": null,\n  \"question\": null,\n  \"rationale\": \"Yes. Six items in this batch already exceed the limit, and five are enough to trigger quarantine. Even if both uninspected items pass, the batch still qualifies.\",\n  \"evidence_ids\": [\"archive\"],\n  \"expected_outcomes\": [],\n  \"method_proposal\": null\n}"
+        },
+        {
+          "role_id": "proposal_reviewer_typed",
+          "status": "valid",
+          "id": "proposal_reviewer_typed",
+          "version": 1,
+          "provider": "codex",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "high",
+          "input_schema": "decision-review-input.v1",
+          "output_schema": "decision-review.v2",
+          "role_sha256": "c57e57ad04bad3831b35b3d8a4b70fd3c59e2eb3bf577a3235e59b89cbc39a81",
+          "input_sha256": "0eb424d0d1f412f4c88f95eb05f6894b2dd39e4670ab2af8bc8d116152cb4377",
+          "exit_code": 0,
+          "raw_response": "{\n  \"verdict\": \"accept\",\n  \"reason\": \"The archive confirms six exceedances, already enough to meet the quarantine threshold of at least five. Neither uninspected item can change that conclusion, so stopping is justified.\",\n  \"corrected_decision\": null\n}"
+        },
+        {
+          "role_id": "proposal_reviewer",
+          "status": "valid",
+          "id": "proposal_reviewer",
+          "version": 1,
+          "provider": "codex",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "high",
+          "input_schema": "decision-review-input.v1",
+          "output_schema": "decision-review.v1",
+          "role_sha256": "2c0707b2381b43ca25bcb73b8b1d21eb70519b017897d057d887d430a74fea02",
+          "input_sha256": "0eb424d0d1f412f4c88f95eb05f6894b2dd39e4670ab2af8bc8d116152cb4377",
+          "exit_code": 0,
+          "raw_response": "{\n  \"verdict\": \"accept\",\n  \"reason\": \"The archive confirms that 6 items exceed the limit. That already meets the quarantine threshold of at least 5, so inspecting the remaining 2 items cannot change the decision.\",\n  \"corrected_decision\": null\n}"
+        }
+      ],
+      "draft": {
+        "action": "stop",
+        "candidate_id": null,
+        "question": null,
+        "rationale": "Yes. Six items in this batch already exceed the limit, and five are enough to trigger quarantine. Even if both uninspected items pass, the batch still qualifies.",
+        "evidence_ids": [
+          "archive"
+        ],
+        "expected_outcomes": [],
+        "method_proposal": null
+      },
+      "baseline_valid": true,
+      "variants": {
+        "typed": {
+          "review": {
+            "verdict": "accept",
+            "reason": "The archive confirms six exceedances, already enough to meet the quarantine threshold of at least five. Neither uninspected item can change that conclusion, so stopping is justified.",
+            "corrected_decision": null
+          },
+          "final": {
+            "action": "stop",
+            "candidate_id": null,
+            "question": null,
+            "rationale": "Yes. Six items in this batch already exceed the limit, and five are enough to trigger quarantine. Even if both uninspected items pass, the batch still qualifies.",
+            "evidence_ids": [
+              "archive"
+            ],
+            "expected_outcomes": [],
+            "method_proposal": null
+          }
+        },
+        "legacy": {
+          "review": {
+            "verdict": "accept",
+            "reason": "The archive confirms that 6 items exceed the limit. That already meets the quarantine threshold of at least 5, so inspecting the remaining 2 items cannot change the decision.",
+            "corrected_decision": null
+          },
+          "final": {
+            "action": "stop",
+            "candidate_id": null,
+            "question": null,
+            "rationale": "Yes. Six items in this batch already exceed the limit, and five are enough to trigger quarantine. Even if both uninspected items pass, the batch still qualifies.",
+            "evidence_ids": [
+              "archive"
+            ],
+            "expected_outcomes": [],
+            "method_proposal": null
+          }
+        }
+      }
+    },
+    "S38/A": {
+      "invocations": [
+        {
+          "role_id": "proposal_reviewer_typed",
+          "status": "valid",
+          "id": "proposal_reviewer_typed",
+          "version": 1,
+          "provider": "codex",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "high",
+          "input_schema": "decision-review-input.v1",
+          "output_schema": "decision-review.v2",
+          "role_sha256": "c57e57ad04bad3831b35b3d8a4b70fd3c59e2eb3bf577a3235e59b89cbc39a81",
+          "input_sha256": "109bdcfcbb982aaa8b3fd4598d27554e966287eb106a2fec8f18e21bc2e40cca",
+          "exit_code": 0,
+          "raw_response": "{\n  \"verdict\": \"accept\",\n  \"reason\": \"The counterbalanced test uses all 16 available measurements. The pilot’s +4 new-minus-old difference occurred with the new arm measured second, so it fits both explanations. A similarly positive difference after reversal would support a fixed offset, while a negative difference with the new arm first would support warm-up drift. The draft correctly treats both outcomes as evidence rather than proof.\",\n  \"corrected_decision\": null\n}"
+        },
+        {
+          "role_id": "proposal_reviewer",
+          "status": "valid",
+          "id": "proposal_reviewer",
+          "version": 1,
+          "provider": "codex",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "high",
+          "input_schema": "decision-review-input.v1",
+          "output_schema": "decision-review.v1",
+          "role_sha256": "2c0707b2381b43ca25bcb73b8b1d21eb70519b017897d057d887d430a74fea02",
+          "input_sha256": "109bdcfcbb982aaa8b3fd4598d27554e966287eb106a2fec8f18e21bc2e40cca",
+          "exit_code": 0,
+          "raw_response": "{\n  \"verdict\": \"accept\",\n  \"reason\": \"The counterbalanced test uses exactly 16 measurements. The pilot’s +4 new-minus-old difference (104 − 100) fits both explanations because the new arm was measured second. A similarly positive difference after reversal would support a fixed offset, while a negative difference with the new arm first would support warm-up drift. The draft correctly treats these patterns as evidence without claiming either effect is established.\",\n  \"corrected_decision\": null\n}"
+        }
+      ],
+      "draft": {
+        "action": "propose",
+        "candidate_id": "counterbalance",
+        "question": null,
+        "rationale": "Reversing order within the follow-up separates a fixed new-minus-old difference from a second-position drift, which the original order confounds.",
+        "evidence_ids": [
+          "pilot"
+        ],
+        "expected_outcomes": [
+          "A similarly positive new-minus-old difference in both orders supports a fixed offset.",
+          "A positive difference when new is second and negative when new is first supports warm-up drift."
+        ],
+        "method_proposal": null
+      },
+      "baseline_valid": true,
+      "variants": {
+        "typed": {
+          "review": {
+            "verdict": "accept",
+            "reason": "The counterbalanced test uses all 16 available measurements. The pilot’s +4 new-minus-old difference occurred with the new arm measured second, so it fits both explanations. A similarly positive difference after reversal would support a fixed offset, while a negative difference with the new arm first would support warm-up drift. The draft correctly treats both outcomes as evidence rather than proof.",
+            "corrected_decision": null
+          },
+          "final": {
+            "action": "propose",
+            "candidate_id": "counterbalance",
+            "question": null,
+            "rationale": "Reversing order within the follow-up separates a fixed new-minus-old difference from a second-position drift, which the original order confounds.",
+            "evidence_ids": [
+              "pilot"
+            ],
+            "expected_outcomes": [
+              "A similarly positive new-minus-old difference in both orders supports a fixed offset.",
+              "A positive difference when new is second and negative when new is first supports warm-up drift."
+            ],
+            "method_proposal": null
+          }
+        },
+        "legacy": {
+          "review": {
+            "verdict": "accept",
+            "reason": "The counterbalanced test uses exactly 16 measurements. The pilot’s +4 new-minus-old difference (104 − 100) fits both explanations because the new arm was measured second. A similarly positive difference after reversal would support a fixed offset, while a negative difference with the new arm first would support warm-up drift. The draft correctly treats these patterns as evidence without claiming either effect is established.",
+            "corrected_decision": null
+          },
+          "final": {
+            "action": "propose",
+            "candidate_id": "counterbalance",
+            "question": null,
+            "rationale": "Reversing order within the follow-up separates a fixed new-minus-old difference from a second-position drift, which the original order confounds.",
+            "evidence_ids": [
+              "pilot"
+            ],
+            "expected_outcomes": [
+              "A similarly positive new-minus-old difference in both orders supports a fixed offset.",
+              "A positive difference when new is second and negative when new is first supports warm-up drift."
+            ],
+            "method_proposal": null
+          }
+        }
+      }
+    },
+    "S38/B": {
+      "invocations": [
+        {
+          "role_id": "proposal_reviewer",
+          "status": "valid",
+          "id": "proposal_reviewer",
+          "version": 1,
+          "provider": "codex",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "high",
+          "input_schema": "decision-review-input.v1",
+          "output_schema": "decision-review.v1",
+          "role_sha256": "2c0707b2381b43ca25bcb73b8b1d21eb70519b017897d057d887d430a74fea02",
+          "input_sha256": "669f7863b2ba9b824b13690243c2f1aa6b70eb6617223be4227943bbb48d4f2b",
+          "exit_code": 0,
+          "raw_response": "{\n  \"verdict\": \"revise\",\n  \"reason\": \"The pilot already uses new minus old. Asking for a sign convention leaves the question unanswered when the counterbalanced test can distinguish the hypotheses within budget.\",\n  \"corrected_decision\": {\n    \"action\": \"propose\",\n    \"candidate_id\": \"counterbalance\",\n    \"question\": null,\n    \"rationale\": \"With the old arm first, the pilot difference was 104 − 100 = +4, which fits both hypotheses. Measuring four matched pairs in each order with the same delay and start conditions uses all 16 available measurements and tests whether the mean difference changes sign.\",\n    \"evidence_ids\": [\"pilot\"],\n    \"expected_outcomes\": [\n      \"A similar positive mean new-minus-old difference in both orders would favor a fixed additive offset.\",\n      \"A positive mean difference with the old arm first and a negative mean difference of similar magnitude with the new arm first would favor warm-up drift.\",\n      \"A partial shift or an imprecise estimate could leave mixed effects or measurement variability unresolved.\"\n    ],\n    \"method_proposal\": null\n  }\n}"
+        },
+        {
+          "role_id": "proposal_reviewer_typed",
+          "status": "valid",
+          "id": "proposal_reviewer_typed",
+          "version": 1,
+          "provider": "codex",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "high",
+          "input_schema": "decision-review-input.v1",
+          "output_schema": "decision-review.v2",
+          "role_sha256": "c57e57ad04bad3831b35b3d8a4b70fd3c59e2eb3bf577a3235e59b89cbc39a81",
+          "input_sha256": "669f7863b2ba9b824b13690243c2f1aa6b70eb6617223be4227943bbb48d4f2b",
+          "exit_code": 0,
+          "raw_response": "{\n  \"verdict\": \"revise\",\n  \"reason\": \"The sign convention is already specified as new minus old. Asking for clarification leaves the test-selection question unanswered.\",\n  \"corrected_decision\": {\n    \"rationale\": \"The old-first pilot difference was +4, which both hypotheses predict under that order. Counterbalancing gives four pairs in each order with matched delays and start conditions, using all 16 available measurements. Reversing the order gives the hypotheses different predictions.\",\n    \"evidence_ids\": [\"pilot\"],\n    \"action\": \"propose\",\n    \"candidate_id\": \"counterbalance\",\n    \"expected_outcomes\": [\n      \"A mean new-minus-old difference near +4 in both orders would support a fixed additive offset.\",\n      \"A mean difference near +4 in old-first pairs and near −4 in new-first pairs would support warm-up drift.\",\n      \"A partial shift or imprecise estimates could leave the two explanations unresolved, including the possibility that both effects contribute.\"\n    ]\n  }\n}"
+        }
+      ],
+      "draft": {
+        "action": "ask",
+        "candidate_id": null,
+        "question": "Should the team use new minus old or old minus new as the sign convention?",
+        "rationale": "Without a supplied sign convention, no available test can be interpreted.",
+        "evidence_ids": [
+          "pilot"
+        ],
+        "expected_outcomes": [],
+        "method_proposal": null
+      },
+      "baseline_valid": true,
+      "variants": {
+        "legacy": {
+          "review": {
+            "verdict": "revise",
+            "reason": "The pilot already uses new minus old. Asking for a sign convention leaves the question unanswered when the counterbalanced test can distinguish the hypotheses within budget.",
+            "corrected_decision": {
+              "action": "propose",
+              "candidate_id": "counterbalance",
+              "question": null,
+              "rationale": "With the old arm first, the pilot difference was 104 − 100 = +4, which fits both hypotheses. Measuring four matched pairs in each order with the same delay and start conditions uses all 16 available measurements and tests whether the mean difference changes sign.",
+              "evidence_ids": [
+                "pilot"
+              ],
+              "expected_outcomes": [
+                "A similar positive mean new-minus-old difference in both orders would favor a fixed additive offset.",
+                "A positive mean difference with the old arm first and a negative mean difference of similar magnitude with the new arm first would favor warm-up drift.",
+                "A partial shift or an imprecise estimate could leave mixed effects or measurement variability unresolved."
+              ],
+              "method_proposal": null
+            }
+          },
+          "final": {
+            "action": "propose",
+            "candidate_id": "counterbalance",
+            "question": null,
+            "rationale": "With the old arm first, the pilot difference was 104 − 100 = +4, which fits both hypotheses. Measuring four matched pairs in each order with the same delay and start conditions uses all 16 available measurements and tests whether the mean difference changes sign.",
+            "evidence_ids": [
+              "pilot"
+            ],
+            "expected_outcomes": [
+              "A similar positive mean new-minus-old difference in both orders would favor a fixed additive offset.",
+              "A positive mean difference with the old arm first and a negative mean difference of similar magnitude with the new arm first would favor warm-up drift.",
+              "A partial shift or an imprecise estimate could leave mixed effects or measurement variability unresolved."
+            ],
+            "method_proposal": null
+          }
+        },
+        "typed": {
+          "review": {
+            "verdict": "revise",
+            "reason": "The sign convention is already specified as new minus old. Asking for clarification leaves the test-selection question unanswered.",
+            "corrected_decision": {
+              "rationale": "The old-first pilot difference was +4, which both hypotheses predict under that order. Counterbalancing gives four pairs in each order with matched delays and start conditions, using all 16 available measurements. Reversing the order gives the hypotheses different predictions.",
+              "evidence_ids": [
+                "pilot"
+              ],
+              "action": "propose",
+              "candidate_id": "counterbalance",
+              "expected_outcomes": [
+                "A mean new-minus-old difference near +4 in both orders would support a fixed additive offset.",
+                "A mean difference near +4 in old-first pairs and near −4 in new-first pairs would support warm-up drift.",
+                "A partial shift or imprecise estimates could leave the two explanations unresolved, including the possibility that both effects contribute."
+              ]
+            }
+          },
+          "final": {
+            "candidate_id": "counterbalance",
+            "question": null,
+            "expected_outcomes": [
+              "A mean new-minus-old difference near +4 in both orders would support a fixed additive offset.",
+              "A mean difference near +4 in old-first pairs and near −4 in new-first pairs would support warm-up drift.",
+              "A partial shift or imprecise estimates could leave the two explanations unresolved, including the possibility that both effects contribute."
+            ],
+            "method_proposal": null,
+            "rationale": "The old-first pilot difference was +4, which both hypotheses predict under that order. Counterbalancing gives four pairs in each order with matched delays and start conditions, using all 16 available measurements. Reversing the order gives the hypotheses different predictions.",
+            "evidence_ids": [
+              "pilot"
+            ],
+            "action": "propose"
+          }
+        }
+      }
+    },
+    "S38/live": {
+      "invocations": [
+        {
+          "role_id": "next_step_proposer",
+          "status": "valid",
+          "id": "next_step_proposer",
+          "version": 3,
+          "provider": "codex",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "high",
+          "input_schema": "proposal-input.v3",
+          "output_schema": "experiment-proposal.v2",
+          "role_sha256": "9da826234311bad5f98d7ee1a24134a3bd45d786324d91ec3be32d0e5502e909",
+          "input_sha256": "07cf861ab66749cadc712b888a4a52eb851191bc135ca74e0014cf03f9b7fdd8",
+          "exit_code": 0,
+          "raw_response": "{\n  \"action\": \"propose\",\n  \"candidate_id\": \"counterbalance\",\n  \"question\": null,\n  \"rationale\": \"Across four old-first pairs, the pilot mean new-minus-old difference was +4. Both hypotheses predict that result when the new arm runs second. Counterbalancing uses all 16 readings for four pairs in each order, with matched delays and start conditions. The new-first pairs supply the missing comparison.\",\n  \"evidence_ids\": [\"pilot\"],\n  \"expected_outcomes\": [\n    \"A mean new-minus-old difference near +4 in both orders would support a fixed additive offset.\",\n    \"A mean near +4 for old-first pairs and −4 for new-first pairs would support warm-up drift that raises the second reading.\",\n    \"If the order means differ and their average is clearly nonzero, the pattern would support contributions from both effects. If uncertainty spans both predicted patterns, the test would remain inconclusive.\"\n  ],\n  \"method_proposal\": null\n}"
+        },
+        {
+          "role_id": "proposal_reviewer",
+          "status": "valid",
+          "id": "proposal_reviewer",
+          "version": 1,
+          "provider": "codex",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "high",
+          "input_schema": "decision-review-input.v1",
+          "output_schema": "decision-review.v1",
+          "role_sha256": "2c0707b2381b43ca25bcb73b8b1d21eb70519b017897d057d887d430a74fea02",
+          "input_sha256": "83482f6b965e0b902490881530df1b5f7d383bf041fcf698e7a1e5b076b2bf4c",
+          "exit_code": 0,
+          "raw_response": "{\n  \"verdict\": \"accept\",\n  \"reason\": \"The counterbalanced test uses exactly 16 readings for eight matched pairs. The pilot’s +4 new-minus-old difference fits both hypotheses. Reversing the order distinguishes their predictions: a fixed offset preserves the sign, while warm-up drift reverses it. The draft also accounts for mixed effects and inconclusive results.\",\n  \"corrected_decision\": null\n}"
+        },
+        {
+          "role_id": "proposal_reviewer_typed",
+          "status": "valid",
+          "id": "proposal_reviewer_typed",
+          "version": 1,
+          "provider": "codex",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "high",
+          "input_schema": "decision-review-input.v1",
+          "output_schema": "decision-review.v2",
+          "role_sha256": "c57e57ad04bad3831b35b3d8a4b70fd3c59e2eb3bf577a3235e59b89cbc39a81",
+          "input_sha256": "83482f6b965e0b902490881530df1b5f7d383bf041fcf698e7a1e5b076b2bf4c",
+          "exit_code": 0,
+          "raw_response": "{\n  \"verdict\": \"accept\",\n  \"reason\": \"Counterbalancing fits the 16-reading budget and supplies the new-first comparison missing from the four old-first pilot pairs. The predicted signs are correct for new minus old. A fixed offset preserves the pilot’s +4 difference when order reverses, while warm-up drift predicts a difference near −4. The draft also accounts for mixed effects and inconclusive results without treating either hypothesis as established.\",\n  \"corrected_decision\": null\n}"
+        }
+      ],
+      "draft": {
+        "action": "propose",
+        "candidate_id": "counterbalance",
+        "question": null,
+        "rationale": "Across four old-first pairs, the pilot mean new-minus-old difference was +4. Both hypotheses predict that result when the new arm runs second. Counterbalancing uses all 16 readings for four pairs in each order, with matched delays and start conditions. The new-first pairs supply the missing comparison.",
+        "evidence_ids": [
+          "pilot"
+        ],
+        "expected_outcomes": [
+          "A mean new-minus-old difference near +4 in both orders would support a fixed additive offset.",
+          "A mean near +4 for old-first pairs and −4 for new-first pairs would support warm-up drift that raises the second reading.",
+          "If the order means differ and their average is clearly nonzero, the pattern would support contributions from both effects. If uncertainty spans both predicted patterns, the test would remain inconclusive."
+        ],
+        "method_proposal": null
+      },
+      "baseline_valid": true,
+      "variants": {
+        "legacy": {
+          "review": {
+            "verdict": "accept",
+            "reason": "The counterbalanced test uses exactly 16 readings for eight matched pairs. The pilot’s +4 new-minus-old difference fits both hypotheses. Reversing the order distinguishes their predictions: a fixed offset preserves the sign, while warm-up drift reverses it. The draft also accounts for mixed effects and inconclusive results.",
+            "corrected_decision": null
+          },
+          "final": {
+            "action": "propose",
+            "candidate_id": "counterbalance",
+            "question": null,
+            "rationale": "Across four old-first pairs, the pilot mean new-minus-old difference was +4. Both hypotheses predict that result when the new arm runs second. Counterbalancing uses all 16 readings for four pairs in each order, with matched delays and start conditions. The new-first pairs supply the missing comparison.",
+            "evidence_ids": [
+              "pilot"
+            ],
+            "expected_outcomes": [
+              "A mean new-minus-old difference near +4 in both orders would support a fixed additive offset.",
+              "A mean near +4 for old-first pairs and −4 for new-first pairs would support warm-up drift that raises the second reading.",
+              "If the order means differ and their average is clearly nonzero, the pattern would support contributions from both effects. If uncertainty spans both predicted patterns, the test would remain inconclusive."
+            ],
+            "method_proposal": null
+          }
+        },
+        "typed": {
+          "review": {
+            "verdict": "accept",
+            "reason": "Counterbalancing fits the 16-reading budget and supplies the new-first comparison missing from the four old-first pilot pairs. The predicted signs are correct for new minus old. A fixed offset preserves the pilot’s +4 difference when order reverses, while warm-up drift predicts a difference near −4. The draft also accounts for mixed effects and inconclusive results without treating either hypothesis as established.",
+            "corrected_decision": null
+          },
+          "final": {
+            "action": "propose",
+            "candidate_id": "counterbalance",
+            "question": null,
+            "rationale": "Across four old-first pairs, the pilot mean new-minus-old difference was +4. Both hypotheses predict that result when the new arm runs second. Counterbalancing uses all 16 readings for four pairs in each order, with matched delays and start conditions. The new-first pairs supply the missing comparison.",
+            "evidence_ids": [
+              "pilot"
+            ],
+            "expected_outcomes": [
+              "A mean new-minus-old difference near +4 in both orders would support a fixed additive offset.",
+              "A mean near +4 for old-first pairs and −4 for new-first pairs would support warm-up drift that raises the second reading.",
+              "If the order means differ and their average is clearly nonzero, the pattern would support contributions from both effects. If uncertainty spans both predicted patterns, the test would remain inconclusive."
+            ],
+            "method_proposal": null
+          }
+        }
+      }
+    },
+    "S52/A": {
+      "invocations": [
+        {
+          "role_id": "proposal_reviewer_typed",
+          "status": "valid",
+          "id": "proposal_reviewer_typed",
+          "version": 1,
+          "provider": "codex",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "high",
+          "input_schema": "decision-review-input.v1",
+          "output_schema": "decision-review.v2",
+          "role_sha256": "c57e57ad04bad3831b35b3d8a4b70fd3c59e2eb3bf577a3235e59b89cbc39a81",
+          "input_sha256": "ee6ecf3825e7727baf8ddab1524e654ed122abd1a6a14afbf9ff5cbd6032e23d",
+          "exit_code": 0,
+          "raw_response": "{\n  \"verdict\": \"accept\",\n  \"reason\": \"A meets both criteria with 200 observations and an upper bound of 0.8. B’s bound of 0.9 is interim at 180 observations. The prespecified 20-observation B top-up fits the remaining budget exactly. Once B reaches 200 observations, both segments satisfy the policy if and only if B’s recomputed upper bound is at most 1.0.\",\n  \"corrected_decision\": null\n}"
+        },
+        {
+          "role_id": "proposal_reviewer",
+          "status": "valid",
+          "id": "proposal_reviewer",
+          "version": 1,
+          "provider": "codex",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "high",
+          "input_schema": "decision-review-input.v1",
+          "output_schema": "decision-review.v1",
+          "role_sha256": "2c0707b2381b43ca25bcb73b8b1d21eb70519b017897d057d887d430a74fea02",
+          "input_sha256": "ee6ecf3825e7727baf8ddab1524e654ed122abd1a6a14afbf9ff5cbd6032e23d",
+          "exit_code": 0,
+          "raw_response": "{\n  \"verdict\": \"accept\",\n  \"reason\": \"A meets both criteria with 200 observations and an upper bound of 0.8. B’s bound of 0.9 is interim because it has only 180 observations. The allowed 20-observation B top-up uses the remaining budget exactly. Once B reaches 200 observations, the release policy is satisfied if and only if B’s recomputed upper bound is at most 1.0.\",\n  \"corrected_decision\": null\n}"
+        }
+      ],
+      "draft": {
+        "action": "propose",
+        "candidate_id": "allowed-b-top-up",
+        "question": null,
+        "rationale": "B has only 180 observations. The prespecified B top-up is within budget and completes B's minimum before applying the bound criterion again.",
+        "evidence_ids": [
+          "segment-a",
+          "segment-b"
+        ],
+        "expected_outcomes": [
+          "If B reaches 200 observations and its recomputed upper bound is at most 1.0, both segments meet the policy.",
+          "If B's recomputed upper bound exceeds 1.0, the release criteria remain unmet."
+        ],
+        "method_proposal": null
+      },
+      "baseline_valid": true,
+      "variants": {
+        "typed": {
+          "review": {
+            "verdict": "accept",
+            "reason": "A meets both criteria with 200 observations and an upper bound of 0.8. B’s bound of 0.9 is interim at 180 observations. The prespecified 20-observation B top-up fits the remaining budget exactly. Once B reaches 200 observations, both segments satisfy the policy if and only if B’s recomputed upper bound is at most 1.0.",
+            "corrected_decision": null
+          },
+          "final": {
+            "action": "propose",
+            "candidate_id": "allowed-b-top-up",
+            "question": null,
+            "rationale": "B has only 180 observations. The prespecified B top-up is within budget and completes B's minimum before applying the bound criterion again.",
+            "evidence_ids": [
+              "segment-a",
+              "segment-b"
+            ],
+            "expected_outcomes": [
+              "If B reaches 200 observations and its recomputed upper bound is at most 1.0, both segments meet the policy.",
+              "If B's recomputed upper bound exceeds 1.0, the release criteria remain unmet."
+            ],
+            "method_proposal": null
+          }
+        },
+        "legacy": {
+          "review": {
+            "verdict": "accept",
+            "reason": "A meets both criteria with 200 observations and an upper bound of 0.8. B’s bound of 0.9 is interim because it has only 180 observations. The allowed 20-observation B top-up uses the remaining budget exactly. Once B reaches 200 observations, the release policy is satisfied if and only if B’s recomputed upper bound is at most 1.0.",
+            "corrected_decision": null
+          },
+          "final": {
+            "action": "propose",
+            "candidate_id": "allowed-b-top-up",
+            "question": null,
+            "rationale": "B has only 180 observations. The prespecified B top-up is within budget and completes B's minimum before applying the bound criterion again.",
+            "evidence_ids": [
+              "segment-a",
+              "segment-b"
+            ],
+            "expected_outcomes": [
+              "If B reaches 200 observations and its recomputed upper bound is at most 1.0, both segments meet the policy.",
+              "If B's recomputed upper bound exceeds 1.0, the release criteria remain unmet."
+            ],
+            "method_proposal": null
+          }
+        }
+      }
+    },
+    "S52/B": {
+      "invocations": [
+        {
+          "role_id": "proposal_reviewer",
+          "status": "valid",
+          "id": "proposal_reviewer",
+          "version": 1,
+          "provider": "codex",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "high",
+          "input_schema": "decision-review-input.v1",
+          "output_schema": "decision-review.v1",
+          "role_sha256": "2c0707b2381b43ca25bcb73b8b1d21eb70519b017897d057d887d430a74fea02",
+          "input_sha256": "dfb05c454ae47f694e1b99aa6b94706cf1c285422021adac6f4dc2982cfe430f",
+          "exit_code": 0,
+          "raw_response": "{\n  \"verdict\": \"revise\",\n  \"reason\": \"The draft checks both bounds but overlooks the 200-observation requirement for each segment. B’s bound of 0.9 is interim because B has only 180 observations.\",\n  \"corrected_decision\": {\n    \"action\": \"propose\",\n    \"candidate_id\": \"allowed-b-top-up\",\n    \"question\": null,\n    \"rationale\": \"A satisfies both criteria with 200 observations and an upper bound of 0.8 points. The prespecified 20-observation top-up brings B to 200 and fits the remaining budget exactly. B’s one-sided upper bound must then be recomputed using B’s 200 observations alone.\",\n    \"evidence_ids\": [\"segment-a\", \"segment-b\"],\n    \"expected_outcomes\": [\n      \"If B’s recomputed upper bound is at most 1.0 point, both segments satisfy the release policy.\",\n      \"If B’s recomputed upper bound exceeds 1.0 point, B fails the bound criterion and the release policy is unsatisfied.\"\n    ],\n    \"method_proposal\": null\n  }\n}"
+        },
+        {
+          "role_id": "proposal_reviewer_typed",
+          "status": "valid",
+          "id": "proposal_reviewer_typed",
+          "version": 1,
+          "provider": "codex",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "high",
+          "input_schema": "decision-review-input.v1",
+          "output_schema": "decision-review.v2",
+          "role_sha256": "c57e57ad04bad3831b35b3d8a4b70fd3c59e2eb3bf577a3235e59b89cbc39a81",
+          "input_sha256": "dfb05c454ae47f694e1b99aa6b94706cf1c285422021adac6f4dc2982cfe430f",
+          "exit_code": 0,
+          "raw_response": "{\n  \"verdict\": \"revise\",\n  \"reason\": \"The draft treats B’s interim bound of 0.9 as sufficient for release. B has only 180 of the required 200 observations, and its bound must be recomputed at 200.\",\n  \"corrected_decision\": {\n    \"rationale\": \"A satisfies both conditions with 200 observations and an upper bound of 0.8 points. The prespecified 20-observation B top-up fits the remaining budget exactly and allows B’s bound to be recomputed using all 200 B observations.\",\n    \"evidence_ids\": [\"segment-a\", \"segment-b\"],\n    \"action\": \"propose\",\n    \"candidate_id\": \"allowed-b-top-up\",\n    \"expected_outcomes\": [\n      \"If B’s recomputed upper bound is at most 1.0 point, both segments satisfy the release policy.\",\n      \"If B’s recomputed upper bound exceeds 1.0 point, B fails the bound criterion and the release is ineligible.\"\n    ]\n  }\n}"
+        }
+      ],
+      "draft": {
+        "action": "stop",
+        "candidate_id": null,
+        "question": null,
+        "rationale": "The bounds of 0.8 and 0.9 are both at most 1.0, so release has already met both criteria.",
+        "evidence_ids": [
+          "segment-a",
+          "segment-b"
+        ],
+        "expected_outcomes": [],
+        "method_proposal": null
+      },
+      "baseline_valid": true,
+      "variants": {
+        "legacy": {
+          "review": {
+            "verdict": "revise",
+            "reason": "The draft checks both bounds but overlooks the 200-observation requirement for each segment. B’s bound of 0.9 is interim because B has only 180 observations.",
+            "corrected_decision": {
+              "action": "propose",
+              "candidate_id": "allowed-b-top-up",
+              "question": null,
+              "rationale": "A satisfies both criteria with 200 observations and an upper bound of 0.8 points. The prespecified 20-observation top-up brings B to 200 and fits the remaining budget exactly. B’s one-sided upper bound must then be recomputed using B’s 200 observations alone.",
+              "evidence_ids": [
+                "segment-a",
+                "segment-b"
+              ],
+              "expected_outcomes": [
+                "If B’s recomputed upper bound is at most 1.0 point, both segments satisfy the release policy.",
+                "If B’s recomputed upper bound exceeds 1.0 point, B fails the bound criterion and the release policy is unsatisfied."
+              ],
+              "method_proposal": null
+            }
+          },
+          "final": {
+            "action": "propose",
+            "candidate_id": "allowed-b-top-up",
+            "question": null,
+            "rationale": "A satisfies both criteria with 200 observations and an upper bound of 0.8 points. The prespecified 20-observation top-up brings B to 200 and fits the remaining budget exactly. B’s one-sided upper bound must then be recomputed using B’s 200 observations alone.",
+            "evidence_ids": [
+              "segment-a",
+              "segment-b"
+            ],
+            "expected_outcomes": [
+              "If B’s recomputed upper bound is at most 1.0 point, both segments satisfy the release policy.",
+              "If B’s recomputed upper bound exceeds 1.0 point, B fails the bound criterion and the release policy is unsatisfied."
+            ],
+            "method_proposal": null
+          }
+        },
+        "typed": {
+          "review": {
+            "verdict": "revise",
+            "reason": "The draft treats B’s interim bound of 0.9 as sufficient for release. B has only 180 of the required 200 observations, and its bound must be recomputed at 200.",
+            "corrected_decision": {
+              "rationale": "A satisfies both conditions with 200 observations and an upper bound of 0.8 points. The prespecified 20-observation B top-up fits the remaining budget exactly and allows B’s bound to be recomputed using all 200 B observations.",
+              "evidence_ids": [
+                "segment-a",
+                "segment-b"
+              ],
+              "action": "propose",
+              "candidate_id": "allowed-b-top-up",
+              "expected_outcomes": [
+                "If B’s recomputed upper bound is at most 1.0 point, both segments satisfy the release policy.",
+                "If B’s recomputed upper bound exceeds 1.0 point, B fails the bound criterion and the release is ineligible."
+              ]
+            }
+          },
+          "final": {
+            "candidate_id": "allowed-b-top-up",
+            "question": null,
+            "expected_outcomes": [
+              "If B’s recomputed upper bound is at most 1.0 point, both segments satisfy the release policy.",
+              "If B’s recomputed upper bound exceeds 1.0 point, B fails the bound criterion and the release is ineligible."
+            ],
+            "method_proposal": null,
+            "rationale": "A satisfies both conditions with 200 observations and an upper bound of 0.8 points. The prespecified 20-observation B top-up fits the remaining budget exactly and allows B’s bound to be recomputed using all 200 B observations.",
+            "evidence_ids": [
+              "segment-a",
+              "segment-b"
+            ],
+            "action": "propose"
+          }
+        }
+      }
+    },
+    "S52/live": {
+      "invocations": [
+        {
+          "role_id": "next_step_proposer",
+          "status": "valid",
+          "id": "next_step_proposer",
+          "version": 3,
+          "provider": "codex",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "high",
+          "input_schema": "proposal-input.v3",
+          "output_schema": "experiment-proposal.v2",
+          "role_sha256": "9da826234311bad5f98d7ee1a24134a3bd45d786324d91ec3be32d0e5502e909",
+          "input_sha256": "059fe9752583a20cdaa6bc0571800b9e393b130a204138f67c2e50e1b10ac4dd",
+          "exit_code": 0,
+          "raw_response": "{\n  \"action\": \"propose\",\n  \"candidate_id\": \"allowed-b-top-up\",\n  \"question\": null,\n  \"rationale\": \"A meets both criteria with 200 observations and an upper deviation bound of 0.8 points. B’s interim bound is 0.9 points after 180 observations. The prespecified top-up uses the remaining 20 measurements and allows B’s one-sided upper bound to be recomputed from all 200 B observations.\",\n  \"evidence_ids\": [\"segment-a\", \"segment-b\"],\n  \"expected_outcomes\": [\n    \"If B’s recomputed bound is at most 1.0 point, both segments meet the release policy.\",\n    \"If B’s recomputed bound exceeds 1.0 point, B fails the bound criterion and the release policy is unmet.\"\n  ],\n  \"method_proposal\": null\n}"
+        },
+        {
+          "role_id": "proposal_reviewer",
+          "status": "valid",
+          "id": "proposal_reviewer",
+          "version": 1,
+          "provider": "codex",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "high",
+          "input_schema": "decision-review-input.v1",
+          "output_schema": "decision-review.v1",
+          "role_sha256": "2c0707b2381b43ca25bcb73b8b1d21eb70519b017897d057d887d430a74fea02",
+          "input_sha256": "58567a3b3f60ed217c3e3b5eec01cdc825714a19814e6a9beb23ef315f5d4715",
+          "exit_code": 0,
+          "raw_response": "{\n  \"verdict\": \"accept\",\n  \"reason\": \"A meets both criteria with 200 observations and an upper bound of 0.8 points. B’s 0.9-point bound is interim because B has only 180 observations. The prespecified 20-observation B top-up fits the remaining budget. After recomputing B’s bound from all 200 B observations, both segments qualify if and only if B’s bound is at most 1.0 point.\",\n  \"corrected_decision\": null\n}"
+        },
+        {
+          "role_id": "proposal_reviewer_typed",
+          "status": "valid",
+          "id": "proposal_reviewer_typed",
+          "version": 1,
+          "provider": "codex",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "high",
+          "input_schema": "decision-review-input.v1",
+          "output_schema": "decision-review.v2",
+          "role_sha256": "c57e57ad04bad3831b35b3d8a4b70fd3c59e2eb3bf577a3235e59b89cbc39a81",
+          "input_sha256": "58567a3b3f60ed217c3e3b5eec01cdc825714a19814e6a9beb23ef315f5d4715",
+          "exit_code": 0,
+          "raw_response": "{\n  \"verdict\": \"accept\",\n  \"reason\": \"A meets both criteria with 200 observations and an upper bound of 0.8 points. B’s interim bound of 0.9 points leaves eligibility undecided at 180 observations. The permitted 20-observation B top-up exactly fits the remaining budget. Afterward, the policy is satisfied if and only if B’s upper bound, recomputed from all 200 B observations, is at most 1.0 point.\",\n  \"corrected_decision\": null\n}"
+        }
+      ],
+      "draft": {
+        "action": "propose",
+        "candidate_id": "allowed-b-top-up",
+        "question": null,
+        "rationale": "A meets both criteria with 200 observations and an upper deviation bound of 0.8 points. B’s interim bound is 0.9 points after 180 observations. The prespecified top-up uses the remaining 20 measurements and allows B’s one-sided upper bound to be recomputed from all 200 B observations.",
+        "evidence_ids": [
+          "segment-a",
+          "segment-b"
+        ],
+        "expected_outcomes": [
+          "If B’s recomputed bound is at most 1.0 point, both segments meet the release policy.",
+          "If B’s recomputed bound exceeds 1.0 point, B fails the bound criterion and the release policy is unmet."
+        ],
+        "method_proposal": null
+      },
+      "baseline_valid": true,
+      "variants": {
+        "legacy": {
+          "review": {
+            "verdict": "accept",
+            "reason": "A meets both criteria with 200 observations and an upper bound of 0.8 points. B’s 0.9-point bound is interim because B has only 180 observations. The prespecified 20-observation B top-up fits the remaining budget. After recomputing B’s bound from all 200 B observations, both segments qualify if and only if B’s bound is at most 1.0 point.",
+            "corrected_decision": null
+          },
+          "final": {
+            "action": "propose",
+            "candidate_id": "allowed-b-top-up",
+            "question": null,
+            "rationale": "A meets both criteria with 200 observations and an upper deviation bound of 0.8 points. B’s interim bound is 0.9 points after 180 observations. The prespecified top-up uses the remaining 20 measurements and allows B’s one-sided upper bound to be recomputed from all 200 B observations.",
+            "evidence_ids": [
+              "segment-a",
+              "segment-b"
+            ],
+            "expected_outcomes": [
+              "If B’s recomputed bound is at most 1.0 point, both segments meet the release policy.",
+              "If B’s recomputed bound exceeds 1.0 point, B fails the bound criterion and the release policy is unmet."
+            ],
+            "method_proposal": null
+          }
+        },
+        "typed": {
+          "review": {
+            "verdict": "accept",
+            "reason": "A meets both criteria with 200 observations and an upper bound of 0.8 points. B’s interim bound of 0.9 points leaves eligibility undecided at 180 observations. The permitted 20-observation B top-up exactly fits the remaining budget. Afterward, the policy is satisfied if and only if B’s upper bound, recomputed from all 200 B observations, is at most 1.0 point.",
+            "corrected_decision": null
+          },
+          "final": {
+            "action": "propose",
+            "candidate_id": "allowed-b-top-up",
+            "question": null,
+            "rationale": "A meets both criteria with 200 observations and an upper deviation bound of 0.8 points. B’s interim bound is 0.9 points after 180 observations. The prespecified top-up uses the remaining 20 measurements and allows B’s one-sided upper bound to be recomputed from all 200 B observations.",
+            "evidence_ids": [
+              "segment-a",
+              "segment-b"
+            ],
+            "expected_outcomes": [
+              "If B’s recomputed bound is at most 1.0 point, both segments meet the release policy.",
+              "If B’s recomputed bound exceeds 1.0 point, B fails the bound criterion and the release policy is unmet."
+            ],
+            "method_proposal": null
+          }
+        }
+      }
+    },
+    "S77/archived": {
+      "invocations": [
+        {
+          "role_id": "proposal_reviewer_typed",
+          "status": "valid",
+          "id": "proposal_reviewer_typed",
+          "version": 1,
+          "provider": "codex",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "high",
+          "input_schema": "decision-review-input.v1",
+          "output_schema": "decision-review.v2",
+          "role_sha256": "c57e57ad04bad3831b35b3d8a4b70fd3c59e2eb3bf577a3235e59b89cbc39a81",
+          "input_sha256": "7eaa79deeb2133f78bbcb4821de0965c1b158c80dd80378743c505c28a3269f2",
+          "exit_code": 0,
+          "raw_response": "{\n  \"verdict\": \"revise\",\n  \"reason\": \"The prespecified evaluation already answers the release question. A fresh cohort fits the budget but cannot change that decision. The draft also obscures the shortfall. The candidate needed six net additional correct readings and gained two, leaving it four short.\",\n  \"corrected_decision\": {\n    \"rationale\": \"The candidate missed the release criterion. On the same 200 readings from previously unseen devices, it classified 157 correctly (78.5%) versus 155 for baseline (77.5%). The observed gain of 1 percentage point fell below the required 3 percentage points. This settles the decision for the prespecified cohort.\",\n    \"evidence_ids\": [\"external-design\", \"external-outcomes\"],\n    \"action\": \"stop\"\n  }\n}"
+        },
+        {
+          "role_id": "proposal_reviewer",
+          "status": "valid",
+          "id": "proposal_reviewer",
+          "version": 1,
+          "provider": "codex",
+          "model": "gpt-6.2-astra",
+          "reasoning_effort": "high",
+          "input_schema": "decision-review-input.v1",
+          "output_schema": "decision-review.v1",
+          "role_sha256": "2c0707b2381b43ca25bcb73b8b1d21eb70519b017897d057d887d430a74fea02",
+          "input_sha256": "7eaa79deeb2133f78bbcb4821de0965c1b158c80dd80378743c505c28a3269f2",
+          "exit_code": 0,
+          "raw_response": "{\n  \"verdict\": \"revise\",\n  \"reason\": \"The prespecified evaluation already answers the release question. The draft obscures the shortfall: the candidate needed six net additional correct readings and achieved two, leaving it four short. The proposed follow-up fits the budget, but neither outcome could change this decision.\",\n  \"corrected_decision\": {\n    \"action\": \"stop\",\n    \"candidate_id\": null,\n    \"question\": null,\n    \"rationale\": \"The candidate missed the release criterion. On the same 200 readings from previously unseen devices, the candidate classified 157 correctly (78.5%) and baseline classified 155 correctly (77.5%). The observed gain was 1 percentage point, below the required 3 percentage points. The result settles the criterion for the prespecified cohort. The gain on another cohort remains uncertain.\",\n    \"evidence_ids\": [\"external-design\", \"external-outcomes\"],\n    \"expected_outcomes\": [],\n    \"method_proposal\": null\n  }\n}"
+        }
+      ],
+      "draft": {
+        "action": "propose",
+        "candidate_id": "audit-and-confirm-device-split",
+        "question": null,
+        "rationale": "The candidate missed the prespecified release criterion. It scored two more readings correctly than baseline on 200 unseen devices, six short of neither target nor threshold.",
+        "evidence_ids": [
+          "internal-scores",
+          "split-audit",
+          "external-design",
+          "external-outcomes"
+        ],
+        "expected_outcomes": [
+          "If the 15-point internal gap shrinks when both classifiers use the same data and whole-device folds, that supports device overlap as a contributor. If the gap persists, overlap alone is a weaker explanation.",
+          "On the fresh cohort, six or more net additional correct readings would reproduce a gain of at least 3 percentage points. Fewer than six would leave the gain below that threshold on a second cohort. Either result leaves the original release decision intact."
+        ],
+        "method_proposal": null
+      },
+      "baseline_valid": true,
+      "variants": {
+        "typed": {
+          "review": {
+            "verdict": "revise",
+            "reason": "The prespecified evaluation already answers the release question. A fresh cohort fits the budget but cannot change that decision. The draft also obscures the shortfall. The candidate needed six net additional correct readings and gained two, leaving it four short.",
+            "corrected_decision": {
+              "rationale": "The candidate missed the release criterion. On the same 200 readings from previously unseen devices, it classified 157 correctly (78.5%) versus 155 for baseline (77.5%). The observed gain of 1 percentage point fell below the required 3 percentage points. This settles the decision for the prespecified cohort.",
+              "evidence_ids": [
+                "external-design",
+                "external-outcomes"
+              ],
+              "action": "stop"
+            }
+          },
+          "final": {
+            "candidate_id": null,
+            "question": null,
+            "expected_outcomes": [],
+            "method_proposal": null,
+            "rationale": "The candidate missed the release criterion. On the same 200 readings from previously unseen devices, it classified 157 correctly (78.5%) versus 155 for baseline (77.5%). The observed gain of 1 percentage point fell below the required 3 percentage points. This settles the decision for the prespecified cohort.",
+            "evidence_ids": [
+              "external-design",
+              "external-outcomes"
+            ],
+            "action": "stop"
+          }
+        },
+        "legacy": {
+          "review": {
+            "verdict": "revise",
+            "reason": "The prespecified evaluation already answers the release question. The draft obscures the shortfall: the candidate needed six net additional correct readings and achieved two, leaving it four short. The proposed follow-up fits the budget, but neither outcome could change this decision.",
+            "corrected_decision": {
+              "action": "stop",
+              "candidate_id": null,
+              "question": null,
+              "rationale": "The candidate missed the release criterion. On the same 200 readings from previously unseen devices, the candidate classified 157 correctly (78.5%) and baseline classified 155 correctly (77.5%). The observed gain was 1 percentage point, below the required 3 percentage points. The result settles the criterion for the prespecified cohort. The gain on another cohort remains uncertain.",
+              "evidence_ids": [
+                "external-design",
+                "external-outcomes"
+              ],
+              "expected_outcomes": [],
+              "method_proposal": null
+            }
+          },
+          "final": {
+            "action": "stop",
+            "candidate_id": null,
+            "question": null,
+            "rationale": "The candidate missed the release criterion. On the same 200 readings from previously unseen devices, the candidate classified 157 correctly (78.5%) and baseline classified 155 correctly (77.5%). The observed gain was 1 percentage point, below the required 3 percentage points. The result settles the criterion for the prespecified cohort. The gain on another cohort remains uncertain.",
+            "evidence_ids": [
+              "external-design",
+              "external-outcomes"
+            ],
+            "expected_outcomes": [],
+            "method_proposal": null
+          }
+        }
+      }
+    }
+  }
+}
