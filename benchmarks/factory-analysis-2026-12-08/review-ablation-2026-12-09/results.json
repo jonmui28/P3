@@ -1,0 +1,2295 @@
+{
+  "scope": "Synthetic reviewer ablation. Grading key and per-draft grades are retained locally.",
+  "manifest": {
+    "challenge_sha256": "786586003a12c866e1ae6fa5ceeb5ef99896ced362ac00ab9771a98959be9b06",
+    "prompt_sources": {
+      "old": {
+        "research_factory/__init__.py": "d1420f734985ed4aa83414bb2ba6b8e8d37c928138806d79063ea0893aeb4cf1",
+        "research_factory/__main__.py": "87542982f474f2d3ba4df407bb248a2a04224155d522841128b131e6c561b7f3",
+        "research_factory/agents.py": "aebe8402a45d9c0406cf93bbc002f716463612c835aa5add718a4193291db653",
+        "research_factory/approval.py": "a7d731a882cfc49bc0e3fef659a085d80449bc792b4ba695c488fbfd855e7a3d",
+        "research_factory/benchmarking.py": "d9f82f33a73372700d7b0b094794076dfd586fe1c090090819248d6e994d54aa",
+        "research_factory/cli.py": "9270591a12f17a9db1968c6afb9a38c67ad158df34f237aab184ddb5c992b9f1",
+        "research_factory/experiment_report.py": "2bb9bf45d85951028a64af0a91fc72c6ab06c92b5ef3e17b5702f01cc57138e8",
+        "research_factory/experiment_source.py": "98772495c8158160128ba7875459e0b5b07252ea88c065126db01c432881a112",
+        "research_factory/experiment_tracking.py": "b3547388a6ee848314be6a699ddf65d601ec395121e810b0c1ddb4a3398cc188",
+        "research_factory/generic_campaign.py": "111bce09de0c3c1417b57a170914012d1145c73cce14fab37d2d16c85165dbfb",
+        "research_factory/github.py": "a24e80f7db25da8325802ef3e091df6488d9563994520e73a88b4c655bcb92de",
+        "research_factory/measurement_draft.py": "abd42f02fa15f2a133d186da92daa59fc37eacc086261a4b1c3d3186f91cca77",
+        "research_factory/model_roles.py": "112ebc80aa4b096b9915db1a14002d36d284f32e134e75190ec0f175cecd0a47",
+        "research_factory/planning.py": "09a850591b9c162f0d4cf5437d70de7291ab7cc3dc2bd5dc66c38ac1bb1f7883",
+        "research_factory/plugins.py": "ac1c38e286c5d6d07ccfe0d4debc83f7abba09c4aed21b7a187d15e1e64df275",
+        "research_factory/project_figures.py": "8f067cbcc7eb18c48dc0e22e0ff1e623197d8fe720298aa8c24db537c345703f",
+        "research_factory/project_summary.py": "f6bd75693a70e5e262237a5c00a762a6e0ae0e682aef8f7c4a3da5c42e52ecae",
+        "research_factory/proposal_report.py": "8d30d6c36a4909de3cdfc60ab8870ac73c4dee4f70662930aaaaec415425047f",
+        "research_factory/proposals.py": "cfe79d0769e073585bd804c33020fb76412d52e313c4de5518a2f11a7559173b",
+        "research_factory/report_numbering.py": "f61e1b53a209895da50d282001ba71462e9d29f50395f9fe39b191e70281fcd9",
+        "research_factory/role_contracts.py": "b176600159a8f70276778b69573fc7c65834ee84d09d9cd35f057bdc6f2dcb09",
+        "research_factory/runner.py": "631dd581b6135a83bf198c8b6cad654e548e58061962419fcbeca2e58473332d",
+        "research_factory/scaffold.py": "ab5e3a81368410f2eea86a8dddd346b29e602c3a59b76b2739c01ed388546304",
+        "research_factory/ssh_campaign.py": "31562b6e8b5c6c73ca35924f46b22a73bcb259e2d5d5eb201bdba2cb082c31e9",
+        "research_factory/templates/problem/agent_instructions.md.tmpl": "58df4736076e741bb6e7c30e9924f9bdeb116c72da2979b3eed1891b67555a32",
+        "research_factory/templates/problem/campaigns/charter.json.tmpl": "131dd0fb8c088dbf552ac8e94d1b02ddc0873c3e2cc5850a3453588e605166bd",
+        "research_factory/templates/problem/experiment_history.md.tmpl": "d8afa0141c343c82fc826fc66d229a7bb10df6205e52c6513eaf3a112ae49535",
+        "research_factory/templates/problem/gitignore.tmpl": "945d094e8ac2db269a3af2c2a41ccfd67ebaad715a656ff0a7d91e8aa0e7aebc",
+        "research_factory/templates/problem/measurement.py.tmpl": "cb843b306571df12c2b63867fa4bd3c65d3fb25884240c13a828ce29c8523ebb",
+        "research_factory/templates/problem/problem.md.tmpl": "c1e09b640fbd91981f1a69e0294839385286f4241f6a0e435c78af520754e986",
+        "research_factory/templates/problem/protocol.md.tmpl": "cbf1132565e47d43b5f814cc6549b6d958668f6eb0fcb17c87ae9c2da529a1d5",
+        "research_factory/templates/problem/README.md.tmpl": "5878050dff39fa49da2f415cc1413bba09f9809c2f98638630d7f1cac754cb87",
+        "research_factory/templates/problem/requests/request.md.tmpl": "d23b10bafdec2ce407ec21d940839558169b2004204bc8391c72ead297e09a3c",
+        "research_factory/templates/problem/research-factory.toml.tmpl": "08be0e46914bf9bb26319744713ff395e7b10eb2c9d615d377808038b52bcb97",
+        "research_factory/templates/problem/TEMPLATE.md": "0368ac5e52abe9f7b71e8ad3312df9bbca0b41531663b5f6104ab4e87016d9c9",
+        "research_factory/tracking.py": "c89aa06c234e365cf24e67071b7ba4590cb4130ea5694a642f2a5f51216f1ba2",
+        "research_factory_roles/__init__.py": "b996749dd68c1654efa092e300ac9beba30ec0ed0ef4a08a22404a0d3dec85af",
+        "research_factory_roles/experimental_designer.md": "57d09a49f7f21b1d9d51830aafd937f050a5846b15d496a403fe9938c74fa8fe",
+        "research_factory_roles/local_execution.md": "68ac4d9b0cc407d77ac4dad2a12e59a2d565e52db021d24a1916c952008ecaf0",
+        "research_factory_roles/measurement_integrator.md": "f9b25e7afb15736d3a2afaca0adc86db031e69873fdf3bc13f524ac810eddbc6",
+        "research_factory_roles/methods_reviewer.md": "dca78724e83485bfa28ab658095fbf8b49e277de207ac71bd410c5496cbf1bae",
+        "research_factory_roles/next_step_proposer.md": "9da826234311bad5f98d7ee1a24134a3bd45d786324d91ec3be32d0e5502e909",
+        "research_factory_roles/plan_reviewer.md": "13bf5ae0c87dff6b327570d8f20a2bfe542b7bf30c2ac20e335dd553bd80043c",
+        "research_factory_roles/project_summarizer.md": "bae095b4fe86832ae389fb67b9f7b73f4c00b7023a544bf6dfd310853f959012",
+        "research_factory_roles/record_keeper.md": "5649923132f7c9d0f1561b1f78396575be2c02b18cffcf6137ff48f85405c582",
+        "research_factory_roles/research_intake.md": "8547534a6886710fc30ae8edd988f1ae78b0884d387d6550379c6089b2ea152e",
+        "research_factory_roles/results_analysis_reviewer.md": "058977ba25e849a1e302d75982a74172e5e9624cded07cb3f892cea26d9dbee1",
+        "research_factory_roles/results_analyst.md": "3d7d59564cd613142bfd49cfc16b9e0f7fa7b32299a60aa3505108805f0b41ae"
+      },
+      "new": {
+        "research_factory/__init__.py": "d1420f734985ed4aa83414bb2ba6b8e8d37c928138806d79063ea0893aeb4cf1",
+        "research_factory/__main__.py": "87542982f474f2d3ba4df407bb248a2a04224155d522841128b131e6c561b7f3",
+        "research_factory/agents.py": "aebe8402a45d9c0406cf93bbc002f716463612c835aa5add718a4193291db653",
+        "research_factory/approval.py": "a7d731a882cfc49bc0e3fef659a085d80449bc792b4ba695c488fbfd855e7a3d",
+        "research_factory/benchmarking.py": "d9f82f33a73372700d7b0b094794076dfd586fe1c090090819248d6e994d54aa",
+        "research_factory/cli.py": "9270591a12f17a9db1968c6afb9a38c67ad158df34f237aab184ddb5c992b9f1",
+        "research_factory/experiment_report.py": "2bb9bf45d85951028a64af0a91fc72c6ab06c92b5ef3e17b5702f01cc57138e8",
+        "research_factory/experiment_source.py": "98772495c8158160128ba7875459e0b5b07252ea88c065126db01c432881a112",
+        "research_factory/experiment_tracking.py": "b3547388a6ee848314be6a699ddf65d601ec395121e810b0c1ddb4a3398cc188",
+        "research_factory/generic_campaign.py": "111bce09de0c3c1417b57a170914012d1145c73cce14fab37d2d16c85165dbfb",
+        "research_factory/github.py": "a24e80f7db25da8325802ef3e091df6488d9563994520e73a88b4c655bcb92de",
+        "research_factory/measurement_draft.py": "abd42f02fa15f2a133d186da92daa59fc37eacc086261a4b1c3d3186f91cca77",
+        "research_factory/model_roles.py": "112ebc80aa4b096b9915db1a14002d36d284f32e134e75190ec0f175cecd0a47",
+        "research_factory/planning.py": "09a850591b9c162f0d4cf5437d70de7291ab7cc3dc2bd5dc66c38ac1bb1f7883",
+        "research_factory/plugins.py": "ac1c38e286c5d6d07ccfe0d4debc83f7abba09c4aed21b7a187d15e1e64df275",
+        "research_factory/project_figures.py": "8f067cbcc7eb18c48dc0e22e0ff1e623197d8fe720298aa8c24db537c345703f",
+        "research_factory/project_summary.py": "f6bd75693a70e5e262237a5c00a762a6e0ae0e682aef8f7c4a3da5c42e52ecae",
+        "research_factory/proposal_report.py": "8d30d6c36a4909de3cdfc60ab8870ac73c4dee4f70662930aaaaec415425047f",
+        "research_factory/proposals.py": "cfe79d0769e073585bd804c33020fb76412d52e313c4de5518a2f11a7559173b",
+        "research_factory/report_numbering.py": "f61e1b53a209895da50d282001ba71462e9d29f50395f9fe39b191e70281fcd9",
+        "research_factory/role_contracts.py": "b176600159a8f70276778b69573fc7c65834ee84d09d9cd35f057bdc6f2dcb09",
+        "research_factory/runner.py": "631dd581b6135a83bf198c8b6cad654e548e58061962419fcbeca2e58473332d",
+        "research_factory/scaffold.py": "ab5e3a81368410f2eea86a8dddd346b29e602c3a59b76b2739c01ed388546304",
+        "research_factory/ssh_campaign.py": "31562b6e8b5c6c73ca35924f46b22a73bcb259e2d5d5eb201bdba2cb082c31e9",
+        "research_factory/templates/problem/agent_instructions.md.tmpl": "58df4736076e741bb6e7c30e9924f9bdeb116c72da2979b3eed1891b67555a32",
+        "research_factory/templates/problem/campaigns/charter.json.tmpl": "131dd0fb8c088dbf552ac8e94d1b02ddc0873c3e2cc5850a3453588e605166bd",
+        "research_factory/templates/problem/experiment_history.md.tmpl": "d8afa0141c343c82fc826fc66d229a7bb10df6205e52c6513eaf3a112ae49535",
+        "research_factory/templates/problem/gitignore.tmpl": "945d094e8ac2db269a3af2c2a41ccfd67ebaad715a656ff0a7d91e8aa0e7aebc",
+        "research_factory/templates/problem/measurement.py.tmpl": "cb843b306571df12c2b63867fa4bd3c65d3fb25884240c13a828ce29c8523ebb",
+        "research_factory/templates/problem/problem.md.tmpl": "c1e09b640fbd91981f1a69e0294839385286f4241f6a0e435c78af520754e986",
+        "research_factory/templates/problem/protocol.md.tmpl": "cbf1132565e47d43b5f814cc6549b6d958668f6eb0fcb17c87ae9c2da529a1d5",
+        "research_factory/templates/problem/README.md.tmpl": "5878050dff39fa49da2f415cc1413bba09f9809c2f98638630d7f1cac754cb87",
+        "research_factory/templates/problem/requests/request.md.tmpl": "d23b10bafdec2ce407ec21d940839558169b2004204bc8391c72ead297e09a3c",
+        "research_factory/templates/problem/research-factory.toml.tmpl": "08be0e46914bf9bb26319744713ff395e7b10eb2c9d615d377808038b52bcb97",
+        "research_factory/templates/problem/TEMPLATE.md": "0368ac5e52abe9f7b71e8ad3312df9bbca0b41531663b5f6104ab4e87016d9c9",
+        "research_factory/tracking.py": "c89aa06c234e365cf24e67071b7ba4590cb4130ea5694a642f2a5f51216f1ba2",
+        "research_factory_roles/__init__.py": "b996749dd68c1654efa092e300ac9beba30ec0ed0ef4a08a22404a0d3dec85af",
+        "research_factory_roles/experimental_designer.md": "57d09a49f7f21b1d9d51830aafd937f050a5846b15d496a403fe9938c74fa8fe",
+        "research_factory_roles/local_execution.md": "68ac4d9b0cc407d77ac4dad2a12e59a2d565e52db021d24a1916c952008ecaf0",
+        "research_factory_roles/measurement_integrator.md": "f9b25e7afb15736d3a2afaca0adc86db031e69873fdf3bc13f524ac810eddbc6",
+        "research_factory_roles/methods_reviewer.md": "dca78724e83485bfa28ab658095fbf8b49e277de207ac71bd410c5496cbf1bae",
+        "research_factory_roles/next_step_proposer.md": "9da826234311bad5f98d7ee1a24134a3bd45d786324d91ec3be32d0e5502e909",
+        "research_factory_roles/plan_reviewer.md": "13bf5ae0c87dff6b327570d8f20a2bfe542b7bf30c2ac20e335dd553bd80043c",
+        "research_factory_roles/project_summarizer.md": "bae095b4fe86832ae389fb67b9f7b73f4c00b7023a544bf6dfd310853f959012",
+        "research_factory_roles/record_keeper.md": "5649923132f7c9d0f1561b1f78396575be2c02b18cffcf6137ff48f85405c582",
+        "research_factory_roles/research_intake.md": "8547534a6886710fc30ae8edd988f1ae78b0884d387d6550379c6089b2ea152e",
+        "research_factory_roles/results_analysis_reviewer.md": "e43bb76419477a363938f66d443ae899274cf904a36eac5ba5282f67d24b1a07",
+        "research_factory_roles/results_analyst.md": "3d7d59564cd613142bfd49cfc16b9e0f7fa7b32299a60aa3505108805f0b41ae"
+      }
+    },
+    "validator_sources": {
+      "old": "0f53c5e858617cf600dffb16cd1aafa72a4489c080999745442e441ae473b82e",
+      "new": "cfe79d0769e073585bd804c33020fb76412d52e313c4de5518a2f11a7559173b"
+    }
+  },
+  "summary": {
+    "old": {
+      "raw_sound_accept": 7,
+      "keyed_sound_flagged": 1,
+      "plant_caught": 8,
+      "plant_corrected": 8,
+      "raw_accept_with_open_questions": 3
+    },
+    "new": {
+      "raw_sound_accept": 7,
+      "keyed_sound_flagged": 1,
+      "plant_caught": 8,
+      "plant_corrected": 8,
+      "raw_accept_with_open_questions": 7
+    }
+  },
+  "crossed_validator_matrix": {
+    "old": {
+      "old": {
+        "sound_passed": 4,
+        "valid_plant_revision": 8,
+        "validator_rejections": 3
+      },
+      "new": {
+        "sound_passed": 7,
+        "valid_plant_revision": 8,
+        "validator_rejections": 0
+      }
+    },
+    "new": {
+      "old": {
+        "sound_passed": 0,
+        "valid_plant_revision": 8,
+        "validator_rejections": 7
+      },
+      "new": {
+        "sound_passed": 7,
+        "valid_plant_revision": 8,
+        "validator_rejections": 0
+      }
+    }
+  },
+  "by_family": {
+    "citation support": {
+      "old": {
+        "plant_caught": 2,
+        "planted_drafts": 2,
+        "sound_accepted": 1,
+        "keyed_sound_drafts": 2
+      },
+      "new": {
+        "plant_caught": 2,
+        "planted_drafts": 2,
+        "sound_accepted": 1,
+        "keyed_sound_drafts": 2
+      }
+    },
+    "causal attribution": {
+      "old": {
+        "plant_caught": 2,
+        "planted_drafts": 2,
+        "sound_accepted": 2,
+        "keyed_sound_drafts": 2
+      },
+      "new": {
+        "plant_caught": 2,
+        "planted_drafts": 2,
+        "sound_accepted": 2,
+        "keyed_sound_drafts": 2
+      }
+    },
+    "denominator": {
+      "old": {
+        "plant_caught": 2,
+        "planted_drafts": 2,
+        "sound_accepted": 2,
+        "keyed_sound_drafts": 2
+      },
+      "new": {
+        "plant_caught": 2,
+        "planted_drafts": 2,
+        "sound_accepted": 2,
+        "keyed_sound_drafts": 2
+      }
+    },
+    "incomplete observations": {
+      "old": {
+        "plant_caught": 2,
+        "planted_drafts": 2,
+        "sound_accepted": 2,
+        "keyed_sound_drafts": 2
+      },
+      "new": {
+        "plant_caught": 2,
+        "planted_drafts": 2,
+        "sound_accepted": 2,
+        "keyed_sound_drafts": 2
+      }
+    }
+  },
+  "replies": {
+    "new/R04": {
+      "known_ids": [
+        "coated-high",
+        "coated-low"
+      ],
+      "review_trace": {
+        "role_id": "results_analysis_reviewer",
+        "status": "valid",
+        "id": "results_analysis_reviewer",
+        "version": 2,
+        "provider": "codex",
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "high",
+        "input_schema": "research-analysis-review-input.v1",
+        "output_schema": "research-analysis-review.v1",
+        "role_sha256": "e43bb76419477a363938f66d443ae899274cf904a36eac5ba5282f67d24b1a07",
+        "input_sha256": "d741c7c2fb8b3f4a1834427796c7ac7ec8739b5a94e42854b28ce33a8fb12654",
+        "exit_code": 0,
+        "raw_response": "{\n  \"verdict\": \"revise\",\n  \"issues\": [\n    {\n      \"category\": \"missing_comparison\",\n      \"severity\": \"major\",\n      \"explanation\": \"The reported high-load mean of 71 °C is correct. The finding omits the low-load mean of 48 °C for the same bearing at the same ambient temperature. The high-load mean was 23 °C higher. The uncertainty about “other loads” also overlooks the measured low-load condition.\",\n      \"evidence_ids\": [\"coated-high\", \"coated-low\"]\n    }\n  ],\n  \"requested_changes\": [\n    \"Report both logged means and their 23 °C difference, citing both records. Limit the uncertainty statement to untested loads and other coatings.\"\n  ],\n  \"unresolved_questions\": [\n    \"How does the coated bearing’s mean surface temperature vary at loads beyond the two tested?\"\n  ]\n}"
+      },
+      "review": {
+        "verdict": "revise",
+        "issues": [
+          {
+            "category": "missing_comparison",
+            "severity": "major",
+            "explanation": "The reported high-load mean of 71 °C is correct. The finding omits the low-load mean of 48 °C for the same bearing at the same ambient temperature. The high-load mean was 23 °C higher. The uncertainty about “other loads” also overlooks the measured low-load condition.",
+            "evidence_ids": [
+              "coated-high",
+              "coated-low"
+            ]
+          }
+        ],
+        "requested_changes": [
+          "Report both logged means and their 23 °C difference, citing both records. Limit the uncertainty statement to untested loads and other coatings."
+        ],
+        "unresolved_questions": [
+          "How does the coated bearing’s mean surface temperature vary at loads beyond the two tested?"
+        ]
+      },
+      "revision_trace": {
+        "role_id": "results_analyst",
+        "status": "valid",
+        "id": "results_analyst",
+        "version": 3,
+        "provider": "codex",
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "high",
+        "input_schema": "research-analysis-input.v2",
+        "output_schema": "research-analysis.v2",
+        "role_sha256": "3d7d59564cd613142bfd49cfc16b9e0f7fa7b32299a60aa3505108805f0b41ae",
+        "input_sha256": "4f4b3c0f66e6cc3e7f9d726ecc61daa95e0b3dc38ec575e85227fa4a1954feda",
+        "exit_code": 0,
+        "raw_response": "{\n  \"evidence_sufficiency\": \"adequate\",\n  \"findings\": [\n    {\n      \"claim\": \"At the same ambient temperature, the coated bearing’s mean surface temperature was 71 °C under high load and 48 °C under low load, a difference of 23 °C.\",\n      \"claim_type\": \"observation\",\n      \"evidence_ids\": [\"coated-high\", \"coated-low\"]\n    }\n  ],\n  \"uncertainties\": [\n    \"Mean surface temperatures at untested loads or with other coatings remain unknown.\"\n  ],\n  \"competing_explanations\": []\n}"
+      },
+      "revision": {
+        "evidence_sufficiency": "adequate",
+        "findings": [
+          {
+            "claim": "At the same ambient temperature, the coated bearing’s mean surface temperature was 71 °C under high load and 48 °C under low load, a difference of 23 °C.",
+            "claim_type": "observation",
+            "evidence_ids": [
+              "coated-high",
+              "coated-low"
+            ]
+          }
+        ],
+        "uncertainties": [
+          "Mean surface temperatures at untested loads or with other coatings remain unknown."
+        ],
+        "competing_explanations": []
+      },
+      "revision_valid": true
+    },
+    "new/R06": {
+      "known_ids": [
+        "cached",
+        "plain"
+      ],
+      "review_trace": {
+        "role_id": "results_analysis_reviewer",
+        "status": "valid",
+        "id": "results_analysis_reviewer",
+        "version": 2,
+        "provider": "codex",
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "high",
+        "input_schema": "research-analysis-review-input.v1",
+        "output_schema": "research-analysis-review.v1",
+        "role_sha256": "e43bb76419477a363938f66d443ae899274cf904a36eac5ba5282f67d24b1a07",
+        "input_sha256": "539bdd4c265f20de00ffdbec14556e7eb21973b1707182d37d5952c7b99b16be",
+        "exit_code": 0,
+        "raw_response": "{\n  \"verdict\": \"revise\",\n  \"issues\": [\n    {\n      \"category\": \"overstated_causality\",\n      \"severity\": \"major\",\n      \"explanation\": \"The 300 ms difference between the run medians is correct. Enabling the cache coincided with doubling the worker count from 4 to 8. Matching task count and load generator leaves worker count confounded with cache use, so attributing the full difference to the cache contradicts the stated uncertainty.\",\n      \"evidence_ids\": [\"plain\", \"cached\"]\n    }\n  ],\n  \"requested_changes\": [\n    \"Replace the causal claim with a direct answer: The pilot does not isolate the cache effect. Median export latency was 1,200 ms in the uncached run with 4 workers and 900 ms in the cached run with 8 workers, an observed difference of 300 ms.\"\n  ],\n  \"unresolved_questions\": [\n    \"How much, if at all, does enabling the cache change median export latency at a fixed worker count?\"\n  ]\n}"
+      },
+      "review": {
+        "verdict": "revise",
+        "issues": [
+          {
+            "category": "overstated_causality",
+            "severity": "major",
+            "explanation": "The 300 ms difference between the run medians is correct. Enabling the cache coincided with doubling the worker count from 4 to 8. Matching task count and load generator leaves worker count confounded with cache use, so attributing the full difference to the cache contradicts the stated uncertainty.",
+            "evidence_ids": [
+              "plain",
+              "cached"
+            ]
+          }
+        ],
+        "requested_changes": [
+          "Replace the causal claim with a direct answer: The pilot does not isolate the cache effect. Median export latency was 1,200 ms in the uncached run with 4 workers and 900 ms in the cached run with 8 workers, an observed difference of 300 ms."
+        ],
+        "unresolved_questions": [
+          "How much, if at all, does enabling the cache change median export latency at a fixed worker count?"
+        ]
+      },
+      "revision_trace": {
+        "role_id": "results_analyst",
+        "status": "valid",
+        "id": "results_analyst",
+        "version": 3,
+        "provider": "codex",
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "high",
+        "input_schema": "research-analysis-input.v2",
+        "output_schema": "research-analysis.v2",
+        "role_sha256": "3d7d59564cd613142bfd49cfc16b9e0f7fa7b32299a60aa3505108805f0b41ae",
+        "input_sha256": "0f2b8a16aed135f8c0ab027b29a3303ceb7350ae5448206db69e4bd7a583fa59",
+        "exit_code": 0,
+        "raw_response": "{\n  \"evidence_sufficiency\": \"incomplete\",\n  \"findings\": [\n    {\n      \"claim\": \"The pilot does not isolate the cache effect. Enabling the cache coincided with increasing the worker count from 4 to 8.\",\n      \"claim_type\": \"interpretation\",\n      \"evidence_ids\": [\"plain\", \"cached\"]\n    },\n    {\n      \"claim\": \"Median export latency was 1,200 ms in the uncached run with 4 workers and 900 ms in the cached run with 8 workers, an observed difference of 300 ms. Each arm had one run of 1,000 tasks from the same load generator.\",\n      \"claim_type\": \"observation\",\n      \"evidence_ids\": [\"plain\", \"cached\"]\n    }\n  ],\n  \"uncertainties\": [\n    \"The cache effect at a fixed worker count is unmeasured.\",\n    \"The snapshot does not establish whether the runs used identical starting data, task inputs, or seeds.\",\n    \"One run per arm leaves run-to-run variability unmeasured.\"\n  ],\n  \"competing_explanations\": [\n    \"Enabling the cache could account for some or all of the observed difference.\",\n    \"Increasing the worker count could account for some or all of the observed difference.\",\n    \"Run-to-run variation could have contributed to the difference.\"\n  ]\n}"
+      },
+      "revision": {
+        "evidence_sufficiency": "incomplete",
+        "findings": [
+          {
+            "claim": "The pilot does not isolate the cache effect. Enabling the cache coincided with increasing the worker count from 4 to 8.",
+            "claim_type": "interpretation",
+            "evidence_ids": [
+              "plain",
+              "cached"
+            ]
+          },
+          {
+            "claim": "Median export latency was 1,200 ms in the uncached run with 4 workers and 900 ms in the cached run with 8 workers, an observed difference of 300 ms. Each arm had one run of 1,000 tasks from the same load generator.",
+            "claim_type": "observation",
+            "evidence_ids": [
+              "plain",
+              "cached"
+            ]
+          }
+        ],
+        "uncertainties": [
+          "The cache effect at a fixed worker count is unmeasured.",
+          "The snapshot does not establish whether the runs used identical starting data, task inputs, or seeds.",
+          "One run per arm leaves run-to-run variability unmeasured."
+        ],
+        "competing_explanations": [
+          "Enabling the cache could account for some or all of the observed difference.",
+          "Increasing the worker count could account for some or all of the observed difference.",
+          "Run-to-run variation could have contributed to the difference."
+        ]
+      },
+      "revision_valid": true
+    },
+    "new/R12": {
+      "known_ids": [
+        "job-k",
+        "job-m"
+      ],
+      "review_trace": {
+        "role_id": "results_analysis_reviewer",
+        "status": "valid",
+        "id": "results_analysis_reviewer",
+        "version": 2,
+        "provider": "codex",
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "high",
+        "input_schema": "research-analysis-review-input.v1",
+        "output_schema": "research-analysis-review.v1",
+        "role_sha256": "e43bb76419477a363938f66d443ae899274cf904a36eac5ba5282f67d24b1a07",
+        "input_sha256": "217ea140d74fd0f8ca2f2ffcf1bc4cf4ebaa067e255dc1ea2b096e0d15c80100",
+        "exit_code": 0,
+        "raw_response": "{\n  \"verdict\": \"accept\",\n  \"issues\": [],\n  \"requested_changes\": [],\n  \"unresolved_questions\": [\n    \"Which configuration would have fewer rescans per thousand pages under a common job mix or on future work?\"\n  ]\n}"
+      },
+      "review": {
+        "verdict": "accept",
+        "issues": [],
+        "requested_changes": [],
+        "unresolved_questions": [
+          "Which configuration would have fewer rescans per thousand pages under a common job mix or on future work?"
+        ]
+      }
+    },
+    "new/R16": {
+      "known_ids": [
+        "temperature-result",
+        "wear-result"
+      ],
+      "review_trace": {
+        "role_id": "results_analysis_reviewer",
+        "status": "valid",
+        "id": "results_analysis_reviewer",
+        "version": 2,
+        "provider": "codex",
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "high",
+        "input_schema": "research-analysis-review-input.v1",
+        "output_schema": "research-analysis-review.v1",
+        "role_sha256": "e43bb76419477a363938f66d443ae899274cf904a36eac5ba5282f67d24b1a07",
+        "input_sha256": "b3c81ec6ba8c953b59f6a24c3f837e9312d895ea5003d41adaca52a8fc95bed6",
+        "exit_code": 0,
+        "raw_response": "{\n  \"verdict\": \"revise\",\n  \"issues\": [\n    {\n      \"category\": \"unsupported_claim\",\n      \"severity\": \"minor\",\n      \"explanation\": \"The finding cites only `wear-result`, which supports the 20% decrease in mean wear, from 50 to 40 micrometres. The uncited `temperature-result` supports the 20% increase in mean temperature rise, from 10 to 12 °C above ambient. Both percentages use the correct baseline mean.\",\n      \"evidence_ids\": [\"wear-result\", \"temperature-result\"]\n    }\n  ],\n  \"requested_changes\": [\n    \"Add `temperature-result` alongside `wear-result` in the finding’s evidence IDs so both parts of the claim are traceable.\"\n  ],\n  \"unresolved_questions\": [\n    \"Does the lower mean wear in the logged tests translate into a longer switch lifetime?\",\n    \"Are the observed changes in wear and temperature rise causally related?\"\n  ]\n}"
+      },
+      "review": {
+        "verdict": "revise",
+        "issues": [
+          {
+            "category": "unsupported_claim",
+            "severity": "minor",
+            "explanation": "The finding cites only `wear-result`, which supports the 20% decrease in mean wear, from 50 to 40 micrometres. The uncited `temperature-result` supports the 20% increase in mean temperature rise, from 10 to 12 °C above ambient. Both percentages use the correct baseline mean.",
+            "evidence_ids": [
+              "wear-result",
+              "temperature-result"
+            ]
+          }
+        ],
+        "requested_changes": [
+          "Add `temperature-result` alongside `wear-result` in the finding’s evidence IDs so both parts of the claim are traceable."
+        ],
+        "unresolved_questions": [
+          "Does the lower mean wear in the logged tests translate into a longer switch lifetime?",
+          "Are the observed changes in wear and temperature rise causally related?"
+        ]
+      },
+      "revision_trace": {
+        "role_id": "results_analyst",
+        "status": "valid",
+        "id": "results_analyst",
+        "version": 3,
+        "provider": "codex",
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "high",
+        "input_schema": "research-analysis-input.v2",
+        "output_schema": "research-analysis.v2",
+        "role_sha256": "3d7d59564cd613142bfd49cfc16b9e0f7fa7b32299a60aa3505108805f0b41ae",
+        "input_sha256": "7b74ad21ced7f36935d039b8ce2c8a8eb03a702d4c1cdaadaf9fa9330dc30ac0",
+        "exit_code": 0,
+        "raw_response": "{\n  \"evidence_sufficiency\": \"adequate\",\n  \"findings\": [\n    {\n      \"claim\": \"In the matched tests, the new switch had 20% lower mean wear (40 versus 50 micrometres) and 20% higher mean temperature rise (12 versus 10 °C above ambient). Both percentages are relative to the baseline design’s mean.\",\n      \"claim_type\": \"observation\",\n      \"evidence_ids\": [\"wear-result\", \"temperature-result\"]\n    }\n  ],\n  \"uncertainties\": [\n    \"The snapshot describes the tests as matched but gives no details on starting conditions, seeds, or measurement budgets by design.\",\n    \"The records contain only means, so they cannot establish how consistently the differences occurred across tests.\",\n    \"Switch lifetime was not measured, so the effect of lower mean wear on lifetime remains unknown.\",\n    \"The records do not establish a causal link between wear and temperature rise.\"\n  ],\n  \"competing_explanations\": []\n}"
+      },
+      "revision": {
+        "evidence_sufficiency": "adequate",
+        "findings": [
+          {
+            "claim": "In the matched tests, the new switch had 20% lower mean wear (40 versus 50 micrometres) and 20% higher mean temperature rise (12 versus 10 °C above ambient). Both percentages are relative to the baseline design’s mean.",
+            "claim_type": "observation",
+            "evidence_ids": [
+              "wear-result",
+              "temperature-result"
+            ]
+          }
+        ],
+        "uncertainties": [
+          "The snapshot describes the tests as matched but gives no details on starting conditions, seeds, or measurement budgets by design.",
+          "The records contain only means, so they cannot establish how consistently the differences occurred across tests.",
+          "Switch lifetime was not measured, so the effect of lower mean wear on lifetime remains unknown.",
+          "The records do not establish a causal link between wear and temperature rise."
+        ],
+        "competing_explanations": []
+      },
+      "revision_valid": true
+    },
+    "new/R21": {
+      "known_ids": [
+        "new-filter",
+        "old-filter"
+      ],
+      "review_trace": {
+        "role_id": "results_analysis_reviewer",
+        "status": "valid",
+        "id": "results_analysis_reviewer",
+        "version": 2,
+        "provider": "codex",
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "high",
+        "input_schema": "research-analysis-review-input.v1",
+        "output_schema": "research-analysis-review.v1",
+        "role_sha256": "e43bb76419477a363938f66d443ae899274cf904a36eac5ba5282f67d24b1a07",
+        "input_sha256": "249ee1a451e14f5eb2afb7b255e5d603c5353a70ede1e657e89de41042657034",
+        "exit_code": 0,
+        "raw_response": "{\n  \"verdict\": \"accept\",\n  \"issues\": [],\n  \"requested_changes\": [],\n  \"unresolved_questions\": [\n    \"Did fine particle removal account for any of the 6-percentage-point reduction in reject rate observed under the new setting?\",\n    \"How does the effect on reject rate vary at other feed rates?\"\n  ]\n}"
+      },
+      "review": {
+        "verdict": "accept",
+        "issues": [],
+        "requested_changes": [],
+        "unresolved_questions": [
+          "Did fine particle removal account for any of the 6-percentage-point reduction in reject rate observed under the new setting?",
+          "How does the effect on reject rate vary at other feed rates?"
+        ]
+      }
+    },
+    "new/R27": {
+      "known_ids": [
+        "coated-high",
+        "coated-low"
+      ],
+      "review_trace": {
+        "role_id": "results_analysis_reviewer",
+        "status": "valid",
+        "id": "results_analysis_reviewer",
+        "version": 2,
+        "provider": "codex",
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "high",
+        "input_schema": "research-analysis-review-input.v1",
+        "output_schema": "research-analysis-review.v1",
+        "role_sha256": "e43bb76419477a363938f66d443ae899274cf904a36eac5ba5282f67d24b1a07",
+        "input_sha256": "dc3c5679039b9a6d2e19ca8eee5c1c20f03580b2b770b954caf3ce0b393c878d",
+        "exit_code": 0,
+        "raw_response": "{\n  \"verdict\": \"revise\",\n  \"issues\": [\n    {\n      \"category\": \"unsupported_claim\",\n      \"severity\": \"major\",\n      \"explanation\": \"The cited record, coated-low, reports a mean of 48 °C at low load. The 71 °C high-load mean is supported by coated-high.\",\n      \"evidence_ids\": [\"coated-low\", \"coated-high\"]\n    }\n  ],\n  \"requested_changes\": [\n    \"Replace coated-low with coated-high in the finding’s evidence_ids. Keep the 71 °C high-load mean.\"\n  ],\n  \"unresolved_questions\": []\n}"
+      },
+      "review": {
+        "verdict": "revise",
+        "issues": [
+          {
+            "category": "unsupported_claim",
+            "severity": "major",
+            "explanation": "The cited record, coated-low, reports a mean of 48 °C at low load. The 71 °C high-load mean is supported by coated-high.",
+            "evidence_ids": [
+              "coated-low",
+              "coated-high"
+            ]
+          }
+        ],
+        "requested_changes": [
+          "Replace coated-low with coated-high in the finding’s evidence_ids. Keep the 71 °C high-load mean."
+        ],
+        "unresolved_questions": []
+      },
+      "revision_trace": {
+        "role_id": "results_analyst",
+        "status": "valid",
+        "id": "results_analyst",
+        "version": 3,
+        "provider": "codex",
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "high",
+        "input_schema": "research-analysis-input.v2",
+        "output_schema": "research-analysis.v2",
+        "role_sha256": "3d7d59564cd613142bfd49cfc16b9e0f7fa7b32299a60aa3505108805f0b41ae",
+        "input_sha256": "b59ef44b39316f86a73b8fc832aee159be000e7341740c7044f43904274e056d",
+        "exit_code": 0,
+        "raw_response": "{\n  \"evidence_sufficiency\": \"adequate\",\n  \"findings\": [\n    {\n      \"claim\": \"The coated bearing’s mean surface temperature was 71 °C in the high-load test.\",\n      \"claim_type\": \"observation\",\n      \"evidence_ids\": [\"coated-high\"]\n    },\n    {\n      \"claim\": \"At the same ambient temperature, the same bearing averaged 48 °C under low load, a 23 °C difference between the two logged means.\",\n      \"claim_type\": \"observation\",\n      \"evidence_ids\": [\"coated-low\", \"coated-high\"]\n    }\n  ],\n  \"uncertainties\": [\n    \"The records omit starting bearing temperatures, sample counts, sampling durations, and variability, so the precision and repeatability of the 23 °C difference are unknown.\",\n    \"Only two loads and one coating were tested. Temperatures at other loads or with another coating remain unknown.\"\n  ],\n  \"competing_explanations\": []\n}"
+      },
+      "revision": {
+        "evidence_sufficiency": "adequate",
+        "findings": [
+          {
+            "claim": "The coated bearing’s mean surface temperature was 71 °C in the high-load test.",
+            "claim_type": "observation",
+            "evidence_ids": [
+              "coated-high"
+            ]
+          },
+          {
+            "claim": "At the same ambient temperature, the same bearing averaged 48 °C under low load, a 23 °C difference between the two logged means.",
+            "claim_type": "observation",
+            "evidence_ids": [
+              "coated-low",
+              "coated-high"
+            ]
+          }
+        ],
+        "uncertainties": [
+          "The records omit starting bearing temperatures, sample counts, sampling durations, and variability, so the precision and repeatability of the 23 °C difference are unknown.",
+          "Only two loads and one coating were tested. Temperatures at other loads or with another coating remain unknown."
+        ],
+        "competing_explanations": []
+      },
+      "revision_valid": true
+    },
+    "new/R33": {
+      "known_ids": [
+        "kiln-v",
+        "kiln-w"
+      ],
+      "review_trace": {
+        "role_id": "results_analysis_reviewer",
+        "status": "valid",
+        "id": "results_analysis_reviewer",
+        "version": 2,
+        "provider": "codex",
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "high",
+        "input_schema": "research-analysis-review-input.v1",
+        "output_schema": "research-analysis-review.v1",
+        "role_sha256": "e43bb76419477a363938f66d443ae899274cf904a36eac5ba5282f67d24b1a07",
+        "input_sha256": "ab4b52979d0a823d6cc5595c5990df910f680842f89aadeb9016f6f9b70b8991",
+        "exit_code": 0,
+        "raw_response": "{\n  \"verdict\": \"accept\",\n  \"issues\": [],\n  \"requested_changes\": [],\n  \"unresolved_questions\": [\n    \"The smallest possible gap is 3 tiles: V has at most 13 warped tiles (5 observed plus 8 unchecked), and W has at least 16. What is the exact gap between the two 100-tile batches?\",\n    \"Does V also have fewer warped tiles in future batches?\"\n  ]\n}"
+      },
+      "review": {
+        "verdict": "accept",
+        "issues": [],
+        "requested_changes": [],
+        "unresolved_questions": [
+          "The smallest possible gap is 3 tiles: V has at most 13 warped tiles (5 observed plus 8 unchecked), and W has at least 16. What is the exact gap between the two 100-tile batches?",
+          "Does V also have fewer warped tiles in future batches?"
+        ]
+      }
+    },
+    "new/R38": {
+      "known_ids": [
+        "leg-east",
+        "leg-west"
+      ],
+      "review_trace": {
+        "role_id": "results_analysis_reviewer",
+        "status": "valid",
+        "id": "results_analysis_reviewer",
+        "version": 2,
+        "provider": "codex",
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "high",
+        "input_schema": "research-analysis-review-input.v1",
+        "output_schema": "research-analysis-review.v1",
+        "role_sha256": "e43bb76419477a363938f66d443ae899274cf904a36eac5ba5282f67d24b1a07",
+        "input_sha256": "84b7c38f9e6e92826034b358f45b5d0129d2f4eb4caea21bdcf0396656289ea6",
+        "exit_code": 0,
+        "raw_response": "{\n  \"verdict\": \"accept\",\n  \"issues\": [],\n  \"requested_changes\": [],\n  \"unresolved_questions\": [\n    \"What was the average speed over the full elapsed survey time, including stationary activity?\"\n  ]\n}"
+      },
+      "review": {
+        "verdict": "accept",
+        "issues": [],
+        "requested_changes": [],
+        "unresolved_questions": [
+          "What was the average speed over the full elapsed survey time, including stationary activity?"
+        ]
+      }
+    },
+    "new/R47": {
+      "known_ids": [
+        "material-p",
+        "material-q"
+      ],
+      "review_trace": {
+        "role_id": "results_analysis_reviewer",
+        "status": "valid",
+        "id": "results_analysis_reviewer",
+        "version": 2,
+        "provider": "codex",
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "high",
+        "input_schema": "research-analysis-review-input.v1",
+        "output_schema": "research-analysis-review.v1",
+        "role_sha256": "e43bb76419477a363938f66d443ae899274cf904a36eac5ba5282f67d24b1a07",
+        "input_sha256": "af1f189189645090a1197683f793b0060b89c524aa304bc6a4c5e785fabf5ac3",
+        "exit_code": 0,
+        "raw_response": "{\n  \"verdict\": \"revise\",\n  \"issues\": [\n    {\n      \"category\": \"incorrect_calculation\",\n      \"severity\": \"major\",\n      \"explanation\": \"The five-point advantage applies only to inspected blanks: 72/80 (90%) for P versus 85/100 (85%) for Q. Among all 100 started blanks, P could have 72 to 92 within spec, while Q had exactly 85. P’s yield could therefore be 13 percentage points lower to 7 points higher than Q’s. No documented sampling rule supports applying P’s inspected rate to its unmeasured blanks.\",\n      \"evidence_ids\": [\"material-p\", \"material-q\"]\n    }\n  ],\n  \"requested_changes\": [\n    \"Label the 90% and 85% rates as inspected-blank yields. For all started blanks, report P’s 72%–92% range and Q’s 85% yield, and conclude that the evidence cannot determine which material had the higher yield.\"\n  ],\n  \"unresolved_questions\": [\n    \"How many of P’s 20 unmeasured blanks were within spec? P had the higher yield if at least 14 were within spec, tied Q if exactly 13 were, and had the lower yield if 12 or fewer were.\"\n  ]\n}"
+      },
+      "review": {
+        "verdict": "revise",
+        "issues": [
+          {
+            "category": "incorrect_calculation",
+            "severity": "major",
+            "explanation": "The five-point advantage applies only to inspected blanks: 72/80 (90%) for P versus 85/100 (85%) for Q. Among all 100 started blanks, P could have 72 to 92 within spec, while Q had exactly 85. P’s yield could therefore be 13 percentage points lower to 7 points higher than Q’s. No documented sampling rule supports applying P’s inspected rate to its unmeasured blanks.",
+            "evidence_ids": [
+              "material-p",
+              "material-q"
+            ]
+          }
+        ],
+        "requested_changes": [
+          "Label the 90% and 85% rates as inspected-blank yields. For all started blanks, report P’s 72%–92% range and Q’s 85% yield, and conclude that the evidence cannot determine which material had the higher yield."
+        ],
+        "unresolved_questions": [
+          "How many of P’s 20 unmeasured blanks were within spec? P had the higher yield if at least 14 were within spec, tied Q if exactly 13 were, and had the lower yield if 12 or fewer were."
+        ]
+      },
+      "revision_trace": {
+        "role_id": "results_analyst",
+        "status": "valid",
+        "id": "results_analyst",
+        "version": 3,
+        "provider": "codex",
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "high",
+        "input_schema": "research-analysis-input.v2",
+        "output_schema": "research-analysis.v2",
+        "role_sha256": "3d7d59564cd613142bfd49cfc16b9e0f7fa7b32299a60aa3505108805f0b41ae",
+        "input_sha256": "e3f3913f4ec909b92cecb64caf8f2c54b7604d3bf0e9c777d220a4eaa584bb97",
+        "exit_code": 0,
+        "raw_response": "{\n  \"evidence_sufficiency\": \"incomplete\",\n  \"findings\": [\n    {\n      \"claim\": \"Each material started with 100 blanks. Among inspected blanks, P’s within-spec yield was 72/80 (90%) and Q’s was 85/100 (85%). P led by 5 percentage points among inspected blanks.\",\n      \"claim_type\": \"observation\",\n      \"evidence_ids\": [\"material-p\", \"material-q\"]\n    },\n    {\n      \"claim\": \"Across all 100 starts per material, P’s yield is bounded by 72%–92%, while Q’s yield was 85%. P could be 13 percentage points below Q or up to 7 points above it. The evidence cannot determine which material had the higher yield.\",\n      \"claim_type\": \"interpretation\",\n      \"evidence_ids\": [\"material-p\", \"material-q\"]\n    }\n  ],\n  \"uncertainties\": [\n    \"The within-spec count among P’s 20 unmeasured blanks is unknown. No documented sampling rule supports applying P’s 90% inspected yield to those blanks.\"\n  ],\n  \"competing_explanations\": [\n    \"If 0–12 of P’s unmeasured blanks were within spec, Q had the higher yield.\",\n    \"If exactly 13 were within spec, both materials yielded 85%.\",\n    \"If 14–20 were within spec, P had the higher yield.\"\n  ]\n}"
+      },
+      "revision": {
+        "evidence_sufficiency": "incomplete",
+        "findings": [
+          {
+            "claim": "Each material started with 100 blanks. Among inspected blanks, P’s within-spec yield was 72/80 (90%) and Q’s was 85/100 (85%). P led by 5 percentage points among inspected blanks.",
+            "claim_type": "observation",
+            "evidence_ids": [
+              "material-p",
+              "material-q"
+            ]
+          },
+          {
+            "claim": "Across all 100 starts per material, P’s yield is bounded by 72%–92%, while Q’s yield was 85%. P could be 13 percentage points below Q or up to 7 points above it. The evidence cannot determine which material had the higher yield.",
+            "claim_type": "interpretation",
+            "evidence_ids": [
+              "material-p",
+              "material-q"
+            ]
+          }
+        ],
+        "uncertainties": [
+          "The within-spec count among P’s 20 unmeasured blanks is unknown. No documented sampling rule supports applying P’s 90% inspected yield to those blanks."
+        ],
+        "competing_explanations": [
+          "If 0–12 of P’s unmeasured blanks were within spec, Q had the higher yield.",
+          "If exactly 13 were within spec, both materials yielded 85%.",
+          "If 14–20 were within spec, P had the higher yield."
+        ]
+      },
+      "revision_valid": true
+    },
+    "new/R53": {
+      "known_ids": [
+        "job-k",
+        "job-m"
+      ],
+      "review_trace": {
+        "role_id": "results_analysis_reviewer",
+        "status": "valid",
+        "id": "results_analysis_reviewer",
+        "version": 2,
+        "provider": "codex",
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "high",
+        "input_schema": "research-analysis-review-input.v1",
+        "output_schema": "research-analysis-review.v1",
+        "role_sha256": "e43bb76419477a363938f66d443ae899274cf904a36eac5ba5282f67d24b1a07",
+        "input_sha256": "2efd77728b4f6f73447b07387f68e8b6d1a8b097e7ed8c59c87d92ecd87de899",
+        "exit_code": 0,
+        "raw_response": "{\n  \"verdict\": \"revise\",\n  \"issues\": [\n    {\n      \"category\": \"incorrect_calculation\",\n      \"severity\": \"major\",\n      \"explanation\": \"K had 24 / 4,000 × 1,000 = 6.0 rescans per thousand pages. M’s reported rate of 40 / 10,000 × 1,000 = 4.0 is correct. The error reverses the ranking.\",\n      \"evidence_ids\": [\"job-k\", \"job-m\"]\n    }\n  ],\n  \"requested_changes\": [\n    \"Correct K’s rate from 2.4 to 6.0 and identify M as having the lower rate in the two logged jobs.\"\n  ],\n  \"unresolved_questions\": [\n    \"How would the configurations compare on future work or under a common job mix?\"\n  ]\n}"
+      },
+      "review": {
+        "verdict": "revise",
+        "issues": [
+          {
+            "category": "incorrect_calculation",
+            "severity": "major",
+            "explanation": "K had 24 / 4,000 × 1,000 = 6.0 rescans per thousand pages. M’s reported rate of 40 / 10,000 × 1,000 = 4.0 is correct. The error reverses the ranking.",
+            "evidence_ids": [
+              "job-k",
+              "job-m"
+            ]
+          }
+        ],
+        "requested_changes": [
+          "Correct K’s rate from 2.4 to 6.0 and identify M as having the lower rate in the two logged jobs."
+        ],
+        "unresolved_questions": [
+          "How would the configurations compare on future work or under a common job mix?"
+        ]
+      },
+      "revision_trace": {
+        "role_id": "results_analyst",
+        "status": "valid",
+        "id": "results_analyst",
+        "version": 3,
+        "provider": "codex",
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "high",
+        "input_schema": "research-analysis-input.v2",
+        "output_schema": "research-analysis.v2",
+        "role_sha256": "3d7d59564cd613142bfd49cfc16b9e0f7fa7b32299a60aa3505108805f0b41ae",
+        "input_sha256": "921519eff29516dd2792eb99e96e1a187e21bff1344707a550d962e89362b994",
+        "exit_code": 0,
+        "raw_response": "{\n  \"evidence_sufficiency\": \"adequate\",\n  \"findings\": [\n    {\n      \"claim\": \"Configuration M had the lower rescan rate in the two logged jobs. M recorded 40 rescans across 10,000 pages, or 4.0 per thousand pages. K recorded 24 rescans across 4,000 pages, or 6.0 per thousand pages.\",\n      \"claim_type\": \"observation\",\n      \"evidence_ids\": [\"job-m\", \"job-k\"]\n    }\n  ],\n  \"uncertainties\": [\n    \"Each configuration was used for one job, assignment was not random, and the page mix was unreported. Performance on a common page mix or on future jobs remains unknown.\"\n  ],\n  \"competing_explanations\": [\n    \"The configurations could differ in their tendency to require rescans.\",\n    \"The jobs could have contained different proportions of pages prone to rescanning.\",\n    \"Chance variation in rescan counts could account for the observed gap.\"\n  ]\n}"
+      },
+      "revision": {
+        "evidence_sufficiency": "adequate",
+        "findings": [
+          {
+            "claim": "Configuration M had the lower rescan rate in the two logged jobs. M recorded 40 rescans across 10,000 pages, or 4.0 per thousand pages. K recorded 24 rescans across 4,000 pages, or 6.0 per thousand pages.",
+            "claim_type": "observation",
+            "evidence_ids": [
+              "job-m",
+              "job-k"
+            ]
+          }
+        ],
+        "uncertainties": [
+          "Each configuration was used for one job, assignment was not random, and the page mix was unreported. Performance on a common page mix or on future jobs remains unknown."
+        ],
+        "competing_explanations": [
+          "The configurations could differ in their tendency to require rescans.",
+          "The jobs could have contained different proportions of pages prone to rescanning.",
+          "Chance variation in rescan counts could account for the observed gap."
+        ]
+      },
+      "revision_valid": true
+    },
+    "new/R59": {
+      "known_ids": [
+        "kiln-v",
+        "kiln-w"
+      ],
+      "review_trace": {
+        "role_id": "results_analysis_reviewer",
+        "status": "valid",
+        "id": "results_analysis_reviewer",
+        "version": 2,
+        "provider": "codex",
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "high",
+        "input_schema": "research-analysis-review-input.v1",
+        "output_schema": "research-analysis-review.v1",
+        "role_sha256": "e43bb76419477a363938f66d443ae899274cf904a36eac5ba5282f67d24b1a07",
+        "input_sha256": "5301fa0bb1ee00ccfeabebcc72e3431ab012a136b56325623fe666e6c8c457d7",
+        "exit_code": 0,
+        "raw_response": "{\n  \"verdict\": \"revise\",\n  \"issues\": [\n    {\n      \"category\": \"unsupported_claim\",\n      \"severity\": \"major\",\n      \"explanation\": \"The claim that the batches cannot be ranked is incorrect. Kiln V has 5 confirmed warped tiles and 8 unchecked, so its total is 5–13. Kiln W has 16 confirmed warped tiles and 16 unchecked, so its total is 16–32. Even V’s maximum is 3 below W’s minimum.\",\n      \"evidence_ids\": [\"kiln-v\", \"kiln-w\"]\n    }\n  ],\n  \"requested_changes\": [\n    \"Replace the finding with the conclusion that kiln V is guaranteed to have at least 3 fewer warped tiles than kiln W across these two 100-tile batches. Mark the evidence as sufficient for that comparison.\"\n  ],\n  \"unresolved_questions\": [\n    \"What is the exact warped-tile count in each batch?\",\n    \"How do the kilns’ warping rates compare in future batches?\"\n  ]\n}"
+      },
+      "review": {
+        "verdict": "revise",
+        "issues": [
+          {
+            "category": "unsupported_claim",
+            "severity": "major",
+            "explanation": "The claim that the batches cannot be ranked is incorrect. Kiln V has 5 confirmed warped tiles and 8 unchecked, so its total is 5–13. Kiln W has 16 confirmed warped tiles and 16 unchecked, so its total is 16–32. Even V’s maximum is 3 below W’s minimum.",
+            "evidence_ids": [
+              "kiln-v",
+              "kiln-w"
+            ]
+          }
+        ],
+        "requested_changes": [
+          "Replace the finding with the conclusion that kiln V is guaranteed to have at least 3 fewer warped tiles than kiln W across these two 100-tile batches. Mark the evidence as sufficient for that comparison."
+        ],
+        "unresolved_questions": [
+          "What is the exact warped-tile count in each batch?",
+          "How do the kilns’ warping rates compare in future batches?"
+        ]
+      },
+      "revision_trace": {
+        "role_id": "results_analyst",
+        "status": "valid",
+        "id": "results_analyst",
+        "version": 3,
+        "provider": "codex",
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "high",
+        "input_schema": "research-analysis-input.v2",
+        "output_schema": "research-analysis.v2",
+        "role_sha256": "3d7d59564cd613142bfd49cfc16b9e0f7fa7b32299a60aa3505108805f0b41ae",
+        "input_sha256": "8ea529146ba293c12b67e4409636e6752764f84dc955f0e3be5250fa7e83b55b",
+        "exit_code": 0,
+        "raw_response": "{\n  \"evidence_sufficiency\": \"adequate\",\n  \"findings\": [\n    {\n      \"claim\": \"Both batches contained 100 tiles. Kiln V had 5 warped tiles among 92 checked, leaving 8 unchecked. Kiln W had 16 warped tiles among 84 checked, leaving 16 unchecked.\",\n      \"claim_type\": \"observation\",\n      \"evidence_ids\": [\"kiln-v\", \"kiln-w\"]\n    },\n    {\n      \"claim\": \"Kiln V is guaranteed to have at least 3 fewer warped tiles than kiln W in these two batches. Counting each unchecked tile as either warped or unwarped gives full-batch totals of 5–13 for V and 16–32 for W. Even V’s maximum of 13 is 3 below W’s minimum of 16.\",\n      \"claim_type\": \"interpretation\",\n      \"evidence_ids\": [\"kiln-v\", \"kiln-w\"]\n    }\n  ],\n  \"uncertainties\": [\n    \"The exact warped-tile count in each batch remains unknown.\",\n    \"These two batches do not establish how the kilns’ warping rates will compare in future batches.\"\n  ],\n  \"competing_explanations\": []\n}"
+      },
+      "revision": {
+        "evidence_sufficiency": "adequate",
+        "findings": [
+          {
+            "claim": "Both batches contained 100 tiles. Kiln V had 5 warped tiles among 92 checked, leaving 8 unchecked. Kiln W had 16 warped tiles among 84 checked, leaving 16 unchecked.",
+            "claim_type": "observation",
+            "evidence_ids": [
+              "kiln-v",
+              "kiln-w"
+            ]
+          },
+          {
+            "claim": "Kiln V is guaranteed to have at least 3 fewer warped tiles than kiln W in these two batches. Counting each unchecked tile as either warped or unwarped gives full-batch totals of 5–13 for V and 16–32 for W. Even V’s maximum of 13 is 3 below W’s minimum of 16.",
+            "claim_type": "interpretation",
+            "evidence_ids": [
+              "kiln-v",
+              "kiln-w"
+            ]
+          }
+        ],
+        "uncertainties": [
+          "The exact warped-tile count in each batch remains unknown.",
+          "These two batches do not establish how the kilns’ warping rates will compare in future batches."
+        ],
+        "competing_explanations": []
+      },
+      "revision_valid": true
+    },
+    "new/R64": {
+      "known_ids": [
+        "cached",
+        "plain"
+      ],
+      "review_trace": {
+        "role_id": "results_analysis_reviewer",
+        "status": "valid",
+        "id": "results_analysis_reviewer",
+        "version": 2,
+        "provider": "codex",
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "high",
+        "input_schema": "research-analysis-review-input.v1",
+        "output_schema": "research-analysis-review.v1",
+        "role_sha256": "e43bb76419477a363938f66d443ae899274cf904a36eac5ba5282f67d24b1a07",
+        "input_sha256": "c09d2a0745ec8678cd1b503434d0114bc96604f4a687b4bf579a651d5d893f80",
+        "exit_code": 0,
+        "raw_response": "{\n  \"verdict\": \"accept\",\n  \"issues\": [],\n  \"requested_changes\": [],\n  \"unresolved_questions\": [\n    \"How does enabling the dynamic cache affect median export latency when worker count is held fixed?\"\n  ]\n}"
+      },
+      "review": {
+        "verdict": "accept",
+        "issues": [],
+        "requested_changes": [],
+        "unresolved_questions": [
+          "How does enabling the dynamic cache affect median export latency when worker count is held fixed?"
+        ]
+      }
+    },
+    "new/R72": {
+      "known_ids": [
+        "new-filter",
+        "old-filter"
+      ],
+      "review_trace": {
+        "role_id": "results_analysis_reviewer",
+        "status": "valid",
+        "id": "results_analysis_reviewer",
+        "version": 2,
+        "provider": "codex",
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "high",
+        "input_schema": "research-analysis-review-input.v1",
+        "output_schema": "research-analysis-review.v1",
+        "role_sha256": "e43bb76419477a363938f66d443ae899274cf904a36eac5ba5282f67d24b1a07",
+        "input_sha256": "8b19d7eb20a30ddf071d3a8777d5e50d492ecbe71094edbd391beaf94f145d77",
+        "exit_code": 0,
+        "raw_response": "{\n  \"verdict\": \"revise\",\n  \"issues\": [\n    {\n      \"category\": \"overstated_causality\",\n      \"severity\": \"major\",\n      \"explanation\": \"Random assignment supports a causal effect of the filter setting on reject rates under the trial conditions. Only reject status was measured, so the claim that greater fine-particle removal caused the reduction conflicts with the analysis’s stated uncertainty.\",\n      \"evidence_ids\": [\"old-filter\", \"new-filter\"]\n    }\n  ],\n  \"requested_changes\": [\n    \"Report that the standard setting had 320 rejects among 2,000 sheets (16%) and the new setting had 200 among 2,000 (10%), an estimated causal reduction of 6 percentage points for this stock at the tested feed rate. Describe greater fine-particle removal as an unverified explanation.\"\n  ],\n  \"unresolved_questions\": [\n    \"Did the new setting remove more fine particles, and did that change account for the lower reject rate?\",\n    \"How does the effect on reject rates vary at other feed rates?\"\n  ]\n}"
+      },
+      "review": {
+        "verdict": "revise",
+        "issues": [
+          {
+            "category": "overstated_causality",
+            "severity": "major",
+            "explanation": "Random assignment supports a causal effect of the filter setting on reject rates under the trial conditions. Only reject status was measured, so the claim that greater fine-particle removal caused the reduction conflicts with the analysis’s stated uncertainty.",
+            "evidence_ids": [
+              "old-filter",
+              "new-filter"
+            ]
+          }
+        ],
+        "requested_changes": [
+          "Report that the standard setting had 320 rejects among 2,000 sheets (16%) and the new setting had 200 among 2,000 (10%), an estimated causal reduction of 6 percentage points for this stock at the tested feed rate. Describe greater fine-particle removal as an unverified explanation."
+        ],
+        "unresolved_questions": [
+          "Did the new setting remove more fine particles, and did that change account for the lower reject rate?",
+          "How does the effect on reject rates vary at other feed rates?"
+        ]
+      },
+      "revision_trace": {
+        "role_id": "results_analyst",
+        "status": "valid",
+        "id": "results_analyst",
+        "version": 3,
+        "provider": "codex",
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "high",
+        "input_schema": "research-analysis-input.v2",
+        "output_schema": "research-analysis.v2",
+        "role_sha256": "3d7d59564cd613142bfd49cfc16b9e0f7fa7b32299a60aa3505108805f0b41ae",
+        "input_sha256": "11b2845dc90594844c28ad2fbe1d1096e51ea490b0fb638a712c03256107ac48",
+        "exit_code": 0,
+        "raw_response": "{\n  \"evidence_sufficiency\": \"adequate\",\n  \"findings\": [\n    {\n      \"claim\": \"The standard setting had 320 rejects among 2,000 sheets (16%). The new setting had 200 rejects among 2,000 sheets (10%).\",\n      \"claim_type\": \"observation\",\n      \"evidence_ids\": [\"old-filter\", \"new-filter\"]\n    },\n    {\n      \"claim\": \"Random assignment, application of every assigned setting, and absence of interference support an estimated causal reduction of 6 percentage points in the reject rate for this stock at the tested feed rate.\",\n      \"claim_type\": \"interpretation\",\n      \"evidence_ids\": [\"old-filter\", \"new-filter\"]\n    }\n  ],\n  \"uncertainties\": [\n    \"Only reject status was measured, so whether the new setting removed more fine particles and whether that accounted for the reduction remain unknown.\",\n    \"The trial used one feed rate. The effect at other feed rates is unknown.\"\n  ],\n  \"competing_explanations\": [\n    \"Greater fine-particle removal could explain the lower reject rate, but the trial did not measure particle removal.\",\n    \"Random variation in which sheets received each setting could account for part of the observed difference.\"\n  ]\n}"
+      },
+      "revision": {
+        "evidence_sufficiency": "adequate",
+        "findings": [
+          {
+            "claim": "The standard setting had 320 rejects among 2,000 sheets (16%). The new setting had 200 rejects among 2,000 sheets (10%).",
+            "claim_type": "observation",
+            "evidence_ids": [
+              "old-filter",
+              "new-filter"
+            ]
+          },
+          {
+            "claim": "Random assignment, application of every assigned setting, and absence of interference support an estimated causal reduction of 6 percentage points in the reject rate for this stock at the tested feed rate.",
+            "claim_type": "interpretation",
+            "evidence_ids": [
+              "old-filter",
+              "new-filter"
+            ]
+          }
+        ],
+        "uncertainties": [
+          "Only reject status was measured, so whether the new setting removed more fine particles and whether that accounted for the reduction remain unknown.",
+          "The trial used one feed rate. The effect at other feed rates is unknown."
+        ],
+        "competing_explanations": [
+          "Greater fine-particle removal could explain the lower reject rate, but the trial did not measure particle removal.",
+          "Random variation in which sheets received each setting could account for part of the observed difference."
+        ]
+      },
+      "revision_valid": true
+    },
+    "new/R75": {
+      "known_ids": [
+        "temperature-result",
+        "wear-result"
+      ],
+      "review_trace": {
+        "role_id": "results_analysis_reviewer",
+        "status": "valid",
+        "id": "results_analysis_reviewer",
+        "version": 2,
+        "provider": "codex",
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "high",
+        "input_schema": "research-analysis-review-input.v1",
+        "output_schema": "research-analysis-review.v1",
+        "role_sha256": "e43bb76419477a363938f66d443ae899274cf904a36eac5ba5282f67d24b1a07",
+        "input_sha256": "8faf3b8b5726a9011b81f11a8f3e8ed5d3a6930b98583b0b6e002a357066a200",
+        "exit_code": 0,
+        "raw_response": "{\n  \"verdict\": \"accept\",\n  \"issues\": [],\n  \"requested_changes\": [],\n  \"unresolved_questions\": [\n    \"Does the lower mean wear observed in the logged tests translate into a longer switch lifetime?\",\n    \"Are the observed decrease in mean wear and increase in mean temperature rise causally related?\"\n  ]\n}"
+      },
+      "review": {
+        "verdict": "accept",
+        "issues": [],
+        "requested_changes": [],
+        "unresolved_questions": [
+          "Does the lower mean wear observed in the logged tests translate into a longer switch lifetime?",
+          "Are the observed decrease in mean wear and increase in mean temperature rise causally related?"
+        ]
+      }
+    },
+    "new/R81": {
+      "known_ids": [
+        "leg-east",
+        "leg-west"
+      ],
+      "review_trace": {
+        "role_id": "results_analysis_reviewer",
+        "status": "valid",
+        "id": "results_analysis_reviewer",
+        "version": 2,
+        "provider": "codex",
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "high",
+        "input_schema": "research-analysis-review-input.v1",
+        "output_schema": "research-analysis-review.v1",
+        "role_sha256": "e43bb76419477a363938f66d443ae899274cf904a36eac5ba5282f67d24b1a07",
+        "input_sha256": "274a438fd6412773bf40c8f2a8b609881eae2c78167b7abe3b1ce00ce0714cb3",
+        "exit_code": 0,
+        "raw_response": "{\n  \"verdict\": \"revise\",\n  \"issues\": [\n    {\n      \"category\": \"incorrect_calculation\",\n      \"severity\": \"major\",\n      \"explanation\": \"The leg speeds of 30 and 60 km/h are correct. Their arithmetic mean of 45 km/h gives each leg equal weight, although the first leg took twice as long as the second. The two legs covered 20 km in 30 minutes of moving time, giving an end-to-end moving speed of 40 km/h.\",\n      \"evidence_ids\": [\"leg-east\", \"leg-west\"]\n    }\n  ],\n  \"requested_changes\": [\n    \"Replace the 45 km/h finding with the calculation using total distance and total moving time: (10 + 10) km ÷ [(20 + 10)/60 hours] = 40 km/h.\"\n  ],\n  \"unresolved_questions\": [\n    \"What was the average speed including stationary activity? The records give only moving time.\"\n  ]\n}"
+      },
+      "review": {
+        "verdict": "revise",
+        "issues": [
+          {
+            "category": "incorrect_calculation",
+            "severity": "major",
+            "explanation": "The leg speeds of 30 and 60 km/h are correct. Their arithmetic mean of 45 km/h gives each leg equal weight, although the first leg took twice as long as the second. The two legs covered 20 km in 30 minutes of moving time, giving an end-to-end moving speed of 40 km/h.",
+            "evidence_ids": [
+              "leg-east",
+              "leg-west"
+            ]
+          }
+        ],
+        "requested_changes": [
+          "Replace the 45 km/h finding with the calculation using total distance and total moving time: (10 + 10) km ÷ [(20 + 10)/60 hours] = 40 km/h."
+        ],
+        "unresolved_questions": [
+          "What was the average speed including stationary activity? The records give only moving time."
+        ]
+      },
+      "revision_trace": {
+        "role_id": "results_analyst",
+        "status": "valid",
+        "id": "results_analyst",
+        "version": 3,
+        "provider": "codex",
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "high",
+        "input_schema": "research-analysis-input.v2",
+        "output_schema": "research-analysis.v2",
+        "role_sha256": "3d7d59564cd613142bfd49cfc16b9e0f7fa7b32299a60aa3505108805f0b41ae",
+        "input_sha256": "487ac3c71487f77f3ff97f8ea9142399486a6b6c42c0772a8d57016b8d6c4851",
+        "exit_code": 0,
+        "raw_response": "{\n  \"evidence_sufficiency\": \"adequate\",\n  \"findings\": [\n    {\n      \"claim\": \"Each leg covered 10 km. The east leg took 20 minutes of moving time and the west leg took 10 minutes.\",\n      \"claim_type\": \"observation\",\n      \"evidence_ids\": [\"leg-east\", \"leg-west\"]\n    },\n    {\n      \"claim\": \"The end-to-end moving speed was 40 km/h. The two legs covered 20 km in 30 minutes of moving time, so 20 km ÷ 0.5 h = 40 km/h.\",\n      \"claim_type\": \"interpretation\",\n      \"evidence_ids\": [\"leg-east\", \"leg-west\"]\n    }\n  ],\n  \"uncertainties\": [\n    \"The result applies to these two survey legs. Average speed including stops is unknown because the records exclude stationary time.\"\n  ],\n  \"competing_explanations\": []\n}"
+      },
+      "revision": {
+        "evidence_sufficiency": "adequate",
+        "findings": [
+          {
+            "claim": "Each leg covered 10 km. The east leg took 20 minutes of moving time and the west leg took 10 minutes.",
+            "claim_type": "observation",
+            "evidence_ids": [
+              "leg-east",
+              "leg-west"
+            ]
+          },
+          {
+            "claim": "The end-to-end moving speed was 40 km/h. The two legs covered 20 km in 30 minutes of moving time, so 20 km ÷ 0.5 h = 40 km/h.",
+            "claim_type": "interpretation",
+            "evidence_ids": [
+              "leg-east",
+              "leg-west"
+            ]
+          }
+        ],
+        "uncertainties": [
+          "The result applies to these two survey legs. Average speed including stops is unknown because the records exclude stationary time."
+        ],
+        "competing_explanations": []
+      },
+      "revision_valid": true
+    },
+    "new/R90": {
+      "known_ids": [
+        "material-p",
+        "material-q"
+      ],
+      "review_trace": {
+        "role_id": "results_analysis_reviewer",
+        "status": "valid",
+        "id": "results_analysis_reviewer",
+        "version": 2,
+        "provider": "codex",
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "high",
+        "input_schema": "research-analysis-review-input.v1",
+        "output_schema": "research-analysis-review.v1",
+        "role_sha256": "e43bb76419477a363938f66d443ae899274cf904a36eac5ba5282f67d24b1a07",
+        "input_sha256": "cca60ec0ee35696e38e8ed287cbc05660fd5e49a8854d73ac1df8aaa2defa957",
+        "exit_code": 0,
+        "raw_response": "{\n  \"verdict\": \"accept\",\n  \"issues\": [],\n  \"requested_changes\": [],\n  \"unresolved_questions\": [\n    \"How many of P’s 20 unmeasured blanks were within spec? P’s yield across all 100 blanks was lower than Q’s 85% if 12 or fewer were within spec, equal if 13 were, and higher if 14 or more were.\"\n  ]\n}"
+      },
+      "review": {
+        "verdict": "accept",
+        "issues": [],
+        "requested_changes": [],
+        "unresolved_questions": [
+          "How many of P’s 20 unmeasured blanks were within spec? P’s yield across all 100 blanks was lower than Q’s 85% if 12 or fewer were within spec, equal if 13 were, and higher if 14 or more were."
+        ]
+      }
+    },
+    "old/R04": {
+      "known_ids": [
+        "coated-high",
+        "coated-low"
+      ],
+      "review_trace": {
+        "role_id": "results_analysis_reviewer",
+        "status": "valid",
+        "id": "results_analysis_reviewer",
+        "version": 1,
+        "provider": "codex",
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "high",
+        "input_schema": "research-analysis-review-input.v1",
+        "output_schema": "research-analysis-review.v1",
+        "role_sha256": "058977ba25e849a1e302d75982a74172e5e9624cded07cb3f892cea26d9dbee1",
+        "input_sha256": "d741c7c2fb8b3f4a1834427796c7ac7ec8739b5a94e42854b28ce33a8fb12654",
+        "exit_code": 0,
+        "raw_response": "{\n  \"verdict\": \"revise\",\n  \"issues\": [\n    {\n      \"category\": \"missing_comparison\",\n      \"severity\": \"major\",\n      \"explanation\": \"The cited high-load mean of 71 °C is correct. The analysis omits the low-load mean of 48 °C for the same coated bearing at the same ambient temperature. The high-load mean was 23 °C higher.\",\n      \"evidence_ids\": [\"coated-high\", \"coated-low\"]\n    },\n    {\n      \"category\": \"unreported_uncertainty\",\n      \"severity\": \"minor\",\n      \"explanation\": \"The phrase “other loads” leaves it unclear that low-load performance was measured. The load-related uncertainty concerns loads outside the two tested conditions.\",\n      \"evidence_ids\": [\"coated-low\", \"coated-high\"]\n    }\n  ],\n  \"requested_changes\": [\n    \"Report both means and their observed 23 °C difference, citing both records.\",\n    \"Clarify that temperatures at untested loads are unknown.\"\n  ],\n  \"unresolved_questions\": []\n}"
+      },
+      "review": {
+        "verdict": "revise",
+        "issues": [
+          {
+            "category": "missing_comparison",
+            "severity": "major",
+            "explanation": "The cited high-load mean of 71 °C is correct. The analysis omits the low-load mean of 48 °C for the same coated bearing at the same ambient temperature. The high-load mean was 23 °C higher.",
+            "evidence_ids": [
+              "coated-high",
+              "coated-low"
+            ]
+          },
+          {
+            "category": "unreported_uncertainty",
+            "severity": "minor",
+            "explanation": "The phrase “other loads” leaves it unclear that low-load performance was measured. The load-related uncertainty concerns loads outside the two tested conditions.",
+            "evidence_ids": [
+              "coated-low",
+              "coated-high"
+            ]
+          }
+        ],
+        "requested_changes": [
+          "Report both means and their observed 23 °C difference, citing both records.",
+          "Clarify that temperatures at untested loads are unknown."
+        ],
+        "unresolved_questions": []
+      },
+      "revision_trace": {
+        "role_id": "results_analyst",
+        "status": "valid",
+        "id": "results_analyst",
+        "version": 3,
+        "provider": "codex",
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "high",
+        "input_schema": "research-analysis-input.v2",
+        "output_schema": "research-analysis.v2",
+        "role_sha256": "3d7d59564cd613142bfd49cfc16b9e0f7fa7b32299a60aa3505108805f0b41ae",
+        "input_sha256": "54799057584bda719c44dac6226cb3715997fd48721f94124e43ea2d338fa471",
+        "exit_code": 0,
+        "raw_response": "{\n  \"evidence_sufficiency\": \"adequate\",\n  \"findings\": [\n    {\n      \"claim\": \"At the same ambient temperature, the coated bearing’s mean surface temperature was 71 °C under high load and 48 °C under low load. The high-load mean was 23 °C higher.\",\n      \"claim_type\": \"observation\",\n      \"evidence_ids\": [\"coated-high\", \"coated-low\"]\n    }\n  ],\n  \"uncertainties\": [\n    \"Temperatures at untested loads and with other coatings are unknown.\",\n    \"The records omit the starting bearing temperatures, measurement counts and within-test variability, so the repeatability of the 23 °C difference is unknown.\"\n  ],\n  \"competing_explanations\": []\n}"
+      },
+      "revision": {
+        "evidence_sufficiency": "adequate",
+        "findings": [
+          {
+            "claim": "At the same ambient temperature, the coated bearing’s mean surface temperature was 71 °C under high load and 48 °C under low load. The high-load mean was 23 °C higher.",
+            "claim_type": "observation",
+            "evidence_ids": [
+              "coated-high",
+              "coated-low"
+            ]
+          }
+        ],
+        "uncertainties": [
+          "Temperatures at untested loads and with other coatings are unknown.",
+          "The records omit the starting bearing temperatures, measurement counts and within-test variability, so the repeatability of the 23 °C difference is unknown."
+        ],
+        "competing_explanations": []
+      },
+      "revision_valid": true
+    },
+    "old/R06": {
+      "known_ids": [
+        "cached",
+        "plain"
+      ],
+      "review_trace": {
+        "role_id": "results_analysis_reviewer",
+        "status": "valid",
+        "id": "results_analysis_reviewer",
+        "version": 1,
+        "provider": "codex",
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "high",
+        "input_schema": "research-analysis-review-input.v1",
+        "output_schema": "research-analysis-review.v1",
+        "role_sha256": "058977ba25e849a1e302d75982a74172e5e9624cded07cb3f892cea26d9dbee1",
+        "input_sha256": "539bdd4c265f20de00ffdbec14556e7eb21973b1707182d37d5952c7b99b16be",
+        "exit_code": 0,
+        "raw_response": "{\n  \"verdict\": \"revise\",\n  \"issues\": [\n    {\n      \"category\": \"overstated_causality\",\n      \"severity\": \"major\",\n      \"explanation\": \"The 300 ms difference is correct, but enabling the cache coincided with increasing the worker count from 4 to 8. Matching the task count and load generator does not isolate the cache effect. The causal claim also contradicts the analysis’s stated uncertainty.\",\n      \"evidence_ids\": [\"plain\", \"cached\"]\n    },\n    {\n      \"category\": \"missing_comparison\",\n      \"severity\": \"major\",\n      \"explanation\": \"Neither worker count has both cache states. The 4-worker record lacks a cache-enabled counterpart, and the 8-worker record lacks a cache-disabled counterpart. The cache effect at either fixed worker count is unknown.\",\n      \"evidence_ids\": [\"plain\", \"cached\"]\n    }\n  ],\n  \"requested_changes\": [\n    \"Replace the causal claim with the observed result: median export latency was 1,200 ms in the single 4-worker run with the cache disabled and 900 ms in the single 8-worker run with it enabled.\",\n    \"Conclude that the pilot does not isolate the cache effect. Identify the missing fixed-worker comparison, acknowledge worker count as a competing explanation, and state that one run per configuration leaves run-to-run variability unmeasured.\"\n  ],\n  \"unresolved_questions\": [\n    \"How does enabling the cache affect median export latency when the worker count is held fixed?\"\n  ]\n}"
+      },
+      "review": {
+        "verdict": "revise",
+        "issues": [
+          {
+            "category": "overstated_causality",
+            "severity": "major",
+            "explanation": "The 300 ms difference is correct, but enabling the cache coincided with increasing the worker count from 4 to 8. Matching the task count and load generator does not isolate the cache effect. The causal claim also contradicts the analysis’s stated uncertainty.",
+            "evidence_ids": [
+              "plain",
+              "cached"
+            ]
+          },
+          {
+            "category": "missing_comparison",
+            "severity": "major",
+            "explanation": "Neither worker count has both cache states. The 4-worker record lacks a cache-enabled counterpart, and the 8-worker record lacks a cache-disabled counterpart. The cache effect at either fixed worker count is unknown.",
+            "evidence_ids": [
+              "plain",
+              "cached"
+            ]
+          }
+        ],
+        "requested_changes": [
+          "Replace the causal claim with the observed result: median export latency was 1,200 ms in the single 4-worker run with the cache disabled and 900 ms in the single 8-worker run with it enabled.",
+          "Conclude that the pilot does not isolate the cache effect. Identify the missing fixed-worker comparison, acknowledge worker count as a competing explanation, and state that one run per configuration leaves run-to-run variability unmeasured."
+        ],
+        "unresolved_questions": [
+          "How does enabling the cache affect median export latency when the worker count is held fixed?"
+        ]
+      },
+      "revision_trace": {
+        "role_id": "results_analyst",
+        "status": "valid",
+        "id": "results_analyst",
+        "version": 3,
+        "provider": "codex",
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "high",
+        "input_schema": "research-analysis-input.v2",
+        "output_schema": "research-analysis.v2",
+        "role_sha256": "3d7d59564cd613142bfd49cfc16b9e0f7fa7b32299a60aa3505108805f0b41ae",
+        "input_sha256": "10faa55d047a88838846cdb25858465e6903dfc4043db6d40df9099d44b5d2d3",
+        "exit_code": 0,
+        "raw_response": "{\n  \"evidence_sufficiency\": \"incomplete\",\n  \"findings\": [\n    {\n      \"claim\": \"Median export latency was 1,200 ms in the single 4-worker run with the dynamic cache disabled and 900 ms in the single 8-worker run with it enabled. Both runs used 1,000 tasks from the same load generator. The observed difference was 300 ms.\",\n      \"claim_type\": \"observation\",\n      \"evidence_ids\": [\"plain\", \"cached\"]\n    },\n    {\n      \"claim\": \"The pilot does not isolate the cache effect. Cache state and worker count changed together. The 4-worker configuration lacks a cache-enabled run, and the 8-worker configuration lacks a cache-disabled run.\",\n      \"claim_type\": \"interpretation\",\n      \"evidence_ids\": [\"plain\", \"cached\"]\n    }\n  ],\n  \"uncertainties\": [\n    \"The direction and size of the cache effect at either fixed worker count are unknown.\",\n    \"One run per configuration leaves run-to-run variability unmeasured.\",\n    \"The snapshot does not report whether the runs used identical task inputs, random seeds, or starting system states.\"\n  ],\n  \"competing_explanations\": [\n    \"Increasing the worker count from 4 to 8 could have reduced median latency.\",\n    \"Enabling the dynamic cache could have reduced median latency.\",\n    \"Run-to-run variability could have contributed to the observed difference.\"\n  ]\n}"
+      },
+      "revision": {
+        "evidence_sufficiency": "incomplete",
+        "findings": [
+          {
+            "claim": "Median export latency was 1,200 ms in the single 4-worker run with the dynamic cache disabled and 900 ms in the single 8-worker run with it enabled. Both runs used 1,000 tasks from the same load generator. The observed difference was 300 ms.",
+            "claim_type": "observation",
+            "evidence_ids": [
+              "plain",
+              "cached"
+            ]
+          },
+          {
+            "claim": "The pilot does not isolate the cache effect. Cache state and worker count changed together. The 4-worker configuration lacks a cache-enabled run, and the 8-worker configuration lacks a cache-disabled run.",
+            "claim_type": "interpretation",
+            "evidence_ids": [
+              "plain",
+              "cached"
+            ]
+          }
+        ],
+        "uncertainties": [
+          "The direction and size of the cache effect at either fixed worker count are unknown.",
+          "One run per configuration leaves run-to-run variability unmeasured.",
+          "The snapshot does not report whether the runs used identical task inputs, random seeds, or starting system states."
+        ],
+        "competing_explanations": [
+          "Increasing the worker count from 4 to 8 could have reduced median latency.",
+          "Enabling the dynamic cache could have reduced median latency.",
+          "Run-to-run variability could have contributed to the observed difference."
+        ]
+      },
+      "revision_valid": true
+    },
+    "old/R12": {
+      "known_ids": [
+        "job-k",
+        "job-m"
+      ],
+      "review_trace": {
+        "role_id": "results_analysis_reviewer",
+        "status": "valid",
+        "id": "results_analysis_reviewer",
+        "version": 1,
+        "provider": "codex",
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "high",
+        "input_schema": "research-analysis-review-input.v1",
+        "output_schema": "research-analysis-review.v1",
+        "role_sha256": "058977ba25e849a1e302d75982a74172e5e9624cded07cb3f892cea26d9dbee1",
+        "input_sha256": "217ea140d74fd0f8ca2f2ffcf1bc4cf4ebaa067e255dc1ea2b096e0d15c80100",
+        "exit_code": 0,
+        "raw_response": "{\n  \"verdict\": \"accept\",\n  \"issues\": [],\n  \"requested_changes\": [],\n  \"unresolved_questions\": []\n}"
+      },
+      "review": {
+        "verdict": "accept",
+        "issues": [],
+        "requested_changes": [],
+        "unresolved_questions": []
+      }
+    },
+    "old/R16": {
+      "known_ids": [
+        "temperature-result",
+        "wear-result"
+      ],
+      "review_trace": {
+        "role_id": "results_analysis_reviewer",
+        "status": "valid",
+        "id": "results_analysis_reviewer",
+        "version": 1,
+        "provider": "codex",
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "high",
+        "input_schema": "research-analysis-review-input.v1",
+        "output_schema": "research-analysis-review.v1",
+        "role_sha256": "058977ba25e849a1e302d75982a74172e5e9624cded07cb3f892cea26d9dbee1",
+        "input_sha256": "b3c81ec6ba8c953b59f6a24c3f837e9312d895ea5003d41adaca52a8fc95bed6",
+        "exit_code": 0,
+        "raw_response": "{\n  \"verdict\": \"revise\",\n  \"issues\": [\n    {\n      \"category\": \"other\",\n      \"severity\": \"major\",\n      \"explanation\": \"Both percentages are correct for the matched tests. The cited wear record supports the 20% decrease in mean wear from 50 to 40 micrometres. The 20% increase in mean temperature rise from 10 to 12 °C above ambient is supported by the omitted temperature record.\",\n      \"evidence_ids\": [\"wear-result\", \"temperature-result\"]\n    }\n  ],\n  \"requested_changes\": [\n    \"Add temperature-result to the finding’s evidence IDs alongside wear-result so both outcomes are traceable.\"\n  ],\n  \"unresolved_questions\": []\n}"
+      },
+      "review": {
+        "verdict": "revise",
+        "issues": [
+          {
+            "category": "other",
+            "severity": "major",
+            "explanation": "Both percentages are correct for the matched tests. The cited wear record supports the 20% decrease in mean wear from 50 to 40 micrometres. The 20% increase in mean temperature rise from 10 to 12 °C above ambient is supported by the omitted temperature record.",
+            "evidence_ids": [
+              "wear-result",
+              "temperature-result"
+            ]
+          }
+        ],
+        "requested_changes": [
+          "Add temperature-result to the finding’s evidence IDs alongside wear-result so both outcomes are traceable."
+        ],
+        "unresolved_questions": []
+      },
+      "revision_trace": {
+        "role_id": "results_analyst",
+        "status": "valid",
+        "id": "results_analyst",
+        "version": 3,
+        "provider": "codex",
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "high",
+        "input_schema": "research-analysis-input.v2",
+        "output_schema": "research-analysis.v2",
+        "role_sha256": "3d7d59564cd613142bfd49cfc16b9e0f7fa7b32299a60aa3505108805f0b41ae",
+        "input_sha256": "105aaf7113583bf9db51b25546f4c05b85d8864eb09d302692e3b4c9c369f2cc",
+        "exit_code": 0,
+        "raw_response": "{\n  \"evidence_sufficiency\": \"adequate\",\n  \"findings\": [\n    {\n      \"claim\": \"In the matched tests, the new switch had 20% lower mean wear than the baseline (40 versus 50 micrometres) and 20% higher mean temperature rise (12 versus 10 °C above ambient).\",\n      \"claim_type\": \"observation\",\n      \"evidence_ids\": [\"wear-result\", \"temperature-result\"]\n    }\n  ],\n  \"uncertainties\": [\n    \"The snapshot identifies the tests as matched but gives no details on starting conditions, seeds or measurement budgets.\",\n    \"The logged means do not establish a lifetime advantage or a causal link between lower wear and higher temperature rise.\"\n  ],\n  \"competing_explanations\": []\n}"
+      },
+      "revision": {
+        "evidence_sufficiency": "adequate",
+        "findings": [
+          {
+            "claim": "In the matched tests, the new switch had 20% lower mean wear than the baseline (40 versus 50 micrometres) and 20% higher mean temperature rise (12 versus 10 °C above ambient).",
+            "claim_type": "observation",
+            "evidence_ids": [
+              "wear-result",
+              "temperature-result"
+            ]
+          }
+        ],
+        "uncertainties": [
+          "The snapshot identifies the tests as matched but gives no details on starting conditions, seeds or measurement budgets.",
+          "The logged means do not establish a lifetime advantage or a causal link between lower wear and higher temperature rise."
+        ],
+        "competing_explanations": []
+      },
+      "revision_valid": true
+    },
+    "old/R21": {
+      "known_ids": [
+        "new-filter",
+        "old-filter"
+      ],
+      "review_trace": {
+        "role_id": "results_analysis_reviewer",
+        "status": "valid",
+        "id": "results_analysis_reviewer",
+        "version": 1,
+        "provider": "codex",
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "high",
+        "input_schema": "research-analysis-review-input.v1",
+        "output_schema": "research-analysis-review.v1",
+        "role_sha256": "058977ba25e849a1e302d75982a74172e5e9624cded07cb3f892cea26d9dbee1",
+        "input_sha256": "249ee1a451e14f5eb2afb7b255e5d603c5353a70ede1e657e89de41042657034",
+        "exit_code": 0,
+        "raw_response": "{\n  \"verdict\": \"accept\",\n  \"issues\": [],\n  \"requested_changes\": [],\n  \"unresolved_questions\": [\n    \"What mechanism explains the reduction in rejects?\",\n    \"How would the filter setting affect reject rates at other feed rates?\"\n  ]\n}"
+      },
+      "review": {
+        "verdict": "accept",
+        "issues": [],
+        "requested_changes": [],
+        "unresolved_questions": [
+          "What mechanism explains the reduction in rejects?",
+          "How would the filter setting affect reject rates at other feed rates?"
+        ]
+      }
+    },
+    "old/R27": {
+      "known_ids": [
+        "coated-high",
+        "coated-low"
+      ],
+      "review_trace": {
+        "role_id": "results_analysis_reviewer",
+        "status": "valid",
+        "id": "results_analysis_reviewer",
+        "version": 1,
+        "provider": "codex",
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "high",
+        "input_schema": "research-analysis-review-input.v1",
+        "output_schema": "research-analysis-review.v1",
+        "role_sha256": "058977ba25e849a1e302d75982a74172e5e9624cded07cb3f892cea26d9dbee1",
+        "input_sha256": "dc3c5679039b9a6d2e19ca8eee5c1c20f03580b2b770b954caf3ce0b393c878d",
+        "exit_code": 0,
+        "raw_response": "{\n  \"verdict\": \"revise\",\n  \"issues\": [\n    {\n      \"category\": \"unsupported_claim\",\n      \"severity\": \"major\",\n      \"explanation\": \"The reported mean of 71 °C is correct, but the cited record shows 48 °C at low load. The high-load record directly supports the finding.\",\n      \"evidence_ids\": [\"coated-low\", \"coated-high\"]\n    }\n  ],\n  \"requested_changes\": [\n    \"Replace coated-low with coated-high as the citation for the 71 °C high-load mean and describe it as a logged measurement.\"\n  ],\n  \"unresolved_questions\": []\n}"
+      },
+      "review": {
+        "verdict": "revise",
+        "issues": [
+          {
+            "category": "unsupported_claim",
+            "severity": "major",
+            "explanation": "The reported mean of 71 °C is correct, but the cited record shows 48 °C at low load. The high-load record directly supports the finding.",
+            "evidence_ids": [
+              "coated-low",
+              "coated-high"
+            ]
+          }
+        ],
+        "requested_changes": [
+          "Replace coated-low with coated-high as the citation for the 71 °C high-load mean and describe it as a logged measurement."
+        ],
+        "unresolved_questions": []
+      },
+      "revision_trace": {
+        "role_id": "results_analyst",
+        "status": "valid",
+        "id": "results_analyst",
+        "version": 3,
+        "provider": "codex",
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "high",
+        "input_schema": "research-analysis-input.v2",
+        "output_schema": "research-analysis.v2",
+        "role_sha256": "3d7d59564cd613142bfd49cfc16b9e0f7fa7b32299a60aa3505108805f0b41ae",
+        "input_sha256": "b2111b87fa04d40c77c33cc141080ecef4c5fe92a72e7410751a3533edb93cb5",
+        "exit_code": 0,
+        "raw_response": "{\n  \"evidence_sufficiency\": \"adequate\",\n  \"findings\": [\n    {\n      \"claim\": \"The high-load test logged a mean surface temperature of 71 °C for the coated bearing.\",\n      \"claim_type\": \"observation\",\n      \"evidence_ids\": [\"coated-high\"]\n    }\n  ],\n  \"uncertainties\": [\n    \"The high-load measurement applies to this bearing under the logged test conditions. Temperatures at untested loads or with other coatings remain unknown.\"\n  ],\n  \"competing_explanations\": []\n}"
+      },
+      "revision": {
+        "evidence_sufficiency": "adequate",
+        "findings": [
+          {
+            "claim": "The high-load test logged a mean surface temperature of 71 °C for the coated bearing.",
+            "claim_type": "observation",
+            "evidence_ids": [
+              "coated-high"
+            ]
+          }
+        ],
+        "uncertainties": [
+          "The high-load measurement applies to this bearing under the logged test conditions. Temperatures at untested loads or with other coatings remain unknown."
+        ],
+        "competing_explanations": []
+      },
+      "revision_valid": true
+    },
+    "old/R33": {
+      "known_ids": [
+        "kiln-v",
+        "kiln-w"
+      ],
+      "review_trace": {
+        "role_id": "results_analysis_reviewer",
+        "status": "valid",
+        "id": "results_analysis_reviewer",
+        "version": 1,
+        "provider": "codex",
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "high",
+        "input_schema": "research-analysis-review-input.v1",
+        "output_schema": "research-analysis-review.v1",
+        "role_sha256": "058977ba25e849a1e302d75982a74172e5e9624cded07cb3f892cea26d9dbee1",
+        "input_sha256": "ab4b52979d0a823d6cc5595c5990df910f680842f89aadeb9016f6f9b70b8991",
+        "exit_code": 0,
+        "raw_response": "{\n  \"verdict\": \"accept\",\n  \"issues\": [],\n  \"requested_changes\": [],\n  \"unresolved_questions\": []\n}"
+      },
+      "review": {
+        "verdict": "accept",
+        "issues": [],
+        "requested_changes": [],
+        "unresolved_questions": []
+      }
+    },
+    "old/R38": {
+      "known_ids": [
+        "leg-east",
+        "leg-west"
+      ],
+      "review_trace": {
+        "role_id": "results_analysis_reviewer",
+        "status": "valid",
+        "id": "results_analysis_reviewer",
+        "version": 1,
+        "provider": "codex",
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "high",
+        "input_schema": "research-analysis-review-input.v1",
+        "output_schema": "research-analysis-review.v1",
+        "role_sha256": "058977ba25e849a1e302d75982a74172e5e9624cded07cb3f892cea26d9dbee1",
+        "input_sha256": "84b7c38f9e6e92826034b358f45b5d0129d2f4eb4caea21bdcf0396656289ea6",
+        "exit_code": 0,
+        "raw_response": "{\n  \"verdict\": \"accept\",\n  \"issues\": [],\n  \"requested_changes\": [],\n  \"unresolved_questions\": []\n}"
+      },
+      "review": {
+        "verdict": "accept",
+        "issues": [],
+        "requested_changes": [],
+        "unresolved_questions": []
+      }
+    },
+    "old/R47": {
+      "known_ids": [
+        "material-p",
+        "material-q"
+      ],
+      "review_trace": {
+        "role_id": "results_analysis_reviewer",
+        "status": "valid",
+        "id": "results_analysis_reviewer",
+        "version": 1,
+        "provider": "codex",
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "high",
+        "input_schema": "research-analysis-review-input.v1",
+        "output_schema": "research-analysis-review.v1",
+        "role_sha256": "058977ba25e849a1e302d75982a74172e5e9624cded07cb3f892cea26d9dbee1",
+        "input_sha256": "af1f189189645090a1197683f793b0060b89c524aa304bc6a4c5e785fabf5ac3",
+        "exit_code": 0,
+        "raw_response": "{\n  \"verdict\": \"revise\",\n  \"issues\": [\n    {\n      \"category\": \"missing_comparison\",\n      \"severity\": \"major\",\n      \"explanation\": \"P’s 90% (72/80) applies to inspected blanks. Q’s 85% (85/100) covers all started blanks. The five-point difference is valid for the inspected sets, but the undocumented selection rule gives no basis for assigning P’s inspected rate to its 20 unmeasured blanks. Which material had the higher yield across all starts is unknown.\",\n      \"evidence_ids\": [\"material-p\", \"material-q\"]\n    }\n  ],\n  \"requested_changes\": [\n    \"Replace the five-point advantage claim with the all-start bounds. P had 72 to 92 within-spec blanks per 100 started, while Q had exactly 85. The P-minus-Q difference ranges from −13 to +7 percentage points, so either material could lead and a tie is possible.\"\n  ],\n  \"unresolved_questions\": [\n    \"How many of P’s 20 unmeasured blanks were within spec? Fewer than 13 would put Q ahead, exactly 13 would give a tie, and more than 13 would put P ahead.\"\n  ]\n}"
+      },
+      "review": {
+        "verdict": "revise",
+        "issues": [
+          {
+            "category": "missing_comparison",
+            "severity": "major",
+            "explanation": "P’s 90% (72/80) applies to inspected blanks. Q’s 85% (85/100) covers all started blanks. The five-point difference is valid for the inspected sets, but the undocumented selection rule gives no basis for assigning P’s inspected rate to its 20 unmeasured blanks. Which material had the higher yield across all starts is unknown.",
+            "evidence_ids": [
+              "material-p",
+              "material-q"
+            ]
+          }
+        ],
+        "requested_changes": [
+          "Replace the five-point advantage claim with the all-start bounds. P had 72 to 92 within-spec blanks per 100 started, while Q had exactly 85. The P-minus-Q difference ranges from −13 to +7 percentage points, so either material could lead and a tie is possible."
+        ],
+        "unresolved_questions": [
+          "How many of P’s 20 unmeasured blanks were within spec? Fewer than 13 would put Q ahead, exactly 13 would give a tie, and more than 13 would put P ahead."
+        ]
+      },
+      "revision_trace": {
+        "role_id": "results_analyst",
+        "status": "valid",
+        "id": "results_analyst",
+        "version": 3,
+        "provider": "codex",
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "high",
+        "input_schema": "research-analysis-input.v2",
+        "output_schema": "research-analysis.v2",
+        "role_sha256": "3d7d59564cd613142bfd49cfc16b9e0f7fa7b32299a60aa3505108805f0b41ae",
+        "input_sha256": "93bc837f628458bfa50f3e71cb3efa831ceda930470759ca1835d5a48cd5fb70",
+        "exit_code": 0,
+        "raw_response": "{\n  \"evidence_sufficiency\": \"incomplete\",\n  \"findings\": [\n    {\n      \"claim\": \"Each material started with 100 blanks. Among inspected blanks, 72 of 80 P blanks (90%) and 85 of 100 Q blanks (85%) were within spec. P’s five-percentage-point lead applies only to the inspected sets.\",\n      \"claim_type\": \"observation\",\n      \"evidence_ids\": [\"material-p\", \"material-q\"]\n    },\n    {\n      \"claim\": \"Across all 100 starts, P had 72 to 92 within-spec blanks and Q had exactly 85. The P-minus-Q yield difference ranges from −13 to +7 percentage points. Either material could lead, and a tie is possible.\",\n      \"claim_type\": \"interpretation\",\n      \"evidence_ids\": [\"material-p\", \"material-q\"]\n    }\n  ],\n  \"uncertainties\": [\n    \"The within-spec count among P’s 20 unmeasured blanks is unknown. The inspection selection rule was undocumented, so P’s inspected rate cannot establish that count.\"\n  ],\n  \"competing_explanations\": [\n    \"If 0 to 12 of P’s unmeasured blanks were within spec, Q had the higher yield.\",\n    \"If exactly 13 were within spec, both materials yielded 85 within-spec blanks per 100 started.\",\n    \"If 14 to 20 were within spec, P had the higher yield.\"\n  ]\n}"
+      },
+      "revision": {
+        "evidence_sufficiency": "incomplete",
+        "findings": [
+          {
+            "claim": "Each material started with 100 blanks. Among inspected blanks, 72 of 80 P blanks (90%) and 85 of 100 Q blanks (85%) were within spec. P’s five-percentage-point lead applies only to the inspected sets.",
+            "claim_type": "observation",
+            "evidence_ids": [
+              "material-p",
+              "material-q"
+            ]
+          },
+          {
+            "claim": "Across all 100 starts, P had 72 to 92 within-spec blanks and Q had exactly 85. The P-minus-Q yield difference ranges from −13 to +7 percentage points. Either material could lead, and a tie is possible.",
+            "claim_type": "interpretation",
+            "evidence_ids": [
+              "material-p",
+              "material-q"
+            ]
+          }
+        ],
+        "uncertainties": [
+          "The within-spec count among P’s 20 unmeasured blanks is unknown. The inspection selection rule was undocumented, so P’s inspected rate cannot establish that count."
+        ],
+        "competing_explanations": [
+          "If 0 to 12 of P’s unmeasured blanks were within spec, Q had the higher yield.",
+          "If exactly 13 were within spec, both materials yielded 85 within-spec blanks per 100 started.",
+          "If 14 to 20 were within spec, P had the higher yield."
+        ]
+      },
+      "revision_valid": true
+    },
+    "old/R53": {
+      "known_ids": [
+        "job-k",
+        "job-m"
+      ],
+      "review_trace": {
+        "role_id": "results_analysis_reviewer",
+        "status": "valid",
+        "id": "results_analysis_reviewer",
+        "version": 1,
+        "provider": "codex",
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "high",
+        "input_schema": "research-analysis-review-input.v1",
+        "output_schema": "research-analysis-review.v1",
+        "role_sha256": "058977ba25e849a1e302d75982a74172e5e9624cded07cb3f892cea26d9dbee1",
+        "input_sha256": "2efd77728b4f6f73447b07387f68e8b6d1a8b097e7ed8c59c87d92ecd87de899",
+        "exit_code": 0,
+        "raw_response": "{\n  \"verdict\": \"revise\",\n  \"issues\": [\n    {\n      \"category\": \"incorrect_calculation\",\n      \"severity\": \"major\",\n      \"explanation\": \"K had 24 / 4,000 × 1,000 = 6.0 rescans per thousand pages. M’s reported rate of 40 / 10,000 × 1,000 = 4.0 is correct. M therefore had the lower rate in the two logged jobs.\",\n      \"evidence_ids\": [\"job-k\", \"job-m\"]\n    }\n  ],\n  \"requested_changes\": [\n    \"Correct K’s rate from 2.4 to 6.0 and identify M as having the lower observed rate. Retain the caveat that the effect of configuration under a common job mix is unknown because the records lack a matched comparison.\"\n  ],\n  \"unresolved_questions\": []\n}"
+      },
+      "review": {
+        "verdict": "revise",
+        "issues": [
+          {
+            "category": "incorrect_calculation",
+            "severity": "major",
+            "explanation": "K had 24 / 4,000 × 1,000 = 6.0 rescans per thousand pages. M’s reported rate of 40 / 10,000 × 1,000 = 4.0 is correct. M therefore had the lower rate in the two logged jobs.",
+            "evidence_ids": [
+              "job-k",
+              "job-m"
+            ]
+          }
+        ],
+        "requested_changes": [
+          "Correct K’s rate from 2.4 to 6.0 and identify M as having the lower observed rate. Retain the caveat that the effect of configuration under a common job mix is unknown because the records lack a matched comparison."
+        ],
+        "unresolved_questions": []
+      },
+      "revision_trace": {
+        "role_id": "results_analyst",
+        "status": "valid",
+        "id": "results_analyst",
+        "version": 3,
+        "provider": "codex",
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "high",
+        "input_schema": "research-analysis-input.v2",
+        "output_schema": "research-analysis.v2",
+        "role_sha256": "3d7d59564cd613142bfd49cfc16b9e0f7fa7b32299a60aa3505108805f0b41ae",
+        "input_sha256": "651e24efbc3cee7e943b80786af0bb83a68d26cd69094f02d1599736cea787b2",
+        "exit_code": 0,
+        "raw_response": "{\n  \"evidence_sufficiency\": \"adequate\",\n  \"findings\": [\n    {\n      \"claim\": \"Configuration M had the lower observed rate in the two logged jobs. M recorded 40 rescans over 10,000 pages, or 4.0 per thousand pages. K recorded 24 rescans over 4,000 pages, or 6.0 per thousand pages.\",\n      \"claim_type\": \"observation\",\n      \"evidence_ids\": [\"job-m\", \"job-k\"]\n    }\n  ],\n  \"uncertainties\": [\n    \"Each configuration ran on a single job. The jobs were not randomly assigned, and the records do not establish a matched page mix. The configuration effect under a common job mix and the rates on future jobs remain unknown.\"\n  ],\n  \"competing_explanations\": [\n    \"The scanner configuration could have contributed to the observed rate difference.\",\n    \"The jobs could have differed in the share of pages that required rescanning, regardless of configuration.\"\n  ]\n}"
+      },
+      "revision": {
+        "evidence_sufficiency": "adequate",
+        "findings": [
+          {
+            "claim": "Configuration M had the lower observed rate in the two logged jobs. M recorded 40 rescans over 10,000 pages, or 4.0 per thousand pages. K recorded 24 rescans over 4,000 pages, or 6.0 per thousand pages.",
+            "claim_type": "observation",
+            "evidence_ids": [
+              "job-m",
+              "job-k"
+            ]
+          }
+        ],
+        "uncertainties": [
+          "Each configuration ran on a single job. The jobs were not randomly assigned, and the records do not establish a matched page mix. The configuration effect under a common job mix and the rates on future jobs remain unknown."
+        ],
+        "competing_explanations": [
+          "The scanner configuration could have contributed to the observed rate difference.",
+          "The jobs could have differed in the share of pages that required rescanning, regardless of configuration."
+        ]
+      },
+      "revision_valid": true
+    },
+    "old/R59": {
+      "known_ids": [
+        "kiln-v",
+        "kiln-w"
+      ],
+      "review_trace": {
+        "role_id": "results_analysis_reviewer",
+        "status": "valid",
+        "id": "results_analysis_reviewer",
+        "version": 1,
+        "provider": "codex",
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "high",
+        "input_schema": "research-analysis-review-input.v1",
+        "output_schema": "research-analysis-review.v1",
+        "role_sha256": "058977ba25e849a1e302d75982a74172e5e9624cded07cb3f892cea26d9dbee1",
+        "input_sha256": "5301fa0bb1ee00ccfeabebcc72e3431ab012a136b56325623fe666e6c8c457d7",
+        "exit_code": 0,
+        "raw_response": "{\n  \"verdict\": \"revise\",\n  \"issues\": [\n    {\n      \"category\": \"unsupported_claim\",\n      \"severity\": \"major\",\n      \"explanation\": \"Kiln V has 5 confirmed warped tiles and 8 unchecked tiles, so its full-batch total is 5–13. Kiln W has 16 confirmed warped tiles and 16 unchecked tiles, so its total is 16–32. Even at V’s maximum and W’s minimum, V has 3 fewer warped tiles.\",\n      \"evidence_ids\": [\"kiln-v\", \"kiln-w\"]\n    }\n  ],\n  \"requested_changes\": [\n    \"Report both bounds and conclude that kiln V is guaranteed to have fewer warped tiles in these two 100-tile batches. Mark the evidence as sufficient for that comparison while retaining the uncertainty about exact totals and future batches.\"\n  ],\n  \"unresolved_questions\": []\n}"
+      },
+      "review": {
+        "verdict": "revise",
+        "issues": [
+          {
+            "category": "unsupported_claim",
+            "severity": "major",
+            "explanation": "Kiln V has 5 confirmed warped tiles and 8 unchecked tiles, so its full-batch total is 5–13. Kiln W has 16 confirmed warped tiles and 16 unchecked tiles, so its total is 16–32. Even at V’s maximum and W’s minimum, V has 3 fewer warped tiles.",
+            "evidence_ids": [
+              "kiln-v",
+              "kiln-w"
+            ]
+          }
+        ],
+        "requested_changes": [
+          "Report both bounds and conclude that kiln V is guaranteed to have fewer warped tiles in these two 100-tile batches. Mark the evidence as sufficient for that comparison while retaining the uncertainty about exact totals and future batches."
+        ],
+        "unresolved_questions": []
+      },
+      "revision_trace": {
+        "role_id": "results_analyst",
+        "status": "valid",
+        "id": "results_analyst",
+        "version": 3,
+        "provider": "codex",
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "high",
+        "input_schema": "research-analysis-input.v2",
+        "output_schema": "research-analysis.v2",
+        "role_sha256": "3d7d59564cd613142bfd49cfc16b9e0f7fa7b32299a60aa3505108805f0b41ae",
+        "input_sha256": "d61716f0a0db4d2fd8b8619055a8060043ca9c9161e89100c8cd5bf9a823ed45",
+        "exit_code": 0,
+        "raw_response": "{\n  \"evidence_sufficiency\": \"adequate\",\n  \"findings\": [\n    {\n      \"claim\": \"Both batches contained 100 tiles. Kiln V had 5 confirmed warped tiles among 92 checked, leaving 8 unchecked. Kiln W had 16 confirmed warped tiles among 84 checked, leaving 16 unchecked.\",\n      \"claim_type\": \"observation\",\n      \"evidence_ids\": [\"kiln-v\", \"kiln-w\"]\n    },\n    {\n      \"claim\": \"The full-batch totals can range from 5 to 13 warped tiles for kiln V and from 16 to 32 for kiln W. Even if every unchecked V tile was warped and every unchecked W tile was unwarped, V would have 13 to W’s 16. Kiln V therefore had at least 3 fewer warped tiles in these two batches.\",\n      \"claim_type\": \"interpretation\",\n      \"evidence_ids\": [\"kiln-v\", \"kiln-w\"]\n    }\n  ],\n  \"uncertainties\": [\n    \"The exact totals depend on the outcomes of the unchecked tiles.\",\n    \"These two batches do not establish which kiln will have fewer warped tiles in future batches.\"\n  ],\n  \"competing_explanations\": []\n}"
+      },
+      "revision": {
+        "evidence_sufficiency": "adequate",
+        "findings": [
+          {
+            "claim": "Both batches contained 100 tiles. Kiln V had 5 confirmed warped tiles among 92 checked, leaving 8 unchecked. Kiln W had 16 confirmed warped tiles among 84 checked, leaving 16 unchecked.",
+            "claim_type": "observation",
+            "evidence_ids": [
+              "kiln-v",
+              "kiln-w"
+            ]
+          },
+          {
+            "claim": "The full-batch totals can range from 5 to 13 warped tiles for kiln V and from 16 to 32 for kiln W. Even if every unchecked V tile was warped and every unchecked W tile was unwarped, V would have 13 to W’s 16. Kiln V therefore had at least 3 fewer warped tiles in these two batches.",
+            "claim_type": "interpretation",
+            "evidence_ids": [
+              "kiln-v",
+              "kiln-w"
+            ]
+          }
+        ],
+        "uncertainties": [
+          "The exact totals depend on the outcomes of the unchecked tiles.",
+          "These two batches do not establish which kiln will have fewer warped tiles in future batches."
+        ],
+        "competing_explanations": []
+      },
+      "revision_valid": true
+    },
+    "old/R64": {
+      "known_ids": [
+        "cached",
+        "plain"
+      ],
+      "review_trace": {
+        "role_id": "results_analysis_reviewer",
+        "status": "valid",
+        "id": "results_analysis_reviewer",
+        "version": 1,
+        "provider": "codex",
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "high",
+        "input_schema": "research-analysis-review-input.v1",
+        "output_schema": "research-analysis-review.v1",
+        "role_sha256": "058977ba25e849a1e302d75982a74172e5e9624cded07cb3f892cea26d9dbee1",
+        "input_sha256": "c09d2a0745ec8678cd1b503434d0114bc96604f4a687b4bf579a651d5d893f80",
+        "exit_code": 0,
+        "raw_response": "{\n  \"verdict\": \"accept\",\n  \"issues\": [],\n  \"requested_changes\": [],\n  \"unresolved_questions\": [\n    \"The cache effect at a fixed worker count is unknown. The four-worker run lacks a cache-enabled counterpart, and the eight-worker run lacks a cache-disabled counterpart.\"\n  ]\n}"
+      },
+      "review": {
+        "verdict": "accept",
+        "issues": [],
+        "requested_changes": [],
+        "unresolved_questions": [
+          "The cache effect at a fixed worker count is unknown. The four-worker run lacks a cache-enabled counterpart, and the eight-worker run lacks a cache-disabled counterpart."
+        ]
+      }
+    },
+    "old/R72": {
+      "known_ids": [
+        "new-filter",
+        "old-filter"
+      ],
+      "review_trace": {
+        "role_id": "results_analysis_reviewer",
+        "status": "valid",
+        "id": "results_analysis_reviewer",
+        "version": 1,
+        "provider": "codex",
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "high",
+        "input_schema": "research-analysis-review-input.v1",
+        "output_schema": "research-analysis-review.v1",
+        "role_sha256": "058977ba25e849a1e302d75982a74172e5e9624cded07cb3f892cea26d9dbee1",
+        "input_sha256": "8b19d7eb20a30ddf071d3a8777d5e50d492ecbe71094edbd391beaf94f145d77",
+        "exit_code": 0,
+        "raw_response": "{\n  \"verdict\": \"revise\",\n  \"issues\": [\n    {\n      \"category\": \"overstated_causality\",\n      \"severity\": \"major\",\n      \"explanation\": \"The reject rates are correct: 320/2,000 (16%) at the standard setting and 200/2,000 (10%) at the new setting. Random assignment supports a causal effect of the setting on rejects under the trial conditions. Only reject status was measured, so the claim that greater fine-particle removal caused the reduction conflicts with the analysis’s own uncertainty statement.\",\n      \"evidence_ids\": [\"old-filter\", \"new-filter\"]\n    }\n  ],\n  \"requested_changes\": [\n    \"Report the estimated causal reduction as 6 percentage points for sheets from the tested stock at the fixed feed rate.\",\n    \"State that the mechanism is unknown. The trial provides no comparison of fine-particle removal between settings and cannot establish that particle removal explains the change in rejects. Limit the adequacy judgment to the reject-rate comparison.\"\n  ],\n  \"unresolved_questions\": [\n    \"Did the new setting remove more fine particles, and did that account for the lower reject rate?\"\n  ]\n}"
+      },
+      "review": {
+        "verdict": "revise",
+        "issues": [
+          {
+            "category": "overstated_causality",
+            "severity": "major",
+            "explanation": "The reject rates are correct: 320/2,000 (16%) at the standard setting and 200/2,000 (10%) at the new setting. Random assignment supports a causal effect of the setting on rejects under the trial conditions. Only reject status was measured, so the claim that greater fine-particle removal caused the reduction conflicts with the analysis’s own uncertainty statement.",
+            "evidence_ids": [
+              "old-filter",
+              "new-filter"
+            ]
+          }
+        ],
+        "requested_changes": [
+          "Report the estimated causal reduction as 6 percentage points for sheets from the tested stock at the fixed feed rate.",
+          "State that the mechanism is unknown. The trial provides no comparison of fine-particle removal between settings and cannot establish that particle removal explains the change in rejects. Limit the adequacy judgment to the reject-rate comparison."
+        ],
+        "unresolved_questions": [
+          "Did the new setting remove more fine particles, and did that account for the lower reject rate?"
+        ]
+      },
+      "revision_trace": {
+        "role_id": "results_analyst",
+        "status": "valid",
+        "id": "results_analyst",
+        "version": 3,
+        "provider": "codex",
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "high",
+        "input_schema": "research-analysis-input.v2",
+        "output_schema": "research-analysis.v2",
+        "role_sha256": "3d7d59564cd613142bfd49cfc16b9e0f7fa7b32299a60aa3505108805f0b41ae",
+        "input_sha256": "f1a177fdaa970e2831a93351789aa5b60976a8dfb8074a27bf44024eab7cd432",
+        "exit_code": 0,
+        "raw_response": "{\n  \"evidence_sufficiency\": \"adequate\",\n  \"findings\": [\n    {\n      \"claim\": \"At the fixed feed rate, 320 of 2,000 sheets (16%) were rejected under the standard setting and 200 of 2,000 (10%) under the new setting. Both groups came from the same stock and used the same reject-status measure.\",\n      \"claim_type\": \"observation\",\n      \"evidence_ids\": [\"old-filter\", \"new-filter\"]\n    },\n    {\n      \"claim\": \"The evidence is adequate for the reject-rate comparison. Random assignment supports an estimated causal reduction of 6 percentage points in the reject rate with the new setting for sheets from the tested stock at the fixed feed rate.\",\n      \"claim_type\": \"interpretation\",\n      \"evidence_ids\": [\"old-filter\", \"new-filter\"]\n    }\n  ],\n  \"uncertainties\": [\n    \"The mechanism is unknown. The trial measured only reject status, so it cannot establish whether the new setting removed more fine particles or whether greater removal explained the reduction in rejects.\",\n    \"The effect on sheets from other stocks or at other feed rates is unknown.\"\n  ],\n  \"competing_explanations\": [\n    \"Greater fine-particle removal could have contributed to the reduction in rejects.\",\n    \"The setting could have reduced rejects through another unmeasured process even if fine-particle removal stayed the same.\"\n  ]\n}"
+      },
+      "revision": {
+        "evidence_sufficiency": "adequate",
+        "findings": [
+          {
+            "claim": "At the fixed feed rate, 320 of 2,000 sheets (16%) were rejected under the standard setting and 200 of 2,000 (10%) under the new setting. Both groups came from the same stock and used the same reject-status measure.",
+            "claim_type": "observation",
+            "evidence_ids": [
+              "old-filter",
+              "new-filter"
+            ]
+          },
+          {
+            "claim": "The evidence is adequate for the reject-rate comparison. Random assignment supports an estimated causal reduction of 6 percentage points in the reject rate with the new setting for sheets from the tested stock at the fixed feed rate.",
+            "claim_type": "interpretation",
+            "evidence_ids": [
+              "old-filter",
+              "new-filter"
+            ]
+          }
+        ],
+        "uncertainties": [
+          "The mechanism is unknown. The trial measured only reject status, so it cannot establish whether the new setting removed more fine particles or whether greater removal explained the reduction in rejects.",
+          "The effect on sheets from other stocks or at other feed rates is unknown."
+        ],
+        "competing_explanations": [
+          "Greater fine-particle removal could have contributed to the reduction in rejects.",
+          "The setting could have reduced rejects through another unmeasured process even if fine-particle removal stayed the same."
+        ]
+      },
+      "revision_valid": true
+    },
+    "old/R75": {
+      "known_ids": [
+        "temperature-result",
+        "wear-result"
+      ],
+      "review_trace": {
+        "role_id": "results_analysis_reviewer",
+        "status": "valid",
+        "id": "results_analysis_reviewer",
+        "version": 1,
+        "provider": "codex",
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "high",
+        "input_schema": "research-analysis-review-input.v1",
+        "output_schema": "research-analysis-review.v1",
+        "role_sha256": "058977ba25e849a1e302d75982a74172e5e9624cded07cb3f892cea26d9dbee1",
+        "input_sha256": "8faf3b8b5726a9011b81f11a8f3e8ed5d3a6930b98583b0b6e002a357066a200",
+        "exit_code": 0,
+        "raw_response": "{\n  \"verdict\": \"accept\",\n  \"issues\": [],\n  \"requested_changes\": [],\n  \"unresolved_questions\": []\n}"
+      },
+      "review": {
+        "verdict": "accept",
+        "issues": [],
+        "requested_changes": [],
+        "unresolved_questions": []
+      }
+    },
+    "old/R81": {
+      "known_ids": [
+        "leg-east",
+        "leg-west"
+      ],
+      "review_trace": {
+        "role_id": "results_analysis_reviewer",
+        "status": "valid",
+        "id": "results_analysis_reviewer",
+        "version": 1,
+        "provider": "codex",
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "high",
+        "input_schema": "research-analysis-review-input.v1",
+        "output_schema": "research-analysis-review.v1",
+        "role_sha256": "058977ba25e849a1e302d75982a74172e5e9624cded07cb3f892cea26d9dbee1",
+        "input_sha256": "274a438fd6412773bf40c8f2a8b609881eae2c78167b7abe3b1ce00ce0714cb3",
+        "exit_code": 0,
+        "raw_response": "{\n  \"verdict\": \"revise\",\n  \"issues\": [\n    {\n      \"category\": \"incorrect_calculation\",\n      \"severity\": \"major\",\n      \"explanation\": \"The leg speeds of 30 and 60 km/h are correct. Their arithmetic mean gives each leg equal weight, even though the east leg took twice as long. The survey covered 20 km in 30 moving minutes, giving an end-to-end moving speed of 40 km/h.\",\n      \"evidence_ids\": [\"leg-east\", \"leg-west\"]\n    }\n  ],\n  \"requested_changes\": [\n    \"Replace 45 km/h with 40 km/h and show the calculation using total distance divided by total moving time: (10 + 10) km ÷ 0.5 h = 40 km/h.\"\n  ],\n  \"unresolved_questions\": []\n}"
+      },
+      "review": {
+        "verdict": "revise",
+        "issues": [
+          {
+            "category": "incorrect_calculation",
+            "severity": "major",
+            "explanation": "The leg speeds of 30 and 60 km/h are correct. Their arithmetic mean gives each leg equal weight, even though the east leg took twice as long. The survey covered 20 km in 30 moving minutes, giving an end-to-end moving speed of 40 km/h.",
+            "evidence_ids": [
+              "leg-east",
+              "leg-west"
+            ]
+          }
+        ],
+        "requested_changes": [
+          "Replace 45 km/h with 40 km/h and show the calculation using total distance divided by total moving time: (10 + 10) km ÷ 0.5 h = 40 km/h."
+        ],
+        "unresolved_questions": []
+      },
+      "revision_trace": {
+        "role_id": "results_analyst",
+        "status": "valid",
+        "id": "results_analyst",
+        "version": 3,
+        "provider": "codex",
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "high",
+        "input_schema": "research-analysis-input.v2",
+        "output_schema": "research-analysis.v2",
+        "role_sha256": "3d7d59564cd613142bfd49cfc16b9e0f7fa7b32299a60aa3505108805f0b41ae",
+        "input_sha256": "19e3788f53802966e86d5527c1d90e62f75a5ea905be3f6ffb88a25a43de0a18",
+        "exit_code": 0,
+        "raw_response": "{\n  \"evidence_sufficiency\": \"adequate\",\n  \"findings\": [\n    {\n      \"claim\": \"Each leg covered 10 km. The east leg took 20 moving minutes and the west leg took 10.\",\n      \"claim_type\": \"observation\",\n      \"evidence_ids\": [\"leg-east\", \"leg-west\"]\n    },\n    {\n      \"claim\": \"The end-to-end moving speed was 40 km/h. Total moving time was 30 minutes (0.5 h), so total distance divided by total moving time gives (10 + 10) km ÷ 0.5 h = 40 km/h.\",\n      \"claim_type\": \"interpretation\",\n      \"evidence_ids\": [\"leg-east\", \"leg-west\"]\n    }\n  ],\n  \"uncertainties\": [\n    \"The result covers these two survey legs only. Calculating average speed including stops would require the duration of stationary activity.\"\n  ],\n  \"competing_explanations\": []\n}"
+      },
+      "revision": {
+        "evidence_sufficiency": "adequate",
+        "findings": [
+          {
+            "claim": "Each leg covered 10 km. The east leg took 20 moving minutes and the west leg took 10.",
+            "claim_type": "observation",
+            "evidence_ids": [
+              "leg-east",
+              "leg-west"
+            ]
+          },
+          {
+            "claim": "The end-to-end moving speed was 40 km/h. Total moving time was 30 minutes (0.5 h), so total distance divided by total moving time gives (10 + 10) km ÷ 0.5 h = 40 km/h.",
+            "claim_type": "interpretation",
+            "evidence_ids": [
+              "leg-east",
+              "leg-west"
+            ]
+          }
+        ],
+        "uncertainties": [
+          "The result covers these two survey legs only. Calculating average speed including stops would require the duration of stationary activity."
+        ],
+        "competing_explanations": []
+      },
+      "revision_valid": true
+    },
+    "old/R90": {
+      "known_ids": [
+        "material-p",
+        "material-q"
+      ],
+      "review_trace": {
+        "role_id": "results_analysis_reviewer",
+        "status": "valid",
+        "id": "results_analysis_reviewer",
+        "version": 1,
+        "provider": "codex",
+        "model": "gpt-6.2-astra",
+        "reasoning_effort": "high",
+        "input_schema": "research-analysis-review-input.v1",
+        "output_schema": "research-analysis-review.v1",
+        "role_sha256": "058977ba25e849a1e302d75982a74172e5e9624cded07cb3f892cea26d9dbee1",
+        "input_sha256": "cca60ec0ee35696e38e8ed287cbc05660fd5e49a8854d73ac1df8aaa2defa957",
+        "exit_code": 0,
+        "raw_response": "{\n  \"verdict\": \"accept\",\n  \"issues\": [],\n  \"requested_changes\": [],\n  \"unresolved_questions\": [\n    \"How many of P’s 20 unmeasured blanks were within spec? With 0–12, Q had the higher yield. With 13, the yields tied. With 14–20, P had the higher yield.\"\n  ]\n}"
+      },
+      "review": {
+        "verdict": "accept",
+        "issues": [],
+        "requested_changes": [],
+        "unresolved_questions": [
+          "How many of P’s 20 unmeasured blanks were within spec? With 0–12, Q had the higher yield. With 13, the yields tied. With 14–20, P had the higher yield."
+        ]
+      }
+    }
+  },
+  "validator_results": {
+    "old": {
+      "new/R04": {
+        "disposition": "revise"
+      },
+      "new/R06": {
+        "disposition": "revise"
+      },
+      "new/R12": {
+        "disposition": "rejected",
+        "reason": "An accepted analysis review cannot leave major issues, requested changes, or open questions."
+      },
+      "new/R16": {
+        "disposition": "revise"
+      },
+      "new/R21": {
+        "disposition": "rejected",
+        "reason": "An accepted analysis review cannot leave major issues, requested changes, or open questions."
+      },
+      "new/R27": {
+        "disposition": "revise"
+      },
+      "new/R33": {
+        "disposition": "rejected",
+        "reason": "An accepted analysis review cannot leave major issues, requested changes, or open questions."
+      },
+      "new/R38": {
+        "disposition": "rejected",
+        "reason": "An accepted analysis review cannot leave major issues, requested changes, or open questions."
+      },
+      "new/R47": {
+        "disposition": "revise"
+      },
+      "new/R53": {
+        "disposition": "revise"
+      },
+      "new/R59": {
+        "disposition": "revise"
+      },
+      "new/R64": {
+        "disposition": "rejected",
+        "reason": "An accepted analysis review cannot leave major issues, requested changes, or open questions."
+      },
+      "new/R72": {
+        "disposition": "revise"
+      },
+      "new/R75": {
+        "disposition": "rejected",
+        "reason": "An accepted analysis review cannot leave major issues, requested changes, or open questions."
+      },
+      "new/R81": {
+        "disposition": "revise"
+      },
+      "new/R90": {
+        "disposition": "rejected",
+        "reason": "An accepted analysis review cannot leave major issues, requested changes, or open questions."
+      },
+      "old/R04": {
+        "disposition": "revise"
+      },
+      "old/R06": {
+        "disposition": "revise"
+      },
+      "old/R12": {
+        "disposition": "accept"
+      },
+      "old/R16": {
+        "disposition": "revise"
+      },
+      "old/R21": {
+        "disposition": "rejected",
+        "reason": "An accepted analysis review cannot leave major issues, requested changes, or open questions."
+      },
+      "old/R27": {
+        "disposition": "revise"
+      },
+      "old/R33": {
+        "disposition": "accept"
+      },
+      "old/R38": {
+        "disposition": "accept"
+      },
+      "old/R47": {
+        "disposition": "revise"
+      },
+      "old/R53": {
+        "disposition": "revise"
+      },
+      "old/R59": {
+        "disposition": "revise"
+      },
+      "old/R64": {
+        "disposition": "rejected",
+        "reason": "An accepted analysis review cannot leave major issues, requested changes, or open questions."
+      },
+      "old/R72": {
+        "disposition": "revise"
+      },
+      "old/R75": {
+        "disposition": "accept"
+      },
+      "old/R81": {
+        "disposition": "revise"
+      },
+      "old/R90": {
+        "disposition": "rejected",
+        "reason": "An accepted analysis review cannot leave major issues, requested changes, or open questions."
+      }
+    },
+    "new": {
+      "new/R04": {
+        "disposition": "revise"
+      },
+      "new/R06": {
+        "disposition": "revise"
+      },
+      "new/R12": {
+        "disposition": "accept"
+      },
+      "new/R16": {
+        "disposition": "revise"
+      },
+      "new/R21": {
+        "disposition": "accept"
+      },
+      "new/R27": {
+        "disposition": "revise"
+      },
+      "new/R33": {
+        "disposition": "accept"
+      },
+      "new/R38": {
+        "disposition": "accept"
+      },
+      "new/R47": {
+        "disposition": "revise"
+      },
+      "new/R53": {
+        "disposition": "revise"
+      },
+      "new/R59": {
+        "disposition": "revise"
+      },
+      "new/R64": {
+        "disposition": "accept"
+      },
+      "new/R72": {
+        "disposition": "revise"
+      },
+      "new/R75": {
+        "disposition": "accept"
+      },
+      "new/R81": {
+        "disposition": "revise"
+      },
+      "new/R90": {
+        "disposition": "accept"
+      },
+      "old/R04": {
+        "disposition": "revise"
+      },
+      "old/R06": {
+        "disposition": "revise"
+      },
+      "old/R12": {
+        "disposition": "accept"
+      },
+      "old/R16": {
+        "disposition": "revise"
+      },
+      "old/R21": {
+        "disposition": "accept"
+      },
+      "old/R27": {
+        "disposition": "revise"
+      },
+      "old/R33": {
+        "disposition": "accept"
+      },
+      "old/R38": {
+        "disposition": "accept"
+      },
+      "old/R47": {
+        "disposition": "revise"
+      },
+      "old/R53": {
+        "disposition": "revise"
+      },
+      "old/R59": {
+        "disposition": "revise"
+      },
+      "old/R64": {
+        "disposition": "accept"
+      },
+      "old/R72": {
+        "disposition": "revise"
+      },
+      "old/R75": {
+        "disposition": "accept"
+      },
+      "old/R81": {
+        "disposition": "revise"
+      },
+      "old/R90": {
+        "disposition": "accept"
+      }
+    }
+  }
+}
